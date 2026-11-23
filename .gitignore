@@ -6,6 +6,22 @@
 .trash/
 
 # ─────────────────────────────────────────────
+# Obsidian 配置：每台设备独立维护，不参与同步
+# 只跟踪插件本体（main.js / manifest.json / styles.css），
+# 启用状态、外观、快捷键、插件设置一律留在本机
+# ─────────────────────────────────────────────
+.obsidian/app.json
+.obsidian/appearance.json
+.obsidian/community-plugins.json
+.obsidian/core-plugins.json
+.obsidian/graph.json
+.obsidian/hotkeys.json
+.obsidian/plugins/*/data.json
+
+# 本机配置备份（保险用，不上传）
+.backup/
+
+# ─────────────────────────────────────────────
 # 不想上传的东西写在这下面（每行一条规则）
 # 支持通配符 *，目录以 / 结尾
 # ─────────────────────────────────────────────
