@@ -59,23 +59,23 @@ tags: [混合信号与PCB, 封装, 规范]
 
 ### 3.1 贴片焊盘
 
-| 项 | 公式 |
-| --- | --- |
-| Regular Pad | 器件管脚尺寸 **+ 补偿值**（补偿见 3.3） |
+| 项           | 公式                                      |
+| ----------- | --------------------------------------- |
+| Regular Pad | 器件管脚尺寸 **+ 补偿值**（补偿见 3.3）               |
 | Solder Mask | `Regular + 0.15 mm`（**BGA 用 +0.10 mm**） |
-| Paste Mask | `= Regular Pad` |
+| Paste Mask | 同 Regular Pad（钢网开窗=焊盘） |
 
 Shape 类（异形焊盘，如连接器的大地焊盘）：`Regular = Shape 尺寸`，`Solder = Regular`，`Paste = Regular`。
 
 ### 3.2 通孔焊盘
 
-| 项 | 公式 |
-| --- | --- |
-| Drill Size | `Physical_Pin + 钻孔补偿`（见 3.3） |
+| 项           | 公式                                                                                                |
+| ----------- | ------------------------------------------------------------------------------------------------- |
+| Drill Size  | `Physical_Pin + 钻孔补偿`（见 3.3）                                                                      |
 | Regular Pad | `Drill + 0.4 mm`（Drill < 0.8）<br>`Drill + 0.6 mm`（0.8 ≤ Drill ≤ 3）<br>`Drill + 1.0 mm`（Drill > 3） |
-| Thermal Pad | 按 Flash 计算规则（环宽与辐条数） |
-| Anti Pad | `Drill + 0.8 mm` |
-| Solder Mask | `Regular Pad + 0.15 mm` |
+| Thermal Pad | 按 Flash 计算规则（环宽与辐条数）                                                                              |
+| Anti Pad    | `Drill + 0.8 mm`                                                                                  |
+| Solder Mask | `Regular Pad + 0.15 mm`                                                                           |
 
 记住分档的用意：**孔越小，环宽占比要求越高**。0.6 mm 的孔给 0.4 mm 环宽（单边 0.2 mm），3 mm 的安装孔只给 1 mm 环宽就够。
 
