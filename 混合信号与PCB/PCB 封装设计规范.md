@@ -63,7 +63,7 @@ tags: [混合信号与PCB, 封装, 规范]
 | ----------- | --------------------------------------- |
 | Regular Pad | 器件管脚尺寸 **+ 补偿值**（补偿见 3.3）               |
 | Solder Mask | `Regular + 0.15 mm`（**BGA 用 +0.10 mm**） |
-| Paste Mask | 同 Regular Pad（钢网开窗=焊盘） |
+| Paste Mask  | 同 Regular Pad（钢网开窗=焊盘）                  |
 
 Shape 类（异形焊盘，如连接器的大地焊盘）：`Regular = Shape 尺寸`，`Solder = Regular`，`Paste = Regular`。
 
