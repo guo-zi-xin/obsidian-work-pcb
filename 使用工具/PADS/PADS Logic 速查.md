@@ -126,11 +126,6 @@ tags: [使用工具, PADS, 待补图]
 - 旋转按 `Ctrl+R` 没反应 → 换 `R` 或 `Space`；
 - `F10` 顺手按了 → 直接退出，没存就白画（`Ctrl+S` 要成习惯）。
 
-## 9. 出处
-
-- 快捷键与建库流程：[PADS笔记 · 博客园](https://www.cnblogs.com/zjvskn/p/19108874)
-- 快捷键与操作原则：[pads 原理图快捷键 · 电子发烧友](https://m.elecfans.com/zt/127407/)
-- 官方手册：安装目录下 `SDD_HOME\docs\padslogic_user_*.pdf`
 
 ## 相关
 
