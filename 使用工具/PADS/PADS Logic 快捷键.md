@@ -1,4 +1,5 @@
 ---
+date: 2026-11-29T12:01:19
 aliases: [PADS Logic 快捷键, PADS 快捷键, Logic 快捷键, 无模命令]
 tags: [使用工具, PADS, 快捷键]
 ---
