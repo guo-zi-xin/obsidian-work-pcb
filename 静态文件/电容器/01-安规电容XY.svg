@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280">
+<rect x="0.0" y="0.0" width="660.0" height="280.0" fill="#fdfdfb"/>
+<rect x="556" y="96" width="76" height="104" rx="4" fill="#1f2933" fill-opacity="0.10" stroke="#1f2933" stroke-width="1.6"/>
+  <text x="594" y="216" text-anchor="middle" font-size="11.5" fill="#1f2933" opacity="0.62">设备</text>
+  <line x1="46" y1="110" x2="556" y2="110" stroke="#1f2933" stroke-width="2"/>
+  <line x1="46" y1="170" x2="556" y2="170" stroke="#1f2933" stroke-width="2"/>
+  <rect x="8" y="99" width="44" height="22" rx="3" fill="none" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="30" y="114" text-anchor="middle" font-size="11.5" fill="#1f2933">火线</text>
+  <rect x="8" y="159" width="44" height="22" rx="3" fill="none" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="30" y="174" text-anchor="middle" font-size="11.5" fill="#1f2933">零线</text>
+  <!-- Y 电容：火线对地 -->
+  <line x1="200" y1="110" x2="200" y2="72" stroke="#1f2933" stroke-width="1.8"/>
+  <line x1="184" y1="66" x2="216" y2="66" stroke="#1f2933" stroke-width="2.6"/>
+  <line x1="184" y1="54" x2="216" y2="54" stroke="#1f2933" stroke-width="2.6"/>
+  <line x1="200" y1="54" x2="200" y2="34" stroke="#1f2933" stroke-width="1.8"/>
+  <line x1="186" y1="26" x2="214" y2="26" stroke="#1f2933" stroke-width="2.2"/><line x1="191" y1="32" x2="209" y2="32" stroke="#1f2933" stroke-width="2.2"/><line x1="196" y1="38" x2="204" y2="38" stroke="#1f2933" stroke-width="2.2"/>
+  <text x="212" y="86" font-size="11.5" fill="#2f6fd0">Y 电容</text>
+  <!-- Y 电容：零线对地 -->
+  <line x1="200" y1="170" x2="200" y2="206" stroke="#1f2933" stroke-width="1.8"/>
+  <line x1="184" y1="212" x2="216" y2="212" stroke="#1f2933" stroke-width="2.6"/>
+  <line x1="184" y1="224" x2="216" y2="224" stroke="#1f2933" stroke-width="2.6"/>
+  <line x1="200" y1="224" x2="200" y2="242" stroke="#1f2933" stroke-width="1.8"/>
+  <line x1="186" y1="244" x2="214" y2="244" stroke="#1f2933" stroke-width="2.2"/><line x1="191" y1="250" x2="209" y2="250" stroke="#1f2933" stroke-width="2.2"/><line x1="196" y1="256" x2="204" y2="256" stroke="#1f2933" stroke-width="2.2"/>
+  <!-- X 电容：火线与零线之间 -->
+  <line x1="430" y1="110" x2="430" y2="134" stroke="#1f2933" stroke-width="1.8"/>
+  <line x1="412" y1="134" x2="448" y2="134" stroke="#1f2933" stroke-width="2.6"/>
+  <line x1="412" y1="148" x2="448" y2="148" stroke="#1f2933" stroke-width="2.6"/>
+  <line x1="430" y1="148" x2="430" y2="170" stroke="#1f2933" stroke-width="1.8"/>
+  <text x="430" y="98" text-anchor="middle" font-size="11.5" fill="#2f6fd0">X 电容</text>
+  <text x="430" y="192" text-anchor="middle" font-size="11" fill="#1f2933" opacity="0.62">跨在火线与零线之间 · 滤差模</text>
+  <text x="252" y="240" font-size="11" fill="#1f2933" opacity="0.62">各自跨在火线/零线对地之间 · 滤共模</text>
+</svg>

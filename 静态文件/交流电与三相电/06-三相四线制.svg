@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<rect x="0.0" y="0.0" width="760.0" height="380.0" fill="#fdfdfb"/>
+<g fill="none" stroke="#1f2933" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="60" y="60" width="110" height="280" rx="4" stroke="#1f2933" fill="none"/>
+  <text x="115.0" y="170.0" font-size="13" text-anchor="middle" fill="#1f2933" stroke="none">三相</text>
+  <text x="115.0" y="190.0" font-size="13" text-anchor="middle" fill="#1f2933" stroke="none">电源</text>
+  <text x="115.0" y="214.0" font-size="11" text-anchor="middle" fill="#1f2933" stroke="none" opacity="0.8">380/220 V</text>
+  <text x="115.0" y="232.0" font-size="11" text-anchor="middle" fill="#1f2933" stroke="none" opacity="0.8">50 Hz</text>
+  <rect x="500" y="60" width="120" height="280" rx="4" stroke="#1f2933" fill="none"/>
+  <text x="560.0" y="170.0" font-size="13" text-anchor="middle" fill="#1f2933" stroke="none">三相</text>
+  <text x="560.0" y="190.0" font-size="13" text-anchor="middle" fill="#1f2933" stroke="none">负载</text>
+  <text x="560.0" y="214.0" font-size="11" text-anchor="middle" fill="#1f2933" stroke="none" opacity="0.8">星形接法</text>
+  <path d="M170.0 95.0L470.0 95.0" stroke-width="2"/>
+  <text x="180.0" y="87.0" font-size="12" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.85">A</text>
+  <rect x="470" y="81" width="26" height="28" rx="2" stroke="#1f2933" fill="none"/>
+  <path d="M496.0 95.0L500.0 95.0" stroke-width="2"/>
+  <path d="M170.0 165.0L470.0 165.0" stroke-width="2"/>
+  <text x="180.0" y="157.0" font-size="12" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.85">B</text>
+  <rect x="470" y="151" width="26" height="28" rx="2" stroke="#1f2933" fill="none"/>
+  <path d="M496.0 165.0L500.0 165.0" stroke-width="2"/>
+  <path d="M170.0 235.0L470.0 235.0" stroke-width="2"/>
+  <text x="180.0" y="227.0" font-size="12" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.85">C</text>
+  <rect x="470" y="221" width="26" height="28" rx="2" stroke="#1f2933" fill="none"/>
+  <path d="M496.0 235.0L500.0 235.0" stroke-width="2"/>
+  <path d="M170.0 305.0L470.0 305.0" stroke-width="2"/>
+  <text x="180.0" y="297.0" font-size="12" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.85">N</text>
+  <path d="M470.0 305.0L500.0 305.0" stroke-width="2"/>
+  <path d="M300.0 95.0L300.0 165.0" stroke-width="2" opacity="0.75"/>
+  <path d="M300.0 95.0L302.9 102.0L297.1 102.0Z" fill="#1f2933" stroke="none" opacity="0.75"/>
+  <path d="M300.0 165.0L297.1 158.0L302.9 158.0Z" fill="#1f2933" stroke="none" opacity="0.75"/>
+  <text x="312.0" y="134.0" font-size="12" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.85">线电压 380 V</text>
+  <path d="M630.0 95.0L648.0 95.0" stroke-width="2" opacity="0.6"/>
+  <path d="M630.0 305.0L648.0 305.0" stroke-width="2" opacity="0.6"/>
+  <path d="M644.0 95.0L644.0 305.0" stroke-width="2" opacity="0.75"/>
+  <path d="M644.0 95.0L646.9 102.0L641.1 102.0Z" fill="#1f2933" stroke="none" opacity="0.75"/>
+  <path d="M644.0 305.0L641.1 298.0L646.9 298.0Z" fill="#1f2933" stroke="none" opacity="0.75"/>
+  <text x="656.0" y="200.0" font-size="12" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.85">相电压</text>
+  <text x="656.0" y="218.0" font-size="12" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.85">220 V</text>
+  <text x="656.0" y="236.0" font-size="10" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.6">（火线对零线）</text>
+  <text x="60.0" y="362.0" font-size="11" text-anchor="start" fill="#1f2933" stroke="none" opacity="0.7">零线（N）在三相四线制里不许装开关或熔断器；三相负载不平衡时零线有电流</text>
+</g>
+</svg>

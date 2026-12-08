@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 760" width="660" height="760">
+  <style>
+    .w { stroke: #7d8b99; stroke-width: 2; fill: none; }
+    .comp { stroke: #5b6b7a; stroke-width: 2; fill: none; }
+    .lbl { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; fill: #68757f; }
+    .val { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 11.5px; fill: #3b82f6; }
+    .sm  { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 11px; fill: #8d99a3; }
+    .hd  { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; font-weight: 600; fill: #5b6b7a; }
+    .dot { fill: #3b82f6; }
+  </style>
+
+  <!-- ============ ① KCL ============ -->
+  <text class="hd" x="20" y="24">① KCL：节点电流，流入 = 流出</text>
+
+  <line class="w" x1="70" y1="310" x2="600" y2="310"/>
+  <line class="w" x1="82" y1="328" x2="118" y2="328"/>
+  <line class="w" x1="90" y1="336" x2="110" y2="336"/>
+  <line class="w" x1="98" y1="344" x2="102" y2="344"/>
+
+  <line class="w" x1="100" y1="310" x2="100" y2="130"/>
+  <line class="w" x1="100" y1="130" x2="530" y2="130"/>
+  <circle class="comp" cx="100" cy="220" r="26"/>
+  <line x1="100" y1="234" x2="100" y2="212" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M100 206 L94.5 216 L105.5 216 Z" fill="#3b82f6"/>
+  <text class="lbl" x="58" y="225" text-anchor="end">I</text>
+  <text class="val" x="58" y="243" text-anchor="end">6 mA</text>
+
+  <circle cx="260" cy="130" r="4.5" fill="#7d8b99"/>
+  <text class="sm" x="268" y="120">A</text>
+  <text class="val" x="286" y="120">V_A = 6 V</text>
+
+  <line class="w" x1="330" y1="130" x2="330" y2="185"/>
+  <rect class="comp" x="316" y="185" width="28" height="64" rx="2"/>
+  <line class="w" x1="330" y1="249" x2="330" y2="310"/>
+  <text class="lbl" x="352" y="212">R₁ = 2 kΩ</text>
+  <text class="val" x="352" y="232">I₁ = 3.00 mA</text>
+
+  <line class="w" x1="430" y1="130" x2="430" y2="185"/>
+  <rect class="comp" x="416" y="185" width="28" height="64" rx="2"/>
+  <line class="w" x1="430" y1="249" x2="430" y2="310"/>
+  <text class="lbl" x="452" y="212">R₂ = 3 kΩ</text>
+  <text class="val" x="452" y="232">I₂ = 2.00 mA</text>
+
+  <line class="w" x1="530" y1="130" x2="530" y2="185"/>
+  <rect class="comp" x="516" y="185" width="28" height="64" rx="2"/>
+  <line class="w" x1="530" y1="249" x2="530" y2="310"/>
+  <text class="lbl" x="552" y="212">R₃ = 6 kΩ</text>
+  <text class="val" x="552" y="232">I₃ = 1.00 mA</text>
+
+  <!-- 电流蓝点：主线 6 mA -->
+  <circle class="dot" r="3.4"><animateMotion dur="2.5s" repeatCount="indefinite" begin="0s" path="M100 306 L100 134 L260 134"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="2.5s" repeatCount="indefinite" begin="-0.83s" path="M100 306 L100 134 L260 134"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="2.5s" repeatCount="indefinite" begin="-1.67s" path="M100 306 L100 134 L260 134"/></circle>
+
+  <!-- R₁ 支路 3 mA -->
+  <circle class="dot" r="3.4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0s" path="M330 134 L330 306"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="-1.3s" path="M330 134 L330 306"/></circle>
+
+  <!-- R₂ 支路 2 mA -->
+  <circle class="dot" r="3.4"><animateMotion dur="3.9s" repeatCount="indefinite" begin="0s" path="M430 134 L430 306"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="3.9s" repeatCount="indefinite" begin="-1.95s" path="M430 134 L430 306"/></circle>
+
+  <!-- R₃ 支路 1 mA -->
+  <circle class="dot" r="3.4"><animateMotion dur="7.8s" repeatCount="indefinite" begin="0s" path="M530 134 L530 306"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="7.8s" repeatCount="indefinite" begin="-3.9s" path="M530 134 L530 306"/></circle>
+
+  <text class="sm" x="70" y="366">蓝点移动速度 ∝ 该支路电流，I₁ : I₂ : I₃ = 3 : 2 : 1，且 3 + 2 + 1 = 6 mA</text>
+
+  <line x1="20" y1="392" x2="640" y2="392" stroke="#d8dee4" stroke-width="1"/>
+
+  <!-- ============ ② KVL ============ -->
+  <text class="hd" x="20" y="422">② KVL：绕回路一圈，电压升降代数和 = 0</text>
+
+  <line class="w" x1="150" y1="470" x2="520" y2="470"/>
+  <line class="w" x1="520" y1="470" x2="520" y2="660"/>
+  <line class="w" x1="520" y1="660" x2="150" y2="660"/>
+  <line class="w" x1="150" y1="660" x2="150" y2="470"/>
+
+  <circle class="comp" cx="150" cy="565" r="26"/>
+  <line x1="150" y1="579" x2="150" y2="557" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M150 551 L144.5 561 L155.5 561 Z" fill="#3b82f6"/>
+  <text class="lbl" x="168" y="534">+</text>
+  <text class="lbl" x="168" y="606">−</text>
+  <text class="lbl" x="118" y="560" text-anchor="end">12 V</text>
+
+  <rect class="comp" x="307" y="456" width="56" height="28" rx="2"/>
+  <text class="lbl" x="335" y="448" text-anchor="middle">R₁ = 200 Ω</text>
+  <text class="val" x="335" y="502" text-anchor="middle">降 4 V</text>
+
+  <rect class="comp" x="506" y="557" width="28" height="56" rx="2"/>
+  <text class="lbl" x="544" y="566">R₂ = 400 Ω</text>
+  <text class="val" x="544" y="586">降 8 V</text>
+
+  <!-- 回路电流蓝点：串联处处 20 mA，四颗等距同速 -->
+  <circle class="dot" r="3.4"><animateMotion dur="4s" repeatCount="indefinite" begin="0s" path="M150 470 L520 470 L520 660 L150 660 Z"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="4s" repeatCount="indefinite" begin="-1s" path="M150 470 L520 470 L520 660 L150 660 Z"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="4s" repeatCount="indefinite" begin="-2s" path="M150 470 L520 470 L520 660 L150 660 Z"/></circle>
+  <circle class="dot" r="3.4"><animateMotion dur="4s" repeatCount="indefinite" begin="-3s" path="M150 470 L520 470 L520 660 L150 660 Z"/></circle>
+
+  <text class="sm" x="150" y="694">电流方向：从电源 ＋ 极出发 → R₁ → R₂ → 回到 − 极，串联电路处处 I = 20 mA</text>
+  <text class="sm" x="150" y="714">12 V − 4 V − 8 V = 0　（从 − 到 ＋ 记作升，沿电流过电阻记作降）</text>
+</svg>
