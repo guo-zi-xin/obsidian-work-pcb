@@ -1,5 +1,5 @@
 ---
-date: 2026-11-29T11:58:08
+date: 2026-11-29 11:58
 aliases: [PADS Logic, PADS 原理图, Logic 速查, PADS 快捷键]
 tags: [使用工具, PADS]
 ---
