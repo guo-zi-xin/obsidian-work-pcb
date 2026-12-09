@@ -1,0 +1,46 @@
+name: Promote stable site to release-tag
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "标签名（留空则自动用 release-YYYYMMDD-HHmm）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: promote-release-tag
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 把当前 gh-pages 镜像到 release-tag 并打标签
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin gh-pages:refs/heads/gh-pages
+          SHA=$(git rev-parse refs/heads/gh-pages)
+          echo "gh-pages = $SHA"
+
+          # 只动 release-tag，不碰 release / master / gh-pages
+          git push --force origin "$SHA:refs/heads/release-tag"
+
+          TAG="${{ inputs.tag }}"
+          if [ -z "$TAG" ]; then
+            TAG="release-$(date -u +%Y%m%d-%H%M)"
+          fi
+          git tag -f "$TAG" "$SHA"
+          git push --force origin "refs/tags/$TAG"
+
+          echo "### 已备份" >> "$GITHUB_STEP_SUMMARY"
+          echo "- 分支：\`release-tag\`（$SHA）" >> "$GITHUB_STEP_SUMMARY"
+          echo "- 标签：\`$TAG\`" >> "$GITHUB_STEP_SUMMARY"
