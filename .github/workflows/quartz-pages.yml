@@ -3,6 +3,10 @@ name: Quartz Pages
 on:
   push:
     branches: [master]
+    # 只有笔记内容变化才构建；纯配置/元数据提交跳过，避免无效构建
+    paths-ignore:
+      - '.obsidian/**'
+      - '.github/**'
   workflow_dispatch:
 
 permissions:
