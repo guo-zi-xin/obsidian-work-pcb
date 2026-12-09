@@ -1,0 +1,81 @@
+name: Quartz Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quartz-pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes
+        uses: actions/checkout@v4
+        with:
+          path: vault
+
+      - name: Checkout Quartz
+        uses: actions/checkout@v4
+        with:
+          repository: jackyzha0/quartz
+          ref: v4
+          path: quartz
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Prepare content
+        run: |
+          set -e
+          rm -rf quartz/content
+          mkdir -p quartz/content
+          rsync -a \
+            --exclude='.git' --exclude='.github' --exclude='.obsidian' \
+            --exclude='.trash' --exclude='.backup' --exclude='node_modules' \
+            --exclude='.DS_Store' \
+            vault/ quartz/content/
+          cp quartz/content/首页.md quartz/content/index.md
+          sed -i 's#baseUrl: "quartz.jzhao.xyz"#baseUrl: "guo-zi-xin.github.io/obsidian-work-pcb"#' quartz/quartz.config.ts
+          sed -i 's#pageTitle: "Quartz 4"#pageTitle: "硬件笔记"#' quartz/quartz.config.ts
+          grep -n 'pageTitle\|baseUrl' quartz/quartz.config.ts | head -4
+
+      - name: Install
+        run: |
+          cd quartz
+          npm install --no-audit --no-fund 2>&1 | tee ../ci-build.log
+
+      - name: Build
+        run: |
+          cd quartz
+          npx quartz build 2>&1 | tee -a ../ci-build.log
+
+      - name: Publish to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./quartz/public
+          publish_branch: gh-pages
+          user_name: github-actions[bot]
+          user_email: github-actions[bot]@users.noreply.github.com
+
+      - name: Save build log on failure
+        if: failure()
+        run: |
+          git config user.name "ci-bot"
+          git config user.email "ci@local"
+          git checkout --orphan ci-log-new
+          git rm -rf . >/dev/null 2>&1 || true
+          cp ci-build.log build.log 2>/dev/null || echo "no log" > build.log
+          git add -f build.log
+          git commit -m "ci build log" || true
+          git push -f origin HEAD:ci-log
