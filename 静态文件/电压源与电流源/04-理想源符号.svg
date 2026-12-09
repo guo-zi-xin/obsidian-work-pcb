@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="100%" style="max-width:400px">
+<rect x="0" y="0" width="400" height="220" fill="#fdfdfb"/>
+<g color="#1f2933" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="40" x2="120" y2="170"/>
+<circle cx="120" cy="105" r="24"/>
+<path d="M113 97 L120 85 L127 97"/>
+<text x="120" y="198" font-size="11.5" text-anchor="middle" fill="currentColor" stroke="none" opacity="0.9" font-weight="bold">电压源</text>
+<line x1="280" y1="40" x2="280" y2="81"/>
+<circle cx="280" cy="105" r="24"/>
+<line x1="280" y1="129" x2="280" y2="170"/>
+<line x1="256" y1="105" x2="304" y2="105"/>
+<text x="280" y="198" font-size="11.5" text-anchor="middle" fill="currentColor" stroke="none" opacity="0.9" font-weight="bold">电流源</text>
+</g>
+</svg>

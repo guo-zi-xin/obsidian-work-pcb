@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 520" width="990" height="520" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
+<text x="30.0" y="42.0" font-size="21" text-anchor="start" fill="currentColor" font-weight="700">桥式整流：示波器怎么接，才能直接看到馒头波</text>
+<text x="30.0" y="66.0" font-size="13" text-anchor="start" fill="#64748b" font-weight="400">12 Vrms / 60 Hz · 负载一端接地 —— 真实整流电源就是这么接的：负端当 0 V，正端输出正电压</text>
+<line x1="110.0" y1="170.0" x2="330.0" y2="170.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="110.0" y1="170.0" x2="110.0" y2="254.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="110.0" y1="306.0" x2="110.0" y2="390.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="110.0" y1="390.0" x2="330.0" y2="390.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<circle cx="110" cy="280" r="26" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M 98 280 q 6 -13 12 0 q 6 13 12 0" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="78.0" y="212.0" font-size="12" text-anchor="end" fill="#64748b" font-weight="400">交流输入</text>
+<text x="78.0" y="236.0" font-size="14" text-anchor="end" fill="currentColor" font-weight="700">V1</text>
+<text x="78.0" y="254.0" font-size="13" text-anchor="end" fill="currentColor" font-weight="400">12 Vrms</text>
+<text x="78.0" y="272.0" font-size="13" text-anchor="end" fill="currentColor" font-weight="400">60 Hz</text>
+<line x1="200.0" y1="280.0" x2="249.7" y2="237.9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="274.9" y1="216.6" x2="330.0" y2="170.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<polygon points="259.4,249.4 240.0,226.5 274.9,216.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="286.9" y1="226.1" x2="267.5" y2="203.2" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="244.3" y="205.6" font-size="15" text-anchor="end" fill="#2563eb" font-weight="700">D2</text>
+<line x1="330.0" y1="170.0" x2="379.7" y2="212.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="404.9" y1="233.4" x2="460.0" y2="280.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<polygon points="370.0,223.5 389.4,200.6 404.9,233.4" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="397.5" y1="246.8" x2="416.9" y2="223.9" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="415.7" y="205.6" font-size="15" text-anchor="start" fill="#2563eb" font-weight="700">D1</text>
+<line x1="200.0" y1="280.0" x2="249.7" y2="322.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="274.9" y1="343.4" x2="330.0" y2="390.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<polygon points="240.0,333.5 259.4,310.6 274.9,343.4" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="267.5" y1="356.8" x2="286.9" y2="333.9" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="244.3" y="364.4" font-size="15" text-anchor="end" fill="#2563eb" font-weight="700">D3</text>
+<line x1="330.0" y1="390.0" x2="379.7" y2="347.9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="404.9" y1="326.6" x2="460.0" y2="280.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<polygon points="389.4,359.4 370.0,336.5 404.9,326.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="416.9" y1="336.1" x2="397.5" y2="313.2" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="415.7" y="364.4" font-size="15" text-anchor="start" fill="#2563eb" font-weight="700">D4</text>
+<text x="317.0" y="158.0" font-size="15" text-anchor="end" fill="currentColor" font-weight="700">A</text>
+<text x="317.0" y="416.0" font-size="15" text-anchor="end" fill="currentColor" font-weight="700">B</text>
+<text x="186.0" y="285.0" font-size="15" text-anchor="end" fill="currentColor" font-weight="700">C</text>
+<text x="473.0" y="267.0" font-size="15" text-anchor="start" fill="currentColor" font-weight="700">D</text>
+<line x1="200.0" y1="280.0" x2="200.0" y2="312.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="200.0" y1="312.0" x2="200.0" y2="322.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.0" y1="322.0" x2="212.0" y2="322.0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="192.5" y1="328.0" x2="207.5" y2="328.0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="196.0" y1="334.0" x2="204.0" y2="334.0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+<text x="184.0" y="342.0" font-size="13" text-anchor="end" fill="#64748b" font-weight="400">0 V</text>
+<line x1="460.0" y1="280.0" x2="460.0" y2="382.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<polyline points="460.0,382.0 470.0,386.0 450.0,394.0 470.0,402.0 450.0,410.0 470.0,418.0 450.0,426.0 460.0,430.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+<line x1="460.0" y1="430.0" x2="460.0" y2="438.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="460.0" y1="438.0" x2="460.0" y2="448.0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<line x1="448.0" y1="448.0" x2="472.0" y2="448.0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="452.5" y1="454.0" x2="467.5" y2="454.0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="456.0" y1="460.0" x2="464.0" y2="460.0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+<text x="482.0" y="394.0" font-size="14" text-anchor="start" fill="currentColor" font-weight="700">R1</text>
+<text x="482.0" y="414.0" font-size="13" text-anchor="start" fill="currentColor" font-weight="400">649 Ω</text>
+<text x="460.0" y="492.0" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">另一个地符号 —— 和 C 端是同一个节点</text>
+<rect x="610" y="100" width="330" height="240" rx="12" fill="#e9eef5" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="628" y="118" width="294" height="140" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="664.8" y1="118.0" x2="664.8" y2="258.0" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="701.5" y1="118.0" x2="701.5" y2="258.0" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="738.2" y1="118.0" x2="738.2" y2="258.0" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="775.0" y1="118.0" x2="775.0" y2="258.0" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="811.8" y1="118.0" x2="811.8" y2="258.0" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="848.5" y1="118.0" x2="848.5" y2="258.0" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="885.2" y1="118.0" x2="885.2" y2="258.0" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="628.0" y1="164.7" x2="922.0" y2="164.7" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="628.0" y1="211.3" x2="922.0" y2="211.3" stroke="#e3e9f1" stroke-width="1" stroke-linecap="round"/>
+<line x1="628.0" y1="242.0" x2="922.0" y2="242.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="634.0" y="257.0" font-size="11" text-anchor="start" fill="#64748b" font-weight="400">0 V</text>
+<polyline points="636.0,242.0 637.2,236.8 638.3,231.5 639.5,226.4 640.6,221.2 641.8,216.1 643.0,211.1 644.1,206.2 645.3,201.3 646.4,196.6 647.6,192.0 648.7,187.5 649.9,183.2 651.1,179.1 652.2,175.1 653.4,171.3 654.5,167.7 655.7,164.3 656.9,161.1 658.0,158.1 659.2,155.4 660.3,152.9 661.5,150.6 662.6,148.6 663.8,146.9 665.0,145.4 666.1,144.2 667.3,143.2 668.4,142.5 669.6,142.1 670.8,142.0 671.9,142.1 673.1,142.5 674.2,143.2 675.4,144.2 676.5,145.4 677.7,146.9 678.9,148.6 680.0,150.6 681.2,152.9 682.3,155.4 683.5,158.1 684.6,161.1 685.8,164.3 687.0,167.7 688.1,171.3 689.3,175.1 690.4,179.1 691.6,183.2 692.8,187.5 693.9,192.0 695.1,196.6 696.2,201.3 697.4,206.2 698.5,211.1 699.7,216.1 700.9,221.2 702.0,226.4 703.2,231.5 704.3,236.8 705.5,242.0 706.7,236.8 707.8,231.5 709.0,226.4 710.1,221.2 711.3,216.1 712.5,211.1 713.6,206.2 714.8,201.3 715.9,196.6 717.1,192.0 718.2,187.5 719.4,183.2 720.6,179.1 721.7,175.1 722.9,171.3 724.0,167.7 725.2,164.3 726.4,161.1 727.5,158.1 728.7,155.4 729.8,152.9 731.0,150.6 732.1,148.6 733.3,146.9 734.5,145.4 735.6,144.2 736.8,143.2 737.9,142.5 739.1,142.1 740.2,142.0 741.4,142.1 742.6,142.5 743.7,143.2 744.9,144.2 746.0,145.4 747.2,146.9 748.4,148.6 749.5,150.6 750.7,152.9 751.8,155.4 753.0,158.1 754.1,161.1 755.3,164.3 756.5,167.7 757.6,171.3 758.8,175.1 759.9,179.1 761.1,183.2 762.3,187.5 763.4,192.0 764.6,196.6 765.7,201.3 766.9,206.2 768.0,211.1 769.2,216.1 770.4,221.2 771.5,226.4 772.7,231.5 773.8,236.8 775.0,242.0 776.2,236.8 777.3,231.5 778.5,226.4 779.6,221.2 780.8,216.1 782.0,211.1 783.1,206.2 784.3,201.3 785.4,196.6 786.6,192.0 787.7,187.5 788.9,183.2 790.1,179.1 791.2,175.1 792.4,171.3 793.5,167.7 794.7,164.3 795.9,161.1 797.0,158.1 798.2,155.4 799.3,152.9 800.5,150.6 801.6,148.6 802.8,146.9 804.0,145.4 805.1,144.2 806.3,143.2 807.4,142.5 808.6,142.1 809.8,142.0 810.9,142.1 812.1,142.5 813.2,143.2 814.4,144.2 815.5,145.4 816.7,146.9 817.9,148.6 819.0,150.6 820.2,152.9 821.3,155.4 822.5,158.1 823.6,161.1 824.8,164.3 826.0,167.7 827.1,171.3 828.3,175.1 829.4,179.1 830.6,183.2 831.8,187.5 832.9,192.0 834.1,196.6 835.2,201.3 836.4,206.2 837.5,211.1 838.7,216.1 839.9,221.2 841.0,226.4 842.2,231.5 843.3,236.8 844.5,242.0 845.7,236.8 846.8,231.5 848.0,226.4 849.1,221.2 850.3,216.1 851.5,211.1 852.6,206.2 853.8,201.3 854.9,196.6 856.1,192.0 857.2,187.5 858.4,183.2 859.6,179.1 860.7,175.1 861.9,171.3 863.0,167.7 864.2,164.3 865.4,161.1 866.5,158.1 867.7,155.4 868.8,152.9 870.0,150.6 871.1,148.6 872.3,146.9 873.5,145.4 874.6,144.2 875.8,143.2 876.9,142.5 878.1,142.1 879.2,142.0 880.4,142.1 881.6,142.5 882.7,143.2 883.9,144.2 885.0,145.4 886.2,146.9 887.4,148.6 888.5,150.6 889.7,152.9 890.8,155.4 892.0,158.1 893.1,161.1 894.3,164.3 895.5,167.7 896.6,171.3 897.8,175.1 898.9,179.1 900.1,183.2 901.3,187.5 902.4,192.0 903.6,196.6 904.7,201.3 905.9,206.2 907.0,211.1 908.2,216.1 909.4,221.2 910.5,226.4 911.7,231.5 912.8,236.8 914.0,242.0" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="775.0" y="276.0" font-size="14" text-anchor="middle" fill="#1e293b" font-weight="700">CH-A 对地电压</text>
+<text x="775.0" y="296.0" font-size="12" text-anchor="middle" fill="#475569" font-weight="400">全波整流 · 峰值 ≈ 12√2 − 1.4 ≈ 15.6 V</text>
+<text x="775.0" y="314.0" font-size="12" text-anchor="middle" fill="#475569" font-weight="400">频率 120 Hz（输入的 2 倍）</text>
+<circle cx="640" cy="348" r="7" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="740" cy="348" r="7" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="628.0" y="353.0" font-size="12" text-anchor="end" fill="currentColor" font-weight="600">CH-A</text>
+<text x="752.0" y="353.0" font-size="12" text-anchor="start" fill="currentColor" font-weight="600">GND</text>
+<line x1="640.0" y1="348.0" x2="640.0" y2="410.0" stroke="#f97316" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="640.0" y1="410.0" x2="530.0" y2="410.0" stroke="#f97316" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="530.0" y1="410.0" x2="530.0" y2="280.0" stroke="#f97316" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="530.0" y1="280.0" x2="472.0" y2="280.0" stroke="#f97316" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="460" cy="280" r="4.5" fill="#f97316"/>
+<text x="544.0" y="396.0" font-size="12" text-anchor="start" fill="#c2410c" font-weight="400">CH-A 探针接 D 点</text>
+<line x1="740.0" y1="348.0" x2="740.0" y2="438.0" stroke="#10b981" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="740.0" y1="438.0" x2="470.0" y2="438.0" stroke="#10b981" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="460" cy="438" r="4.5" fill="#10b981"/>
+<text x="640.0" y="462.0" font-size="12" text-anchor="middle" fill="#047857" font-weight="400">地夹接同一个地</text>
+</svg>

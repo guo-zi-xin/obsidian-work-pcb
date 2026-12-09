@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>器件高频问答（二极管·三极管·MOS）</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="硬件笔记"/><meta property="og:title" content="器件高频问答（二极管·三极管·MOS）"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="器件高频问答（二极管·三极管·MOS）"/><meta name="twitter:description" content="器件高频问答：二极管 · 三极管 · MOS 20 道面试常考题，答案按「结论 → 原因 → 应用」三段式组织：先给判断，再说机理，最后落到选型和电路上。面试前一天过一遍，每题能用自己的话说出这三段就够了。 怎么用： 先看题目自问自答，卡壳的题目标个记号； 对照答案只记结论句和数字； 面试前十分钟只翻 ## 常见错法。 原稿编号有跳号（缺 Q8，Q21 之后中断），这里按出现顺序重排为 Q1–Q20，内容只做了断句、错字和公式格式整理。 一、二极管 面试官通常不会只问「二极管是什么」，而是沿「原理—参数—选型—应用」逐层深入。把 PN 结的物理过程讲清楚，后面的参数和应用自然能串起来。 Q1 ..."/><meta property="og:description" content="器件高频问答：二极管 · 三极管 · MOS 20 道面试常考题，答案按「结论 → 原因 → 应用」三段式组织：先给判断，再说机理，最后落到选型和电路上。面试前一天过一遍，每题能用自己的话说出这三段就够了。 怎么用： 先看题目自问自答，卡壳的题目标个记号； 对照答案只记结论句和数字； 面试前十分钟只翻 ## 常见错法。 原稿编号有跳号（缺 Q8，Q21 之后中断），这里按出现顺序重排为 Q1–Q20，内容只做了断句、错字和公式格式整理。 一、二极管 面试官通常不会只问「二极管是什么」，而是沿「原理—参数—选型—应用」逐层深入。把 PN 结的物理过程讲清楚，后面的参数和应用自然能串起来。 Q1 ..."/><meta property="og:image:alt" content="器件高频问答：二极管 · 三极管 · MOS 20 道面试常考题，答案按「结论 → 原因 → 应用」三段式组织：先给判断，再说机理，最后落到选型和电路上。面试前一天过一遍，每题能用自己的话说出这三段就够了。 怎么用： 先看题目自问自答，卡壳的题目标个记号； 对照答案只记结论句和数字； 面试前十分钟只翻 ## 常见错法。 原稿编号有跳号（缺 Q8，Q21 之后中断），这里按出现顺序重排为 Q1–Q20，内容只做了断句、错字和公式格式整理。 一、二极管 面试官通常不会只问「二极管是什么」，而是沿「原理—参数—选型—应用」逐层深入。把 PN 结的物理过程讲清楚，后面的参数和应用自然能串起来。 Q1 ..."/><meta property="twitter:domain" content="guo-zi-xin.github.io/obsidian-work-pcb"/><meta property="og:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/面试复习/器件高频问答（二极管·三极管·MOS）"/><meta property="twitter:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/面试复习/器件高频问答（二极管·三极管·MOS）"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="器件高频问答：二极管 · 三极管 · MOS 20 道面试常考题，答案按「结论 → 原因 → 应用」三段式组织：先给判断，再说机理，最后落到选型和电路上。面试前一天过一遍，每题能用自己的话说出这三段就够了。 怎么用： 先看题目自问自答，卡壳的题目标个记号； 对照答案只记结论句和数字； 面试前十分钟只翻 ## 常见错法。 原稿编号有跳号（缺 Q8，Q21 之后中断），这里按出现顺序重排为 Q1–Q20，内容只做了断句、错字和公式格式整理。 一、二极管 面试官通常不会只问「二极管是什么」，而是沿「原理—参数—选型—应用」逐层深入。把 PN 结的物理过程讲清楚，后面的参数和应用自然能串起来。 Q1 ..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvb2JzaWRpYW4td29yay1wY2Ivb2JzaWRpYW4td29yay1wY2IvcXVhcnR6L3F1YXJ0ei9jb21wb25lbnRzL3N0eWxlcyIsInNvdXJjZXMiOlsibWVybWFpZC5pbmxpbmUuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTs7O0FBS0Y7RUFDRTtFQUNBOzs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcG9zaXRpb246IHJlbGF0aXZlO1xuICAgICAgdHJhbnNmb3JtLW9yaWdpbjogMCAwO1xuICAgICAgdHJhbnNpdGlvbjogdHJhbnNmb3JtIDAuMXMgZWFzZTtcbiAgICAgIG92ZXJmbG93OiB2aXNpYmxlO1xuICAgICAgbWluLWhlaWdodDogMjAwcHg7XG4gICAgICBtaW4td2lkdGg6IDIwMHB4O1xuXG4gICAgICBwcmUge1xuICAgICAgICBtYXJnaW46IDA7XG4gICAgICAgIGJvcmRlcjogbm9uZTtcbiAgICAgIH1cblxuICAgICAgc3ZnIHtcbiAgICAgICAgbWF4LXdpZHRoOiBub25lO1xuICAgICAgICBoZWlnaHQ6IGF1dG87XG4gICAgICB9XG4gICAgfVxuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRyb2xzIHtcbiAgICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgICAgIGJvdHRvbTogMjBweDtcbiAgICAgIHJpZ2h0OiAyMHB4O1xuICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgIGdhcDogOHB4O1xuICAgICAgcGFkZGluZzogOHB4O1xuICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgIGJvcmRlci1yYWRpdXM6IDZweDtcbiAgICAgIGJveC1zaGFkb3c6IDAgMnB4IDRweCByZ2JhKDAsIDAsIDAsIDAuMSk7XG4gICAgICB6LWluZGV4OiAyO1xuXG4gICAgICAubWVybWFpZC1jb250cm9sLWJ1dHRvbiB7XG4gICAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gICAgICAgIGp1c3RpZnktY29udGVudDogY2VudGVyO1xuICAgICAgICB3aWR0aDogMzJweDtcbiAgICAgICAgaGVpZ2h0OiAzMnB4O1xuICAgICAgICBwYWRkaW5nOiAwO1xuICAgICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICAgIGNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgICAgICAgYm9yZGVyLXJhZGl1czogNHB4O1xuICAgICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgICAgIGZvbnQtc2l6ZTogMTZweDtcbiAgICAgICAgZm9udC1mYW1pbHk6IHZhcigtLWJvZHlGb250KTtcbiAgICAgICAgdHJhbnNpdGlvbjogYWxsIDAuMnMgZWFzZTtcblxuICAgICAgICAmOmhvdmVyIHtcbiAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICB9XG5cbiAgICAgICAgJjphY3RpdmUge1xuICAgICAgICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgxcHgpO1xuICAgICAgICB9XG5cbiAgICAgICAgLy8gU3R5bGUgdGhlIHJlc2V0IGJ1dHRvbiBkaWZmZXJlbnRseVxuICAgICAgICAmOm50aC1jaGlsZCgyKSB7XG4gICAgICAgICAgd2lkdGg6IGF1dG87XG4gICAgICAgICAgcGFkZGluZzogMCAxMnB4O1xuICAgICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgfVxuICAgICAgfVxuICAgIH1cbiAgfVxufVxuIl19 */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://guo-zi-xin.github.io/obsidian-work-pcb/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/面试复习/器件高频问答（二极管·三极管·MOS）-og-image.webp"/><meta property="og:image:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/面试复习/器件高频问答（二极管·三极管·MOS）-og-image.webp"/><meta name="twitter:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/面试复习/器件高频问答（二极管·三极管·MOS）-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="面试复习/器件高频问答（二极管·三极管·MOS）"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">硬件笔记</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-84"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-84" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../面试复习/">面试复习</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>器件高频问答（二极管·三极管·MOS）</a></div></nav><h1 class="article-title">器件高频问答（二极管·三极管·MOS）</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-03T19:01:00.000Z">Dec 03, 2026</time><span>24 min read</span></p><ul class="tags"><li><a href="../tags/面试复习" class="internal tag-link">面试复习</a></li><li><a href="../tags/半导体器件" class="internal tag-link">半导体器件</a></li><li><a href="../tags/面试题" class="internal tag-link">面试题</a></li></ul></div></div><article class="popover-hint"><h1 id="器件高频问答二极管--三极管--mos">器件高频问答：二极管 · 三极管 · MOS<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#器件高频问答二极管--三极管--mos" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote>
+<p>20 道面试常考题，答案按「结论 → 原因 → 应用」三段式组织：先给判断，再说机理，最后落到选型和电路上。面试前一天过一遍，每题能用自己的话说出这三段就够了。</p>
+</blockquote>
+<p><strong>怎么用</strong>：</p>
+<ol>
+<li>先看题目自问自答，卡壳的题目标个记号；</li>
+<li>对照答案只记<strong>结论句</strong>和<strong>数字</strong>；</li>
+<li>面试前十分钟只翻 <code>## 常见错法</code>。</li>
+</ol>
+<blockquote>
+<p>原稿编号有跳号（缺 Q8，Q21 之后中断），这里按出现顺序重排为 Q1–Q20，内容只做了断句、错字和公式格式整理。</p>
+</blockquote>
+<hr/>
+<h2 id="一二极管">一、二极管<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#一二极管" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>面试官通常不会只问「二极管是什么」，而是沿「原理—参数—选型—应用」逐层深入。把 PN 结的物理过程讲清楚，后面的参数和应用自然能串起来。</p>
+<h3 id="q1-二极管的关键参数有哪些选型时怎么做降额">Q1 二极管的关键参数有哪些？选型时怎么做降额？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q1-二极管的关键参数有哪些选型时怎么做降额" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>按「电压、电流、速度、损耗、热」五条线回答，比逐个背参数名有条理。</p>
+<ul>
+<li><strong>V_RRM（反向重复峰值电压）</strong>：最先要卡的参数，实际承受的反压按 50%–70% 降额；雷击、感性负载场合再留 1.5–2 倍裕量。</li>
+<li><strong>I_F(AV)（正向平均电流）</strong>：手册值是规定壳温、规定散热条件下的值，实际按 50%–70% 降额；同时校核 I_FSM 能否扛住开机浪涌。</li>
+<li><strong>V_F（正向压降）</strong>：决定导通损耗 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，低压大电流场合直接决定效率与温升。</li>
+<li><strong>t_rr（反向恢复时间）</strong>：高频开关的核心指标，恢复过程带来反向恢复电流尖峰和额外损耗。</li>
+<li><strong>热</strong>：结温、热阻、封装散热能力，决定同一只管子实际能扛多少电流。</li>
+</ul>
+<h3 id="q2-普通整流管快恢复管肖特基管开关管怎么选">Q2 普通整流管、快恢复管、肖特基管、开关管怎么选？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q2-普通整流管快恢复管肖特基管开关管怎么选" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>类型</th><th>结构</th><th>正向压降</th><th>反向恢复</th><th>反向耐压</th><th>典型用途</th></tr></thead><tbody><tr><td>普通整流管</td><td>PN 结</td><td>0.8–1.0 V</td><td>慢（μs 级）</td><td>高（可达 kV）</td><td>工频整流、电源输入整流</td></tr><tr><td>快恢复管</td><td>PN 结 + 掺金/铂</td><td>1.0–1.5 V</td><td>快（几十–几百 ns）</td><td>较高</td><td>开关电源续流、吸收电路</td></tr><tr><td>肖特基管</td><td>金属—半导体结</td><td>0.3–0.5 V</td><td>极快（几乎无少子存储）</td><td>低（一般 ≤100 V）</td><td>低压大电流整流、续流、防反接</td></tr><tr><td>开关管</td><td>PN 结，结电容小</td><td>0.7 V 左右</td><td>很快</td><td>中低</td><td>小信号开关、钳位、逻辑保护</td></tr></tbody></table></div>
+<p><strong>答法</strong>：先按耐压和损耗筛（高压→快恢复，低压大电流→肖特基），再看频率决定 t_rr 够不够，最后校核浪涌和散热。</p>
+<h3 id="q3-稳压二极管应该怎么接为什么不能直接并在电源两端">Q3 稳压二极管应该怎么接？为什么不能直接并在电源两端？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q3-稳压二极管应该怎么接为什么不能直接并在电源两端" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>稳压管工作在<strong>反向击穿区</strong>，必须反向并联在负载两端，并串限流电阻 R：</p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.3339em;vertical-align:-0.4453em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8886em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.3567em;margin-left:-0.0785em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">Z</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1433em;"><span></span></span></span></span></span></span><span class="mbin mtight">+</span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.3567em;margin-left:-0.0785em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1433em;"><span></span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.4103em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3281em;"><span style="top:-2.357em;margin-left:-0.2222em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">in</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.143em;"><span></span></span></span></span></span></span><span class="mbin mtight">−</span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.3567em;margin-left:-0.2222em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">Z</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1433em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.4453em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></p>
+<p>其中 I_Z 要在手册给出的最小稳定电流与最大允许电流之间。</p>
+<p>如果直接并在电源两端，负载电流会全部由稳压管承担；输入偏高或负载断开时电流超过最大允许值，管子瞬间热击穿。<strong>稳压管只适合小电流、精度要求不高的场合</strong>，负载电流大时应改用三端稳压器或开关电源。</p>
+<p><strong>算例（仿真读数）</strong>：12 V 经 R1 = 240 Ω 给 ZPD4.7 稳压管和一条 LED 支路供电——</p>
+<p><img src="../静态文件/面试复习/01-稳压管-LED-仿真读数.svg" width="760" height="auto" alt/></p>
+<p>R1 上流 30.3 mA，LED 支路分走 21.4 mA，稳压管只分到 8.9 mA（功耗约 42 mW）。这就是稳压管接法的正常状态：<strong>管的电流是”剩下的那一点”</strong>，负载一重或 R1 压降不够，剩下的电流就掉到最小稳定电流以下，失去稳压。</p>
+<p>**追问：输入波动时稳压效果怎么算？**稳压能力取决于 R 上的压降余量——余量不足时输入一跌就失去稳压；R 过大则带载能力差，R 过小则空载时稳压管功耗超标。两点要同时校核。</p>
+<h3 id="q4-二极管在电路中有哪些典型用法">Q4 二极管在电路中有哪些典型用法？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q4-二极管在电路中有哪些典型用法" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>整流</strong>：把交流变为脉动直流，配合电容滤波。</li>
+<li><strong>续流</strong>：为继电器线圈、电感、电机等感性负载提供电流通路，吸收反向电动势。</li>
+<li><strong>钳位</strong>：把某点电位限制在指定范围，如 ADC 输入前钳位到电源与地。</li>
+<li><strong>防反接</strong>：串在电源输入端，防止电源接反损坏后级。</li>
+<li><strong>稳压与基准</strong>：稳压管提供简单基准或过压保护。</li>
+</ul>
+<h3 id="q5-用二极管做防反接有什么缺点怎么改进">Q5 用二极管做防反接有什么缺点？怎么改进？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q5-用二极管做防反接有什么缺点怎么改进" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>缺点</strong>：二极管串在主回路上，压降固定（肖特基也有 0.3–0.5 V），大电流时损耗 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span> 很大。例如 5 A 负载用肖特基、压降 0.4 V，损耗 2 W，还要额外考虑散热和压降引起的后级欠压。</p>
+<p><strong>改进</strong>：</p>
+<ul>
+<li><strong>PMOS 高端防反接</strong>：源极接输入，栅极经电阻接地并用稳压管限制 V_GS；正常上电时 V_GS 足够导通，压降从 V_F 降为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0385em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">d</span><span class="mord mathnormal mtight">s</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">n</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span></span></span></span>，几毫欧的管子在大电流下损耗可降到几十毫瓦。</li>
+<li><strong>NMOS 低端防反接</strong>：把 MOS 放在回路低端，驱动简单、<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0385em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">d</span><span class="mord mathnormal mtight">s</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">n</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span></span></span></span> 更小，但后级地电位会浮动，只适合后级与外部完全隔离的场合。</li>
+</ul>
+<h3 id="q6-续流二极管为什么不能省选型要注意什么">Q6 续流二极管为什么不能省？选型要注意什么？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q6-续流二极管为什么不能省选型要注意什么" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>电感电流不能突变，开关或三极管关断瞬间，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">i</span><span class="mord">/</span><span class="mord mathnormal">d</span><span class="mord mathnormal">t</span></span></span></span> 会产生远高于电源电压的反向电动势；没有通路就会加在开关器件两端，造成雪崩击穿甚至击穿栅极。续流二极管提供低阻通路，把储能以电流形式释放掉。</p>
+<p><strong>选型要点</strong>：</p>
+<ul>
+<li>反向耐压大于可能的最高反压，并留 1.5 倍以上裕量；</li>
+<li>正向电流按续流期间的实际电流有效值核算；</li>
+<li>高频场合必须用快恢复或肖特基，普通整流管的反向恢复会造成更大尖峰和损耗；</li>
+<li>布局上续流回路面积尽量小。</li>
+</ul>
+<hr/>
+<h2 id="二三极管bjt">二、三极管（BJT）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二三极管bjt" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>考点集中在「三个工作区怎么判断」和「开关电路怎么设计」：前者是概念题，后者是计算题，面试官经常当场给数字让你算基极电阻。</p>
+<h3 id="q7-三个工作区怎么判断一句话怎么说清">Q7 三个工作区怎么判断？一句话怎么说清？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q7-三个工作区怎么判断一句话怎么说清" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>以 NPN 为例，判断依据是两个 PN 结的偏置状态；PNP 把所有电压极性反过来即可。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>工作区</th><th>发射结</th><th>集电结</th><th>电流关系</th><th>典型用途</th></tr></thead><tbody><tr><td>放大区</td><td>正偏（V_BE≈0.7 V）</td><td>反偏（V_C>V_B）</td><td>I_C=βI_B</td><td>信号放大、恒流源</td></tr><tr><td>饱和区</td><td>正偏</td><td>正偏（V_C&lt;V_B）</td><td>I_C 由外电路决定，不再随 I_B 增大</td><td>开关导通、数字电路</td></tr><tr><td>截止区</td><td>反偏或零偏</td><td>反偏</td><td>I_B≈0，仅有 I_CEO 漏电</td><td>开关断开</td></tr></tbody></table></div>
+<p><strong>口诀</strong>：放大区「一正一反」，饱和区「两正」，截止区「两反」。说完口诀补一句：<strong>饱和后 I_C=βI_B 不再成立，这是最容易答错的地方</strong>。</p>
+<h3 id="q8-用三极管做开关基极电阻怎么算">Q8 用三极管做开关，基极电阻怎么算？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q8-用三极管做开关基极电阻怎么算" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>设计目标是让管子<strong>可靠饱和</strong>，而不是刚好临界饱和。</p>
+<ol>
+<li>由负载求集电极饱和电流：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0385em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">C</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">s</span><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight">t</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">CC</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">C</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>；</li>
+<li>求临界基极电流：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1052em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">C</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">s</span><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight">t</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.05278em;">β</span></span></span></span>；</li>
+<li>取过驱动系数 3–5 倍（常取 5，抗 β 离散和温度变化）：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1052em;vertical-align:-0.3552em;"></span><span class="mord">5</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">C</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">s</span><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight">t</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.05278em;">β</span></span></span></span>；</li>
+<li>求限流电阻：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">in</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.05764em;">BE</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>。</li>
+</ol>
+<p><strong>算例</strong>：V_CC=12 V、负载 120 Ω → I_C(sat)=100 mA；取 β=100，临界 I_B=1 mA，过驱动取 5 mA；驱动电平 3.3 V、V_BE 取 0.7 V → <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">3.3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0.7</span><span class="mclose">)</span><span class="mord">/5</span><span class="mord text"><span class="mord">mA</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">520</span><span class="mspace"> </span><span class="mord">Ω</span></span></span></span>，取标称值 <strong>510 Ω</strong>。</p>
+<p>**追问：为什么不能取太小？**基极电流过大会增加驱动功耗、降低输入阻抗，还可能超过 BE 结最大电流并加深存储时间，开关反而变慢。</p>
+<h3 id="q9-为什么开关电路一定要让管子深度饱和临界饱和有什么问题">Q9 为什么开关电路一定要让管子深度饱和？临界饱和有什么问题？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q9-为什么开关电路一定要让管子深度饱和临界饱和有什么问题" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>临界饱和时 V_CE 处在放大区与饱和区交界，管耗 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.05764em;">CE</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">C</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 较大；且 β 离散、温度变化和负载波动都可能让管子退回放大区，V_CE 抬高、发热加剧。深度饱和后 V_CE(sat) 只有 0.1–0.3 V，管耗很小。</p>
+<p><strong>代价</strong>：饱和越深，基区存储电荷越多，关断时的存储时间越长，开关速度下降。所以高频开关要在「饱和深度」和「开关速度」之间折中，或直接改用 MOS。</p>
+<h3 id="q10-三极管做开关有哪些缺点为什么现在普遍改用-mos">Q10 三极管做开关有哪些缺点？为什么现在普遍改用 MOS？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q10-三极管做开关有哪些缺点为什么现在普遍改用-mos" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>电流驱动</strong>：必须持续提供基极电流，驱动本身有功耗，多路输出时驱动能力成为瓶颈。</li>
+<li><strong>输入阻抗低</strong>：前级负载重，逻辑电平驱动能力不足时容易驱动不到位。</li>
+<li><strong>饱和压降固定</strong>：V_CE(sat) 不随电流线性减小，大电流下损耗明显高于 MOS 的 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1693em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">d</span><span class="mord mathnormal mtight">s</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">n</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span></span></span></span>。</li>
+<li><strong>负温度系数</strong>：温度升高导通更强，并联时容易电流集中形成热失控。</li>
+</ul>
+<p><strong>加分句</strong>：小信号、低成本、低电压、需要电流型控制的场合，三极管仍然常用；但功率开关和电源领域基本已被 MOS 取代。</p>
+<hr/>
+<h2 id="三mos-管">三、MOS 管<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三mos-管" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>MOS 是硬件面试的重点，也是容易失分的地方：<strong>三个工作区的名字与三极管冲突、米勒平台说不清、驱动电阻不会选</strong>，是最常见的三类问题。</p>
+<h3 id="q11-mos-管的结构和导通条件是什么nmos-与-pmos-有什么区别">Q11 MOS 管的结构和导通条件是什么？NMOS 与 PMOS 有什么区别？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q11-mos-管的结构和导通条件是什么nmos-与-pmos-有什么区别" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>MOSFET 是电压控制型器件：栅极与沟道之间隔着氧化层，直流输入阻抗极高（10⁹ Ω 以上），靠栅极电压在半导体表面感应出反型层（沟道）来导通。</p>
+<ul>
+<li><strong>NMOS</strong>：源极接低电位，V_GS>V_GS(th) 时形成 N 型沟道导通；源极是电位最低点，适合低端开关、Buck 下管。</li>
+<li><strong>PMOS</strong>：源极接高电位，V_G&lt;V_S−|V_th| 时导通；源极是电位最高点，适合高端开关、电源防反接。</li>
+</ul>
+<p><strong>易错提醒</strong>：不要笼统说「栅极比源极高就导通」，PMOS 恰好相反；判断时始终看「|V_GS| 是否超过阈值、沟道是否形成」。</p>
+<h3 id="q12-mos-的三个工作区怎么划分为什么说饱和区是陷阱">Q12 MOS 的三个工作区怎么划分？为什么说”饱和区”是陷阱？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q12-mos-的三个工作区怎么划分为什么说饱和区是陷阱" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>MOS 的「饱和区」与 BJT 的「饱和区」含义完全相反：BJT 的饱和是导通压降最小，MOS 的饱和是电流被夹断、相当于恒流源。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>工作区</th><th>条件（NMOS）</th><th>特性</th><th>对应 BJT 概念</th><th>典型用途</th></tr></thead><tbody><tr><td>截止区</td><td>V_GS&lt;V_GS(th)</td><td>仅有极小漏电，相当于断开</td><td>截止区</td><td>开关关断</td></tr><tr><td>可变电阻区（线性区）</td><td>V_GS>V_th 且 V_DS&lt;V_GS−V_th</td><td>R_ds(on) 很小，I_D 随 V_DS 近似线性</td><td>饱和区（导通）</td><td>开关导通、同步整流</td></tr><tr><td>恒流区（饱和区）</td><td>V_GS>V_th 且 V_DS>V_GS−V_th</td><td>I_D 基本只由 V_GS 决定，沟道夹断</td><td>放大区</td><td>线性放大、恒流源、有源负载</td></tr></tbody></table></div>
+<p><strong>一句话收尾</strong>：做开关要让它进入可变电阻区（V_GS 足够高、R_ds(on) 充分低，对应 BJT 的饱和导通）；恒流区（饱和区）留给放大和恒流源。</p>
+<h3 id="q13-mos-的关键参数有哪些选型按什么顺序看">Q13 MOS 的关键参数有哪些？选型按什么顺序看？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q13-mos-的关键参数有哪些选型按什么顺序看" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>V_DSS（漏源击穿电压）</strong>：按实际最高电压的 1.5–2 倍选取，并注意开关尖峰。</li>
+<li><strong>R_ds(on)</strong>：导通损耗 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0611em;vertical-align:-0.247em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-2.453em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span><span class="mord mathnormal mtight">m</span><span class="mord mathnormal mtight">s</span></span></span></span><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0385em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">d</span><span class="mord mathnormal mtight">s</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">n</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span></span></span></span>；手册值通常在 V_GS=10 V、25 ℃ 下测得，高温会上升 1.3–1.8 倍，实际要按最高结温取值。</li>
+<li><strong>I_D、I_DM、SOA</strong>：连续与脉冲电流能力；还要看安全工作区，避免线性区长时间工作。</li>
+<li><strong>Q_g、Q_gs、Q_gd</strong>：栅极电荷决定驱动损耗和开关速度，Q_gd 对应米勒平台。</li>
+<li><strong>C_iss、C_oss、C_rss</strong>：输入、输出、反向传输电容，影响驱动与开关振荡。</li>
+<li><strong>V_GS(th) 与 V_GS 最大值</strong>：阈值电压决定驱动电平；栅源电压一般不得超过 ±20 V。</li>
+</ul>
+<p><strong>选型顺序</strong>：先卡耐压 → 按损耗选 R_ds(on) → 看 Q_g 与封装热阻 → 最后校核 SOA 与成本。</p>
+<h3 id="q14-什么是米勒平台怎么产生的有什么危害">Q14 什么是米勒平台？怎么产生的？有什么危害？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q14-什么是米勒平台怎么产生的有什么危害" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>产生过程</strong>：MOS 的栅漏之间存在寄生电容 C_gd（米勒电容）。开通瞬间漏极电压从高快速下降，dv/dt 通过 C_gd 抽取（或注入）电流，这部分电流抢走了驱动电流，使 V_GS 在一段时间内几乎不变，形成栅压波形上的平台。</p>
+<p><strong>危害</strong>：</p>
+<ul>
+<li>平台期间管子同时承受高电压和大电流，开关损耗集中在这里，是发热的主要来源；</li>
+<li>平台拉长使 dv/dt 变缓，看似 EMI 变好，但损耗上升；反之减小栅阻会让 dv/dt 过冲、振铃和 EMI 恶化；</li>
+<li>半桥电路中，下管开通过快会通过米勒电容把上管栅极抬起来，造成<strong>寄生导通（直通）</strong>。</li>
+</ul>
+<p><strong>抑制</strong>：降低驱动回路阻抗、选 Q_gd 小的管子、合理设置 R_g、必要时加负压关断或有源米勒钳位。</p>
+<h3 id="q15-栅极电阻-r_g-怎么选太大或太小分别有什么问题">Q15 栅极电阻 R_g 怎么选？太大或太小分别有什么问题？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q15-栅极电阻-r_g-怎么选太大或太小分别有什么问题" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>R_g 的作用是限制栅极充放电峰值电流、抑制栅极回路的寄生 LC 振荡、调节 dv/dt 与 EMI。没有万能值，通常几欧到几十欧：高速电源取几欧到十几欧，普通负载可到几十到几百欧。</p>
+<ul>
+<li><strong>R_g 过小</strong>：开关快，di/dt、dv/dt 大，振铃严重、EMI 超标，栅极易受干扰误触发。</li>
+<li><strong>R_g 过大</strong>：充放电变慢，米勒平台拉长，开关损耗显著上升，管子发热甚至热失控。</li>
+</ul>
+<p><strong>工程做法</strong>：开通与关断分别用不同电阻（关断电阻更小，加快关断避免直通），用实测栅极波形和管壳温升定最终值；驱动到栅极的走线要短、回路面积要小。</p>
+<h3 id="q16-mos-内部的体二极管有什么用有什么风险">Q16 MOS 内部的体二极管有什么用？有什么风险？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q16-mos-内部的体二极管有什么用有什么风险" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>功率 MOS 在结构上天然存在一个寄生二极管（体二极管）：NMOS 由源极指向漏极，PMOS 由漏极指向源极。</p>
+<ul>
+<li><strong>作用</strong>：为感性负载提供续流通路，在 Buck 死区时间内承担续流，也在电机驱动、H 桥中起钳位作用，是电路能正常工作的必要条件。</li>
+<li><strong>风险</strong>：体二极管的反向恢复特性通常较差，反向恢复电荷大、时间长；高频硬开关场合续流损耗大，还可能因反向恢复引起桥臂直通和电压尖峰。</li>
+</ul>
+<p><strong>对策</strong>：高频场合外并快恢复或肖特基分担续流；同步整流结构下用低边 MOS 沟道导通代替体二极管；必要时选体二极管特性优化过的器件。</p>
+<h3 id="q17-mos-管并联要注意什么为什么说它比三极管适合并联">Q17 MOS 管并联要注意什么？为什么说它比三极管适合并联？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q17-mos-管并联要注意什么为什么说它比三极管适合并联" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>MOS 的 R_ds(on) 具有<strong>正温度系数</strong>：温度升高电阻变大，电流自动向较冷的管子转移，天然均流、不易热失控；而 BJT 的 V_BE 是负温度系数，热管电流更大，容易电流集中烧毁。</p>
+<p><strong>并联工程要点</strong>：</p>
+<ul>
+<li>功率回路与栅极回路都要对称布局，走线等长、回路面积一致，避免寄生电感差异造成动态不均流；</li>
+<li>每只管子单独串栅极电阻，抑制管间振荡，不要共用一只；</li>
+<li>尽量选同批次、同型号，V_GS(th) 与 R_ds(on) 分散度小的更好；</li>
+<li>降额使用，按总电流的 70%–80% 配置并联数量，并校核均流后的最高结温。</li>
+</ul>
+<h3 id="q18-mos-栅极为什么不能悬空实际电路怎么保护">Q18 MOS 栅极为什么不能悬空？实际电路怎么保护？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q18-mos-栅极为什么不能悬空实际电路怎么保护" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>栅极与沟道之间是很薄的氧化层，输入阻抗极高；栅极悬空时极易积累静电电荷，几伏到几十伏就能把氧化层击穿，形成永久损伤。悬空栅极还会受 dv/dt 耦合而误开通。</p>
+<ul>
+<li>栅源之间加 10–100 kΩ 下拉（NMOS）或上拉（PMOS），保证驱动未上电时处于确定的关断状态；</li>
+<li>栅源并 TVS 或稳压管，钳位过压尖峰；</li>
+<li>驱动与栅极之间串 R_g，并在靠近栅源处布置去耦、走线短回路；</li>
+<li>生产和维修环节做好防静电，器件存放用防静电袋。</li>
+</ul>
+<hr/>
+<h2 id="四综合对比">四、综合对比<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#四综合对比" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>这一部分面试官用来判断你是「背过知识点」还是「做过设计」，回答务必落到具体参数、计算或排查步骤上。</p>
+<h3 id="q19-bjt-与-mosfet-的本质区别是什么">Q19 BJT 与 MOSFET 的本质区别是什么？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q19-bjt-与-mosfet-的本质区别是什么" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>对比项</th><th>BJT（三极管）</th><th>MOSFET（MOS 管）</th></tr></thead><tbody><tr><td>控制方式</td><td>电流控制，需持续基极电流</td><td>电压控制，稳态栅极几乎无电流</td></tr><tr><td>输入阻抗</td><td>低，前级负载重</td><td>极高，驱动功率小</td></tr><tr><td>导通表现</td><td>V_CE(sat) 近似固定 0.1–0.3 V</td><td>R_ds(on) 导通，压降随电流线性变化</td></tr><tr><td>温度特性</td><td>负温度系数，易热失控</td><td>R_ds(on) 正温度系数，适合并联</td></tr><tr><td>开关速度</td><td>较慢，有存储时间</td><td>快，受栅极电荷限制</td></tr><tr><td>驱动电路</td><td>简单，电阻限流即可</td><td>需要专用驱动，注意米勒与自举</td></tr><tr><td>适用场景</td><td>电压低、电流小、低成本</td><td>速度快、电流大</td></tr></tbody></table></div>
+<h3 id="q20-电源防反接有哪几种方案怎么取舍">Q20 电源防反接有哪几种方案？怎么取舍？<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#q20-电源防反接有哪几种方案怎么取舍" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>按「压降—成本—可靠性」排序取舍：</p>
+<ul>
+<li><strong>串二极管</strong>：最简单最便宜，但压降大、损耗高，只适合小电流；</li>
+<li><strong>PMOS 高端防反接</strong>：压降小、损耗低，需要处理好栅源钳位，适合中大电流；</li>
+<li><strong>NMOS 低端防反接</strong>：R_ds(on) 更小、成本更低，但地电位浮动，后级不能与外部共地；</li>
+<li><strong>理想二极管 / ORing 控制器</strong>：用 MOS 替代二极管做防反接或多电源合路，压降只有 I·R_ds(on)，成本最高，适合电池、冗余电源。</li>
+</ul>
+<hr/>
+<h2 id="常见错法">常见错法<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#常见错法" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>把「降额」说成「留一点余量」——面试官要听的是具体百分比和校核项（V_RRM 50%–70%、I_F 50%–70%），以及 I_FSM 浪涌。</li>
+<li>稳压管直接并在电源两端；或算 R 时只考虑 I_L、忘了 I_Z。</li>
+<li>把 MOS 的「饱和区」当成 BJT 的「饱和区」（一个是恒流源，一个是导通压降最小）。</li>
+<li>说「栅极电压比源极高就导通」——PMOS 正好相反，要按 |V_GS| 判。</li>
+<li>基极电阻按临界饱和算（I_B=I_C/β），不留 3–5 倍过驱动，量产时 β 离散直接翻车。</li>
+<li>认为续流二极管「可有可无」，或高频场合拿 1N4007 当续流管。</li>
+<li>并联 MOS 共用一只栅极电阻，或不同批次混用。</li>
+<li>栅极悬空调试，静电打坏氧化层还以为是「管子质量问题」。</li>
+</ul>
+<h2 id="小结">小结<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#小结" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>二极管：<strong>先卡耐压，再看损耗与 t_rr</strong>；防反接优先 PMOS，续流看频率选类型。</li>
+<li>三极管：<strong>口诀 + 饱和后 I_C≠βI_B</strong>；开关设计四步，过驱动取 3–5 倍。</li>
+<li>MOS：<strong>电压驱动、R_ds(on) 正温度系数、米勒平台是损耗大头</strong>；选型顺序是耐压 → 损耗 → 驱动电荷 → 热。</li>
+<li>对比题永远落到参数：V_CE(sat) vs I·R_ds(on)、存储时间 vs 栅极电荷、负温度系数 vs 正温度系数。</li>
+</ul>
+<h2 id="相关">相关<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../半导体器件/二极管" class="internal alias" data-slug="半导体器件/二极管">二极管</a></li>
+<li><a href="../半导体器件/三极管" class="internal alias" data-slug="半导体器件/三极管">三极管（BJT）</a></li>
+<li><a href="../面试复习/电阻电容电感-一页速记" class="internal alias" data-slug="面试复习/电阻电容电感-一页速记">电阻·电容·电感 一页速记</a></li>
+<li><a href="../面试复习/工程计算清单" class="internal alias" data-slug="面试复习/工程计算清单">工程计算清单</a></li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-36" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#器件高频问答二极管--三极管--mos" data-for="器件高频问答二极管--三极管--mos">器件高频问答：二极管 · 三极管 · MOS</a></li><li class="depth-1"><a href="#一二极管" data-for="一二极管">一、二极管</a></li><li class="depth-2"><a href="#q1-二极管的关键参数有哪些选型时怎么做降额" data-for="q1-二极管的关键参数有哪些选型时怎么做降额">Q1 二极管的关键参数有哪些？选型时怎么做降额？</a></li><li class="depth-2"><a href="#q2-普通整流管快恢复管肖特基管开关管怎么选" data-for="q2-普通整流管快恢复管肖特基管开关管怎么选">Q2 普通整流管、快恢复管、肖特基管、开关管怎么选？</a></li><li class="depth-2"><a href="#q3-稳压二极管应该怎么接为什么不能直接并在电源两端" data-for="q3-稳压二极管应该怎么接为什么不能直接并在电源两端">Q3 稳压二极管应该怎么接？为什么不能直接并在电源两端？</a></li><li class="depth-2"><a href="#q4-二极管在电路中有哪些典型用法" data-for="q4-二极管在电路中有哪些典型用法">Q4 二极管在电路中有哪些典型用法？</a></li><li class="depth-2"><a href="#q5-用二极管做防反接有什么缺点怎么改进" data-for="q5-用二极管做防反接有什么缺点怎么改进">Q5 用二极管做防反接有什么缺点？怎么改进？</a></li><li class="depth-2"><a href="#q6-续流二极管为什么不能省选型要注意什么" data-for="q6-续流二极管为什么不能省选型要注意什么">Q6 续流二极管为什么不能省？选型要注意什么？</a></li><li class="depth-1"><a href="#二三极管bjt" data-for="二三极管bjt">二、三极管（BJT）</a></li><li class="depth-2"><a href="#q7-三个工作区怎么判断一句话怎么说清" data-for="q7-三个工作区怎么判断一句话怎么说清">Q7 三个工作区怎么判断？一句话怎么说清？</a></li><li class="depth-2"><a href="#q8-用三极管做开关基极电阻怎么算" data-for="q8-用三极管做开关基极电阻怎么算">Q8 用三极管做开关，基极电阻怎么算？</a></li><li class="depth-2"><a href="#q9-为什么开关电路一定要让管子深度饱和临界饱和有什么问题" data-for="q9-为什么开关电路一定要让管子深度饱和临界饱和有什么问题">Q9 为什么开关电路一定要让管子深度饱和？临界饱和有什么问题？</a></li><li class="depth-2"><a href="#q10-三极管做开关有哪些缺点为什么现在普遍改用-mos" data-for="q10-三极管做开关有哪些缺点为什么现在普遍改用-mos">Q10 三极管做开关有哪些缺点？为什么现在普遍改用 MOS？</a></li><li class="depth-1"><a href="#三mos-管" data-for="三mos-管">三、MOS 管</a></li><li class="depth-2"><a href="#q11-mos-管的结构和导通条件是什么nmos-与-pmos-有什么区别" data-for="q11-mos-管的结构和导通条件是什么nmos-与-pmos-有什么区别">Q11 MOS 管的结构和导通条件是什么？NMOS 与 PMOS 有什么区别？</a></li><li class="depth-2"><a href="#q12-mos-的三个工作区怎么划分为什么说饱和区是陷阱" data-for="q12-mos-的三个工作区怎么划分为什么说饱和区是陷阱">Q12 MOS 的三个工作区怎么划分？为什么说”饱和区”是陷阱？</a></li><li class="depth-2"><a href="#q13-mos-的关键参数有哪些选型按什么顺序看" data-for="q13-mos-的关键参数有哪些选型按什么顺序看">Q13 MOS 的关键参数有哪些？选型按什么顺序看？</a></li><li class="depth-2"><a href="#q14-什么是米勒平台怎么产生的有什么危害" data-for="q14-什么是米勒平台怎么产生的有什么危害">Q14 什么是米勒平台？怎么产生的？有什么危害？</a></li><li class="depth-2"><a href="#q15-栅极电阻-r_g-怎么选太大或太小分别有什么问题" data-for="q15-栅极电阻-r_g-怎么选太大或太小分别有什么问题">Q15 栅极电阻 R_g 怎么选？太大或太小分别有什么问题？</a></li><li class="depth-2"><a href="#q16-mos-内部的体二极管有什么用有什么风险" data-for="q16-mos-内部的体二极管有什么用有什么风险">Q16 MOS 内部的体二极管有什么用？有什么风险？</a></li><li class="depth-2"><a href="#q17-mos-管并联要注意什么为什么说它比三极管适合并联" data-for="q17-mos-管并联要注意什么为什么说它比三极管适合并联">Q17 MOS 管并联要注意什么？为什么说它比三极管适合并联？</a></li><li class="depth-2"><a href="#q18-mos-栅极为什么不能悬空实际电路怎么保护" data-for="q18-mos-栅极为什么不能悬空实际电路怎么保护">Q18 MOS 栅极为什么不能悬空？实际电路怎么保护？</a></li><li class="depth-1"><a href="#四综合对比" data-for="四综合对比">四、综合对比</a></li><li class="depth-2"><a href="#q19-bjt-与-mosfet-的本质区别是什么" data-for="q19-bjt-与-mosfet-的本质区别是什么">Q19 BJT 与 MOSFET 的本质区别是什么？</a></li><li class="depth-2"><a href="#q20-电源防反接有哪几种方案怎么取舍" data-for="q20-电源防反接有哪几种方案怎么取舍">Q20 电源防反接有哪几种方案？怎么取舍？</a></li><li class="depth-1"><a href="#常见错法" data-for="常见错法">常见错法</a></li><li class="depth-1"><a href="#小结" data-for="小结">小结</a></li><li class="depth-1"><a href="#相关" data-for="相关">相关</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../面试复习/概览" class="internal">概览</a></li><li><a href="../面试复习/电阻电容电感-一页速记" class="internal">电阻电容电感 一页速记</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>

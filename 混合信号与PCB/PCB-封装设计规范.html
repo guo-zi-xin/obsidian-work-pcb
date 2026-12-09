@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>PCB 封装设计规范</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="硬件笔记"/><meta property="og:title" content="PCB 封装设计规范"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="PCB 封装设计规范"/><meta name="twitter:description" content="PCB 封装设计规范 一句话：封装是把 datasheet 上的机械尺寸翻译成焊盘——错 0.1 mm，就是一批板子的虚焊。本篇按「查尺寸 → 建焊盘 → 画丝印 → 定原点」的顺序整理，照着能出图。 0 先看适用范围 原文是公司内部规范，Allegro 体系，有两处是 Allegro 专有概念，换软件要翻译： 原文用词意思KiCad 对应装配线器件实体的外轮廓，给装配看F.Fab 层占地面积器件+焊盘+返修空间的外框，布局时防干涉F.CrtYd（courtyard） 单位和精度的三条硬规定： 统一公制；特殊器件资料只有英制时，可以直接按英制画，不要来回换算（换算会引入舍入误差，图纸和实物对不..."/><meta property="og:description" content="PCB 封装设计规范 一句话：封装是把 datasheet 上的机械尺寸翻译成焊盘——错 0.1 mm，就是一批板子的虚焊。本篇按「查尺寸 → 建焊盘 → 画丝印 → 定原点」的顺序整理，照着能出图。 0 先看适用范围 原文是公司内部规范，Allegro 体系，有两处是 Allegro 专有概念，换软件要翻译： 原文用词意思KiCad 对应装配线器件实体的外轮廓，给装配看F.Fab 层占地面积器件+焊盘+返修空间的外框，布局时防干涉F.CrtYd（courtyard） 单位和精度的三条硬规定： 统一公制；特殊器件资料只有英制时，可以直接按英制画，不要来回换算（换算会引入舍入误差，图纸和实物对不..."/><meta property="og:image:alt" content="PCB 封装设计规范 一句话：封装是把 datasheet 上的机械尺寸翻译成焊盘——错 0.1 mm，就是一批板子的虚焊。本篇按「查尺寸 → 建焊盘 → 画丝印 → 定原点」的顺序整理，照着能出图。 0 先看适用范围 原文是公司内部规范，Allegro 体系，有两处是 Allegro 专有概念，换软件要翻译： 原文用词意思KiCad 对应装配线器件实体的外轮廓，给装配看F.Fab 层占地面积器件+焊盘+返修空间的外框，布局时防干涉F.CrtYd（courtyard） 单位和精度的三条硬规定： 统一公制；特殊器件资料只有英制时，可以直接按英制画，不要来回换算（换算会引入舍入误差，图纸和实物对不..."/><meta property="twitter:domain" content="guo-zi-xin.github.io/obsidian-work-pcb"/><meta property="og:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/混合信号与PCB/PCB-封装设计规范"/><meta property="twitter:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/混合信号与PCB/PCB-封装设计规范"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="PCB 封装设计规范 一句话：封装是把 datasheet 上的机械尺寸翻译成焊盘——错 0.1 mm，就是一批板子的虚焊。本篇按「查尺寸 → 建焊盘 → 画丝印 → 定原点」的顺序整理，照着能出图。 0 先看适用范围 原文是公司内部规范，Allegro 体系，有两处是 Allegro 专有概念，换软件要翻译： 原文用词意思KiCad 对应装配线器件实体的外轮廓，给装配看F.Fab 层占地面积器件+焊盘+返修空间的外框，布局时防干涉F.CrtYd（courtyard） 单位和精度的三条硬规定： 统一公制；特殊器件资料只有英制时，可以直接按英制画，不要来回换算（换算会引入舍入误差，图纸和实物对不..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvb2JzaWRpYW4td29yay1wY2Ivb2JzaWRpYW4td29yay1wY2IvcXVhcnR6L3F1YXJ0ei9jb21wb25lbnRzL3N0eWxlcyIsInNvdXJjZXMiOlsibWVybWFpZC5pbmxpbmUuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTs7O0FBS0Y7RUFDRTtFQUNBOzs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcG9zaXRpb246IHJlbGF0aXZlO1xuICAgICAgdHJhbnNmb3JtLW9yaWdpbjogMCAwO1xuICAgICAgdHJhbnNpdGlvbjogdHJhbnNmb3JtIDAuMXMgZWFzZTtcbiAgICAgIG92ZXJmbG93OiB2aXNpYmxlO1xuICAgICAgbWluLWhlaWdodDogMjAwcHg7XG4gICAgICBtaW4td2lkdGg6IDIwMHB4O1xuXG4gICAgICBwcmUge1xuICAgICAgICBtYXJnaW46IDA7XG4gICAgICAgIGJvcmRlcjogbm9uZTtcbiAgICAgIH1cblxuICAgICAgc3ZnIHtcbiAgICAgICAgbWF4LXdpZHRoOiBub25lO1xuICAgICAgICBoZWlnaHQ6IGF1dG87XG4gICAgICB9XG4gICAgfVxuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRyb2xzIHtcbiAgICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgICAgIGJvdHRvbTogMjBweDtcbiAgICAgIHJpZ2h0OiAyMHB4O1xuICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgIGdhcDogOHB4O1xuICAgICAgcGFkZGluZzogOHB4O1xuICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgIGJvcmRlci1yYWRpdXM6IDZweDtcbiAgICAgIGJveC1zaGFkb3c6IDAgMnB4IDRweCByZ2JhKDAsIDAsIDAsIDAuMSk7XG4gICAgICB6LWluZGV4OiAyO1xuXG4gICAgICAubWVybWFpZC1jb250cm9sLWJ1dHRvbiB7XG4gICAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gICAgICAgIGp1c3RpZnktY29udGVudDogY2VudGVyO1xuICAgICAgICB3aWR0aDogMzJweDtcbiAgICAgICAgaGVpZ2h0OiAzMnB4O1xuICAgICAgICBwYWRkaW5nOiAwO1xuICAgICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICAgIGNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgICAgICAgYm9yZGVyLXJhZGl1czogNHB4O1xuICAgICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgICAgIGZvbnQtc2l6ZTogMTZweDtcbiAgICAgICAgZm9udC1mYW1pbHk6IHZhcigtLWJvZHlGb250KTtcbiAgICAgICAgdHJhbnNpdGlvbjogYWxsIDAuMnMgZWFzZTtcblxuICAgICAgICAmOmhvdmVyIHtcbiAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICB9XG5cbiAgICAgICAgJjphY3RpdmUge1xuICAgICAgICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgxcHgpO1xuICAgICAgICB9XG5cbiAgICAgICAgLy8gU3R5bGUgdGhlIHJlc2V0IGJ1dHRvbiBkaWZmZXJlbnRseVxuICAgICAgICAmOm50aC1jaGlsZCgyKSB7XG4gICAgICAgICAgd2lkdGg6IGF1dG87XG4gICAgICAgICAgcGFkZGluZzogMCAxMnB4O1xuICAgICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgfVxuICAgICAgfVxuICAgIH1cbiAgfVxufVxuIl19 */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://guo-zi-xin.github.io/obsidian-work-pcb/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/混合信号与PCB/PCB-封装设计规范-og-image.webp"/><meta property="og:image:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/混合信号与PCB/PCB-封装设计规范-og-image.webp"/><meta name="twitter:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/混合信号与PCB/PCB-封装设计规范-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="混合信号与PCB/PCB-封装设计规范"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">硬件笔记</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-77"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-77" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../混合信号与PCB/">混合信号与PCB</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>PCB 封装设计规范</a></div></nav><h1 class="article-title">PCB 封装设计规范</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-29T14:53:00.000Z">Nov 29, 2026</time><span>10 min read</span></p><ul class="tags"><li><a href="../tags/混合信号与PCB" class="internal tag-link">混合信号与PCB</a></li><li><a href="../tags/封装" class="internal tag-link">封装</a></li><li><a href="../tags/规范" class="internal tag-link">规范</a></li></ul></div></div><article class="popover-hint"><h1 id="pcb-封装设计规范">PCB 封装设计规范<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#pcb-封装设计规范" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote>
+<p>一句话：封装是把 datasheet 上的机械尺寸翻译成焊盘——错 0.1 mm，就是一批板子的虚焊。本篇按「查尺寸 → 建焊盘 → 画丝印 → 定原点」的顺序整理，照着能出图。</p>
+</blockquote>
+<h2 id="0-先看适用范围">0 先看适用范围<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#0-先看适用范围" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>原文是<strong>公司内部规范，Allegro 体系</strong>，有两处是 Allegro 专有概念，换软件要翻译：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>原文用词</th><th>意思</th><th>KiCad 对应</th></tr></thead><tbody><tr><td>装配线</td><td>器件实体的外轮廓，给装配看</td><td><code>F.Fab</code> 层</td></tr><tr><td>占地面积</td><td>器件+焊盘+返修空间的外框，布局时防干涉</td><td><code>F.CrtYd</code>（courtyard）</td></tr></tbody></table></div>
+<p>单位和精度的三条硬规定：</p>
+<ul>
+<li><strong>统一公制</strong>；特殊器件资料只有英制时，可以直接按英制画，<strong>不要来回换算</strong>（换算会引入舍入误差，图纸和实物对不上）；</li>
+<li>精度：用 mil 时取 <strong>2</strong>（0.05 mm 对应 2 mil 的量级），用 mm 时取 <strong>0.05</strong>。</li>
+</ul>
+<h2 id="1-一个封装必须有的-10-样东西">1 一个封装必须有的 10 样东西<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-一个封装必须有的-10-样东西" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>原文列了 20 多个组成元素，但<strong>必须包含</strong>的是这 10 项：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>#</th><th>元素</th><th>少了会怎样</th></tr></thead><tbody><tr><td>1</td><td>焊盘（含阻焊、孔径）</td><td>焊不上</td></tr><tr><td>2</td><td>丝印</td><td>装配找不到方向和位置</td></tr><tr><td>3</td><td>装配线</td><td>3D/装配检查没依据</td></tr><tr><td>4</td><td>位号字符</td><td>BOM 与板上对不上</td></tr><tr><td>5</td><td>1 脚标识</td><td>插反、贴反</td></tr><tr><td>6</td><td>安装标识</td><td>螺钉孔、卡扣方向错</td></tr><tr><td>7</td><td>占地面积</td><td>布局时器件打架</td></tr><tr><td>8</td><td>器件最大高度</td><td>装进外壳才发现顶住</td></tr><tr><td>9</td><td>极性标识</td><td>电解、二极管、LED 反装</td></tr><tr><td>10</td><td>原点</td><td>贴片坐标文件整体偏移</td></tr></tbody></table></div>
+<h2 id="2-焊盘的五件套">2 焊盘的五件套<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-焊盘的五件套" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>一个通孔焊盘在截面上的样子（Allegro 叫 padstack）：</p>
+<p><img src="../静态文件/PCB-封装设计规范/01-padstack解剖.png" width="300" height="auto" alt/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>名称</th><th>作用</th><th>有效层</th></tr></thead><tbody><tr><td><strong>Regular Pad</strong></td><td>规则焊盘，正片里看到的那个盘，最基本的一层</td><td>所有层</td></tr><tr><td><strong>Thermal Relief</strong>（花焊盘）</td><td>负片里焊盘与敷铜之间的连接方式，四根”辐条”连过去，防止焊接时散热太快</td><td><strong>负片</strong></td></tr><tr><td><strong>Anti Pad</strong>（隔离焊盘）</td><td>焊盘与敷铜的间距，保证不连通</td><td><strong>负片</strong></td></tr><tr><td><strong>Soldermask</strong>（阻焊）</td><td>绿油开窗大小，决定哪里露铜</td><td>阻焊层</td></tr><tr><td><strong>Pastemask</strong>（钢网）</td><td>钢网开窗，决定锡膏印多少</td><td>钢网层（只有贴片需要）</td></tr></tbody></table></div>
+<blockquote class="callout note" data-callout="note">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>正片 / 负片 </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>正片是「画什么有什么」，负片是「画什么没什么」——负片层里默认整层是铜，你画的 Anti Pad 是挖掉的洞。这也是为什么 Thermal 和 Anti 只在负片里有效。</p>
+</div>
+</blockquote>
+<h2 id="3-尺寸公式速查">3 尺寸公式速查<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-尺寸公式速查" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="31-贴片焊盘">3.1 贴片焊盘<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#31-贴片焊盘" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>项</th><th>公式</th></tr></thead><tbody><tr><td>Regular Pad</td><td>器件管脚尺寸 <strong>+ 补偿值</strong>（补偿见 3.3）</td></tr><tr><td>Solder Mask</td><td><code>Regular + 0.15 mm</code>（<strong>BGA 用 +0.10 mm</strong>）</td></tr><tr><td>Paste Mask</td><td>同 Regular Pad（钢网开窗=焊盘）</td></tr></tbody></table></div>
+<p>Shape 类（异形焊盘，如连接器的大地焊盘）：<code>Regular = Shape 尺寸</code>，<code>Solder = Regular</code>，<code>Paste = Regular</code>。</p>
+<h3 id="32-通孔焊盘">3.2 通孔焊盘<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#32-通孔焊盘" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>项</th><th>公式</th></tr></thead><tbody><tr><td>Drill Size</td><td><code>Physical_Pin + 钻孔补偿</code>（见 3.3）</td></tr><tr><td>Regular Pad</td><td><code>Drill + 0.4 mm</code>（Drill &lt; 0.8）<br/><code>Drill + 0.6 mm</code>（0.8 ≤ Drill ≤ 3）<br/><code>Drill + 1.0 mm</code>（Drill > 3）</td></tr><tr><td>Thermal Pad</td><td>按 Flash 计算规则（环宽与辐条数）</td></tr><tr><td>Anti Pad</td><td><code>Drill + 0.8 mm</code></td></tr><tr><td>Solder Mask</td><td><code>Regular Pad + 0.15 mm</code></td></tr></tbody></table></div>
+<p>记住分档的用意：<strong>孔越小，环宽占比要求越高</strong>。0.6 mm 的孔给 0.4 mm 环宽（单边 0.2 mm），3 mm 的安装孔只给 1 mm 环宽就够。</p>
+<h3 id="33-钻孔补偿六种管脚--孔的搭配">3.3 钻孔补偿：六种管脚 × 孔的搭配<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#33-钻孔补偿六种管脚--孔的搭配" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>情形</th><th>补偿公式</th><th>图示</th></tr></thead><tbody><tr><td>① 圆脚 + 圆孔</td><td><code>D' = D + 0.2</code>（D &lt; 1 mm）<br/><code>D' = D + 0.3</code>（D ≥ 1 mm）</td><td><img src="../静态文件/PCB-封装设计规范/02-圆形管脚钻孔.png" width="220" height="auto" alt/></td></tr><tr><td>② 矩形/方脚 + 圆孔</td><td><code>D' = √(W² + H²) + 0.1</code></td><td><img src="../静态文件/PCB-封装设计规范/03-矩形管脚对角线.png" width="200" height="auto" alt/></td></tr><tr><td>③ 矩形/方脚 + 矩形孔</td><td><code>W' = W + 0.5</code>，<code>H' = H + 0.5</code></td><td><img src="../静态文件/PCB-封装设计规范/04-矩形管脚矩形钻孔.png" width="260" height="auto" alt/></td></tr><tr><td>④ 矩形/方脚 + 椭圆孔</td><td><code>W' = W + H + 0.5</code>，<code>H' = H + 0.5</code></td><td>—</td></tr><tr><td>⑤ 椭圆脚 + 圆孔</td><td><code>D' = W + 0.4</code></td><td>—</td></tr><tr><td>⑥ 椭圆脚 + 椭圆孔</td><td><code>W' = W + 0.4</code>，<code>H' = H + 0.4</code></td><td>—</td></tr></tbody></table></div>
+<blockquote class="callout warning" data-callout="warning">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>第 ④ 条存疑 </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p><code>W' = W + H + 0.5</code> 看着像笔误——椭圆孔的短轴取 H，长轴按对角线 √(W²+H²) 才合理，把长宽直接相加会偏大很多（W=H=1 时给出 2.5，对角线只有 1.41）。碰到矩形脚要开椭圆孔，<strong>先用卡尺量实物、按对角线复核</strong>再定。</p>
+</div>
+</blockquote>
+<h2 id="4-smd-的补偿怎么给">4 SMD 的补偿怎么给<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-smd-的补偿怎么给" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>贴片焊盘不是「等大照抄」，要按引脚可焊长度往外放、往内收：</p>
+<ul>
+<li><code>A</code> 零件实体长度、<code>H</code> 引脚可焊接高度、<code>T</code> 引脚可焊接长度、<code>W</code> 引脚宽度（<strong>A/T/W 取资料平均值</strong>）；</li>
+<li><code>T1</code> 外侧补偿（引脚往外放多少），<strong>取值 0.3 – 1 mm</strong>；</li>
+<li><code>T2</code> 内侧补偿（焊盘往器件体里收多少）、<code>W1</code> 侧边补偿；</li>
+<li><code>X</code> 补偿后焊盘长度、<code>Y</code> 补偿后宽度、<code>S</code> 两焊盘中心距。</li>
+</ul>
+<p>无引脚延伸型（如 QFN/DFN 的侧面无引脚、普通片式元件）：</p>
+<p><img src="../静态文件/PCB-封装设计规范/05-无引脚SMD封装.png" width="460" height="auto" alt/></p>
+<p><img src="../静态文件/PCB-封装设计规范/06-SMD尺寸定义.png" width="460" height="auto" alt/></p>
+<p>翼形引脚型（SOP/SOIC/QFP 这类鸥翼脚）：</p>
+<p><img src="../静态文件/PCB-封装设计规范/07-翼形引脚SMD封装.png" width="460" height="auto" alt/></p>
+<p>BGA 不按 T1/T2 算，<strong>按球径与 Pitch 直接查表</strong>（括号内是推荐值）：</p>
+<p><img src="../静态文件/PCB-封装设计规范/08-BGA俯视.png" width="300" height="auto" alt/></p>
+<p><img src="../静态文件/PCB-封装设计规范/09-BGA焊盘直径表.png" width="420" height="auto" alt/></p>
+<h2 id="5-丝印">5 丝印<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-丝印" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>线宽</strong>：常规 <code>0.15 mm</code>（6 mil）；器件体较大可用 <code>0.2 mm</code>（8 mil）；</li>
+<li><strong>位号字体</strong>（线宽 / 字长 / 字高，单位 mil）：</li>
+</ul>
+<p><img src="../静态文件/PCB-封装设计规范/10-位号字体尺寸表.png" width="420" height="auto" alt/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>档位</th><th>线宽</th><th>字长</th><th>字高</th><th>场合</th></tr></thead><tbody><tr><td>小</td><td>4</td><td>25</td><td>20</td><td>单板密集，<strong>一般不推荐</strong></td></tr><tr><td>中</td><td>5</td><td>30</td><td>25</td><td><strong>常规设计，推荐</strong></td></tr><tr><td>大</td><td>6</td><td>45</td><td>35</td><td>单板密度小、空间充裕</td></tr></tbody></table></div>
+<ul>
+<li><strong>轮廓画法</strong>（按焊盘与器件体的关系分三种）：</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>情形</th><th>画法</th></tr></thead><tbody><tr><td>焊盘在器件体<strong>之内</strong></td><td>丝印 = 器件体轮廓，或比轮廓外扩 0.1–0.5 mm；丝印与焊盘间隙 ≥ 6 mil</td></tr><tr><td>焊盘在器件体<strong>之外</strong></td><td>丝印与焊盘间隙 ≥ 6 mil</td></tr><tr><td>引脚在器件体<strong>边缘</strong></td><td>丝印比器件体大 0.1–0.5 mm，用<strong>断续线</strong>，间隙 ≥ 6 mil</td></tr></tbody></table></div>
+<ul>
+<li><strong>标识</strong>：
+<ul>
+<li>1 脚：字母 <code>1</code> 或圆圈 <code>O</code>，放 1 脚附近；<strong>BGA 至少要标出 A1 的位置</strong>（一行一列都要）；</li>
+<li>正极：有极性的器件标 <code>+</code>；</li>
+<li>安装标识：有就画（圆圈 <code>O</code>、开关的 <code>ON</code>）；</li>
+<li>管脚分组：IC 引脚 <strong>> 64</strong> 时标分组，用线段表示——<strong>逢 5 用 0.6 mm、逢 10 用 1.0 mm</strong>；</li>
+<li>丝印统一放丝印层。</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-原点怎么定">6 原点怎么定<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-原点怎么定" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>器件类型</th><th>原点位置</th></tr></thead><tbody><tr><td>规则外形（阻容、SOP、QFN…）</td><td>封装的<strong>几何中心</strong></td></tr><tr><td>插装器件（除连接器）</td><td><strong>第一管脚</strong></td></tr><tr><td>连接器·有安装定位孔</td><td>定位孔<strong>中线上的中心</strong></td></tr><tr><td>连接器·无定位孔</td><td>第一引脚（保证落在布线网格上）</td></tr><tr><td>连接器·表面安装</td><td><strong>几何中心</strong></td></tr></tbody></table></div>
+<h2 id="7-焊盘排序">7 焊盘排序<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7-焊盘排序" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>器件资料<strong>已标</strong>管脚序号 → 按资料；</li>
+<li>资料<strong>没标</strong> → 1 脚放<strong>左下角</strong>；连接器要考虑配对使用时的<strong>对称性</strong>（插反了会怎样）。</li>
+</ol>
+<h2 id="8-我踩过--见过的坑">8 我踩过 / 见过的坑<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#8-我踩过--见过的坑" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li><strong>丝印压焊盘</strong>。设计时看着没问题，板厂做出来丝印被裁掉一截，装配时找不到方向。记住 6 mil（0.15 mm）间隙是下限不是目标。</li>
+<li><strong>原点定错</strong>。原点从 1 脚改成几何中心，贴片坐标文件整板偏移一个器件宽度，SMT 厂要你自己改回来。<strong>规则外形一律用几何中心</strong>。</li>
+<li><strong>BGA 阻焊按 0.15 做</strong>。原文写的是 BGA 用 <code>+0.10</code>，因为球间距小，开窗太大会连锡。</li>
+<li><strong>通孔花的辐条太细</strong>。Thermal 的辐条宽度不够，手工焊时根本化不开，返修直接掉盘——花焊盘是给<strong>波峰焊/回流</strong>用的，手工焊多的板子宁可用全连接。</li>
+<li><strong>缺 1 脚标识</strong>。BGA、QFN 尤其致命：贴反了上电就烧，而且外观看不出来。</li>
+</ol>
+<h2 id="相关">相关<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../混合信号与PCB/概览" class="internal alias" data-slug="混合信号与PCB/概览">混合信号与PCB</a> —— 分区索引</li>
+<li>PCB设计流程 —— 第 1 步「绘制原理图封装和原理图」的展开</li>
+<li><a href="../符号速查/符号与单位速查" class="internal alias" data-slug="符号速查/符号与单位速查">符号与单位速查</a> —— mil 与 mm 的换算</li>
+<li><a href="../符号速查/元件符号速查" class="internal alias" data-slug="符号速查/元件符号速查">元件符号速查</a> —— 原理图符号（CAE）与 PCB 封装（Footprint）是两回事</li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-30" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#pcb-封装设计规范" data-for="pcb-封装设计规范">PCB 封装设计规范</a></li><li class="depth-1"><a href="#0-先看适用范围" data-for="0-先看适用范围">0 先看适用范围</a></li><li class="depth-1"><a href="#1-一个封装必须有的-10-样东西" data-for="1-一个封装必须有的-10-样东西">1 一个封装必须有的 10 样东西</a></li><li class="depth-1"><a href="#2-焊盘的五件套" data-for="2-焊盘的五件套">2 焊盘的五件套</a></li><li class="depth-1"><a href="#3-尺寸公式速查" data-for="3-尺寸公式速查">3 尺寸公式速查</a></li><li class="depth-2"><a href="#31-贴片焊盘" data-for="31-贴片焊盘">3.1 贴片焊盘</a></li><li class="depth-2"><a href="#32-通孔焊盘" data-for="32-通孔焊盘">3.2 通孔焊盘</a></li><li class="depth-2"><a href="#33-钻孔补偿六种管脚--孔的搭配" data-for="33-钻孔补偿六种管脚--孔的搭配">3.3 钻孔补偿：六种管脚 × 孔的搭配</a></li><li class="depth-1"><a href="#4-smd-的补偿怎么给" data-for="4-smd-的补偿怎么给">4 SMD 的补偿怎么给</a></li><li class="depth-1"><a href="#5-丝印" data-for="5-丝印">5 丝印</a></li><li class="depth-1"><a href="#6-原点怎么定" data-for="6-原点怎么定">6 原点怎么定</a></li><li class="depth-1"><a href="#7-焊盘排序" data-for="7-焊盘排序">7 焊盘排序</a></li><li class="depth-1"><a href="#8-我踩过--见过的坑" data-for="8-我踩过--见过的坑">8 我踩过 / 见过的坑</a></li><li class="depth-1"><a href="#相关" data-for="相关">相关</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../产品与流程/产品开发流程（案例-手机充电器）" class="internal">产品开发流程（案例-手机充电器）</a></li><li><a href="../混合信号与PCB/概览" class="internal">概览</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>

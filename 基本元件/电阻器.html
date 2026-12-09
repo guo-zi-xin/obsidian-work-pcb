@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>电阻器</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="硬件笔记"/><meta property="og:title" content="电阻器"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="电阻器"/><meta name="twitter:description" content="电阻器 原理图上的电阻只是一个折线。真要买一只焊上去，得回答四个问题：多少欧、准不准、扛得住多少功率、长什么样。 概念：电阻器是对电流流动有阻碍作用的器件，阻值 R = U/I，它决定了回路里能流过多大的电流 什么时候用：限流、分压、上拉下拉、电流采样、终端匹配——几乎每块板上都有它的位置。 关键数字：E24 是 ±5% 的常用阻值，E96 是 ±1% 的精密阻值；0402 / 0603 / 0805 分别是 1/16 W、1/10 W、1/8 W；实际功耗压在额定值的一半以内；上拉下拉常用 4.7 kΩ ~ 10 kΩ。 电路符号 图标符号名称说明矩形 / 折线固定电阻阻值做出来就定了，不..."/><meta property="og:description" content="电阻器 原理图上的电阻只是一个折线。真要买一只焊上去，得回答四个问题：多少欧、准不准、扛得住多少功率、长什么样。 概念：电阻器是对电流流动有阻碍作用的器件，阻值 R = U/I，它决定了回路里能流过多大的电流 什么时候用：限流、分压、上拉下拉、电流采样、终端匹配——几乎每块板上都有它的位置。 关键数字：E24 是 ±5% 的常用阻值，E96 是 ±1% 的精密阻值；0402 / 0603 / 0805 分别是 1/16 W、1/10 W、1/8 W；实际功耗压在额定值的一半以内；上拉下拉常用 4.7 kΩ ~ 10 kΩ。 电路符号 图标符号名称说明矩形 / 折线固定电阻阻值做出来就定了，不..."/><meta property="og:image:alt" content="电阻器 原理图上的电阻只是一个折线。真要买一只焊上去，得回答四个问题：多少欧、准不准、扛得住多少功率、长什么样。 概念：电阻器是对电流流动有阻碍作用的器件，阻值 R = U/I，它决定了回路里能流过多大的电流 什么时候用：限流、分压、上拉下拉、电流采样、终端匹配——几乎每块板上都有它的位置。 关键数字：E24 是 ±5% 的常用阻值，E96 是 ±1% 的精密阻值；0402 / 0603 / 0805 分别是 1/16 W、1/10 W、1/8 W；实际功耗压在额定值的一半以内；上拉下拉常用 4.7 kΩ ~ 10 kΩ。 电路符号 图标符号名称说明矩形 / 折线固定电阻阻值做出来就定了，不..."/><meta property="twitter:domain" content="guo-zi-xin.github.io/obsidian-work-pcb"/><meta property="og:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/基本元件/电阻器"/><meta property="twitter:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/基本元件/电阻器"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="电阻器 原理图上的电阻只是一个折线。真要买一只焊上去，得回答四个问题：多少欧、准不准、扛得住多少功率、长什么样。 概念：电阻器是对电流流动有阻碍作用的器件，阻值 R = U/I，它决定了回路里能流过多大的电流 什么时候用：限流、分压、上拉下拉、电流采样、终端匹配——几乎每块板上都有它的位置。 关键数字：E24 是 ±5% 的常用阻值，E96 是 ±1% 的精密阻值；0402 / 0603 / 0805 分别是 1/16 W、1/10 W、1/8 W；实际功耗压在额定值的一半以内；上拉下拉常用 4.7 kΩ ~ 10 kΩ。 电路符号 图标符号名称说明矩形 / 折线固定电阻阻值做出来就定了，不..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvb2JzaWRpYW4td29yay1wY2Ivb2JzaWRpYW4td29yay1wY2IvcXVhcnR6L3F1YXJ0ei9jb21wb25lbnRzL3N0eWxlcyIsInNvdXJjZXMiOlsibWVybWFpZC5pbmxpbmUuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTs7O0FBS0Y7RUFDRTtFQUNBOzs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcG9zaXRpb246IHJlbGF0aXZlO1xuICAgICAgdHJhbnNmb3JtLW9yaWdpbjogMCAwO1xuICAgICAgdHJhbnNpdGlvbjogdHJhbnNmb3JtIDAuMXMgZWFzZTtcbiAgICAgIG92ZXJmbG93OiB2aXNpYmxlO1xuICAgICAgbWluLWhlaWdodDogMjAwcHg7XG4gICAgICBtaW4td2lkdGg6IDIwMHB4O1xuXG4gICAgICBwcmUge1xuICAgICAgICBtYXJnaW46IDA7XG4gICAgICAgIGJvcmRlcjogbm9uZTtcbiAgICAgIH1cblxuICAgICAgc3ZnIHtcbiAgICAgICAgbWF4LXdpZHRoOiBub25lO1xuICAgICAgICBoZWlnaHQ6IGF1dG87XG4gICAgICB9XG4gICAgfVxuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRyb2xzIHtcbiAgICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgICAgIGJvdHRvbTogMjBweDtcbiAgICAgIHJpZ2h0OiAyMHB4O1xuICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgIGdhcDogOHB4O1xuICAgICAgcGFkZGluZzogOHB4O1xuICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgIGJvcmRlci1yYWRpdXM6IDZweDtcbiAgICAgIGJveC1zaGFkb3c6IDAgMnB4IDRweCByZ2JhKDAsIDAsIDAsIDAuMSk7XG4gICAgICB6LWluZGV4OiAyO1xuXG4gICAgICAubWVybWFpZC1jb250cm9sLWJ1dHRvbiB7XG4gICAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gICAgICAgIGp1c3RpZnktY29udGVudDogY2VudGVyO1xuICAgICAgICB3aWR0aDogMzJweDtcbiAgICAgICAgaGVpZ2h0OiAzMnB4O1xuICAgICAgICBwYWRkaW5nOiAwO1xuICAgICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICAgIGNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgICAgICAgYm9yZGVyLXJhZGl1czogNHB4O1xuICAgICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgICAgIGZvbnQtc2l6ZTogMTZweDtcbiAgICAgICAgZm9udC1mYW1pbHk6IHZhcigtLWJvZHlGb250KTtcbiAgICAgICAgdHJhbnNpdGlvbjogYWxsIDAuMnMgZWFzZTtcblxuICAgICAgICAmOmhvdmVyIHtcbiAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICB9XG5cbiAgICAgICAgJjphY3RpdmUge1xuICAgICAgICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgxcHgpO1xuICAgICAgICB9XG5cbiAgICAgICAgLy8gU3R5bGUgdGhlIHJlc2V0IGJ1dHRvbiBkaWZmZXJlbnRseVxuICAgICAgICAmOm50aC1jaGlsZCgyKSB7XG4gICAgICAgICAgd2lkdGg6IGF1dG87XG4gICAgICAgICAgcGFkZGluZzogMCAxMnB4O1xuICAgICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgfVxuICAgICAgfVxuICAgIH1cbiAgfVxufVxuIl19 */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://guo-zi-xin.github.io/obsidian-work-pcb/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/基本元件/电阻器-og-image.webp"/><meta property="og:image:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/基本元件/电阻器-og-image.webp"/><meta name="twitter:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/基本元件/电阻器-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="基本元件/电阻器"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">硬件笔记</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-39"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-39" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../基本元件/">基本元件</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>电阻器</a></div></nav><h1 class="article-title">电阻器</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-30T20:24:00.000Z">Nov 30, 2026</time><span>20 min read</span></p><ul class="tags"><li><a href="../tags/基本元件" class="internal tag-link">基本元件</a></li><li><a href="../tags/电阻" class="internal tag-link">电阻</a></li></ul></div></div><article class="popover-hint"><hr/>
+<h1 id="电阻器">电阻器<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电阻器" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote>
+<p>原理图上的电阻只是一个折线。真要买一只焊上去，得回答四个问题：多少欧、准不准、扛得住多少功率、长什么样。</p>
+</blockquote>
+<p><strong>概念</strong>：电阻器是对电流流动有阻碍作用的器件，阻值 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span>，它决定了回路里能流过多大的电流</p>
+<p><strong>什么时候用</strong>：限流、分压、上拉下拉、电流采样、终端匹配——几乎每块板上都有它的位置。</p>
+<p><strong>关键数字</strong>：E24 是 ±5% 的常用阻值，E96 是 ±1% 的精密阻值；0402 / 0603 / 0805 分别是 1/16 W、1/10 W、1/8 W；实际功耗压在额定值的一半以内；上拉下拉常用 4.7 kΩ ~ 10 kΩ。</p>
+<h2 id="电路符号">电路符号<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电路符号" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>图标</th><th>符号</th><th>名称</th><th>说明</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 32" width="119" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;"><line x1="2" y1="16" x2="12" y2="16"></line><rect x="12" y="8" width="24" height="16"></rect><line x1="36" y1="16" x2="46" y2="16"></line><path d="M62 16 L66 16 L69 9 L73 23 L77 9 L81 23 L85 9 L89 23 L93 9 L97 23 L100 16 L104 16"></path></svg></td><td>矩形 / 折线</td><td>固定电阻</td><td>阻值做出来就定了，不能改。矩形是国标画法，折线是欧美习惯，两种都常见。</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 36" width="53" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;"><line x1="2" y1="20" x2="12" y2="20"></line><rect x="12" y="12" width="26" height="16"></rect><line x1="38" y1="20" x2="48" y2="20"></line><line x1="8" y1="34" x2="26" y2="12" stroke="#cf3a2f"></line><path d="M26 12 L23.8 20.6 L19.2 16.8 Z" fill="#cf3a2f" stroke="#cf3a2f" stroke-width="1"></path></svg></td><td>矩形加斜箭头</td><td>可变电阻（电位器）</td><td>阻值可以调。电位器有「两端之间总阻值固定、中间抽头可动」的三端结构。</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 36" width="53" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;"><line x1="2" y1="24" x2="12" y2="24"></line><rect x="12" y="16" width="26" height="16"></rect><line x1="38" y1="24" x2="48" y2="24"></line><line x1="25" y1="5" x2="25" y2="16" stroke="#cf3a2f"></line><path d="M25 16 L21 8 L29 8 Z" fill="#cf3a2f" stroke="#cf3a2f" stroke-width="1"></path></svg></td><td>矩形加竖直箭头</td><td>滑动变阻器</td><td>通过滑动触点改变接入的电阻段长度。</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 34" width="74" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;"><rect x="6" y="8" width="56" height="20" rx="2"></rect><rect x="10" y="12" width="8" height="12"></rect><rect x="22" y="12" width="8" height="12"></rect><rect x="34" y="12" width="8" height="12"></rect><rect x="46" y="12" width="8" height="12"></rect><line x1="14" y1="2" x2="14" y2="8"></line><line x1="26" y1="2" x2="26" y2="8"></line><line x1="38" y1="2" x2="38" y2="8"></line><line x1="50" y1="2" x2="50" y2="8"></line></svg></td><td>一排小矩形</td><td>排阻</td><td>几个阻值相同的电阻封在一起，内部可以串联也可以并联，省 PCB 位置。</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 42" width="53" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;"><line x1="2" y1="26" x2="12" y2="26"></line><rect x="12" y="18" width="26" height="16"></rect><line x1="38" y1="26" x2="48" y2="26"></line><line x1="17" y1="3" x2="24" y2="12"></line><path d="M24 12 L19.6 10.4 L22 7.4 Z" fill="currentColor" stroke="none"></path><line x1="27" y1="3" x2="34" y2="12"></line><path d="M34 12 L29.6 10.4 L32 7.4 Z" fill="currentColor" stroke="none"></path></svg></td><td>矩形 + 两条斜箭头</td><td>光敏电阻（LDR）</td><td>光越强阻值越小。箭头朝<strong>内</strong>表示「光进来」，阻值跟着光照变。</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 42" width="58" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;"><line x1="2" y1="26" x2="12" y2="26"></line><rect x="12" y="18" width="26" height="16"></rect><line x1="38" y1="26" x2="48" y2="26"></line><line x1="10" y1="38" x2="34" y2="10"></line><path d="M34 10 L29.2 12.4 L28.6 8.2 Z" fill="currentColor" stroke="none"></path><text x="36" y="12" font-size="9" fill="currentColor" stroke="none">-t</text></svg></td><td>矩形 + 斜箭头标 −t</td><td>热敏电阻（NTC / PTC）</td><td>NTC 标 <strong>−t</strong>：温度升高阻值下降；PTC 标 <strong>+t</strong>：温度升高阻值上升。</td></tr></tbody></table></div>
+<p><strong>敏感电阻怎么认</strong>：都是「电阻框 + 一个表示被测量的箭头或字母」。箭头朝里 = 光（或磁场）进来，光敏电阻、霍尔元件都这么画；箭头斜穿电阻框 = 阻值随温度变，−t 是负温度系数（NTC）、+t 是正温度系数（PTC）；再叠一条斜杠就是压敏电阻（MOV，阻值随电压变）。</p>
+<h2 id="三种常见的电阻">三种常见的电阻<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三种常见的电阻" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>种类</th><th>长相</th><th>特点</th></tr></thead><tbody><tr><td>碳膜电阻</td><td>直插，米黄色，多为 4 道色环</td><td>便宜，精度 ±5%，受温度影响大</td></tr><tr><td>金属膜电阻</td><td>直插，蓝色，多为 5 道色环</td><td>精度 ±1%，温漂小，噪声低</td></tr><tr><td>贴片电阻</td><td>黑色小方块，表面印数字</td><td>体积小，机器贴装，量产板基本都用它</td></tr></tbody></table></div>
+<p>直插适合面包板和手工焊，贴片只能焊在 PCB 上。三种的阻值规矩是同一套，只是标法不同：直插用色环，贴片用数字丝印。</p>
+<h2 id="阻值怎么读">阻值怎么读<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#阻值怎么读" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="色环规则与口诀">色环：规则与口诀<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#色环规则与口诀" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>直插电阻上印不下数字，就用颜色代表 0 到 9。口诀：</p>
+<blockquote>
+<p><strong>棕红橙黄绿，蓝紫灰白黑</strong> —— 依次是 1、2、3、4、5、6、7、8、9、0</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>环数</th><th>前几环</th><th>倍率环</th><th>精度环</th></tr></thead><tbody><tr><td>4 环</td><td>前两位是有效数字</td><td>第 3 环</td><td>第 4 环</td></tr><tr><td>5 环</td><td>前三位是有效数字</td><td>第 4 环</td><td>第 5 环</td></tr></tbody></table></div>
+<h3 id="颜色对照表">颜色对照表<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#颜色对照表" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>颜色</th><th>数字</th><th>乘数</th><th>常见误差</th><th>误差代码</th></tr></thead><tbody><tr><td>黑 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#000000;"></span></td><td>0</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0</span></span></span></span></span></span></span></span></span></span></span></span></td><td>—</td><td>—</td></tr><tr><td>棕 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#8B4513;"></span></td><td>1</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±1%</td><td>F</td></tr><tr><td>红 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#E01B24;"></span></td><td>2</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±2%</td><td>G</td></tr><tr><td>橙 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#FF8C00;"></span></td><td>3</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></td><td>—</td><td>—</td></tr><tr><td>黄 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#FFD400;"></span></td><td>4</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span></span></span></span></span></span></span></span></span></td><td>—</td><td>—</td></tr><tr><td>绿 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#2EC27E;"></span></td><td>5</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±0.5%</td><td>D</td></tr><tr><td>蓝 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#1C71D8;"></span></td><td>6</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±0.25%</td><td>C</td></tr><tr><td>紫 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#9141AC;"></span></td><td>7</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">7</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±0.1%</td><td>B</td></tr><tr><td>灰 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#808080;"></span></td><td>8</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">8</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±0.05%</td><td>A</td></tr><tr><td>白 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#FFFFFF;border:1px solid #b0b0b0;"></span></td><td>9</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">9</span></span></span></span></span></span></span></span></span></span></span></span></td><td>—</td><td>—</td></tr><tr><td>金 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#D4AF37;"></span></td><td>—</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±5%</td><td>J</td></tr><tr><td>银 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#C0C0C0;border:1px solid #b0b0b0;"></span></td><td>—</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></td><td>±10%</td><td>K</td></tr><tr><td>无</td><td>—</td><td>—</td><td>±20%</td><td>M</td></tr></tbody></table></div>
+<p>两点容易忽略：<strong>金、银只在小阻值里当倍率</strong>（<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span></span>、<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span>，即零点几欧这种）；灰、白理论上也能当倍率（<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">8</span></span></span></span></span></span></span></span></span></span></span></span>、<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">9</span></span></span></span></span></span></span></span></span></span></span></span>），但实际产品里几乎见不到。另外，精度环标成 A~M 字母的，是老式精密电阻的写法。</p>
+<h3 id="读法示例棕-黑-红-金4-环">读法示例：棕 黑 红 金（4 环）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#读法示例棕-黑-红-金4-环" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>环</th><th>颜色</th><th>作用</th><th>读数</th></tr></thead><tbody><tr><td>第 1 环</td><td>棕 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#8B4513;"></span></td><td>第 1 位有效数字</td><td>1</td></tr><tr><td>第 2 环</td><td>黑 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#000000;"></span></td><td>第 2 位有效数字</td><td>0</td></tr><tr><td>第 3 环</td><td>红 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#E01B24;"></span></td><td>倍率</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></td></tr><tr><td>第 4 环</td><td>金 <span style="display:inline-block;width:16px;height:9px;border-radius:2px;background:#D4AF37;"></span></td><td>误差</td><td>±5%</td></tr></tbody></table></div>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span><span class="mspace"> </span><span class="mord">Ω</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord text"><span class="mord">k</span></span><span class="mord">Ω</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">±</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">5%</span></span></span></span></p>
+<p>前两环读出 10，第三环乘 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span> 得 1000 Ω，再读误差环「金 = ±5%」，所以这只电阻是 <strong>1 kΩ ±5%</strong>。</p>
+<h3 id="两个算例">两个算例<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#两个算例" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>4 环，黄紫红金：黄 = 4，紫 = 7，红 = <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord">×</span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span>，金 = ±5%</p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">47</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">4700</span><span class="mspace"> </span><span class="mord">Ω</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord">4.7</span><span class="mspace"> </span><span class="mord text"><span class="mord">k</span></span><span class="mord">Ω</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">±</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">5%</span></span></span></span></p>
+<p>5 环，棕黑黑红棕：棕 = 1，黑 = 0，黑 = 0，红 = <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord">×</span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span>，棕 = ±1%</p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">100</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">10000</span><span class="mspace"> </span><span class="mord">Ω</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord">10</span><span class="mspace"> </span><span class="mord text"><span class="mord">k</span></span><span class="mord">Ω</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">±</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">1%</span></span></span></span></p>
+<h3 id="从哪一头读起">从哪一头读起<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#从哪一头读起" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>精度环和前面几环之间的<strong>间隔更宽</strong>，而且金、银只会出现在最后。实在分不清就用万用表量，比猜可靠。</p>
+<h2 id="贴片电阻上的数字">贴片电阻上的数字<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#贴片电阻上的数字" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="三位与四位">三位与四位<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三位与四位" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>读法和色环完全一样，只是把颜色换成了数字：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>丝印</th><th>读法</th><th>阻值</th></tr></thead><tbody><tr><td>103</td><td>10 后面加 3 个零</td><td>10 kΩ</td></tr><tr><td>472</td><td>47 后面加 2 个零</td><td>4.7 kΩ</td></tr><tr><td>100</td><td>10 后面一个零也不加</td><td>10 Ω</td></tr><tr><td>1002</td><td>四位：100 后面加 2 个零</td><td>10 kΩ（±1%）</td></tr><tr><td>000</td><td>有效数字是 0</td><td>0 Ω，当跳线用</td></tr></tbody></table></div>
+<p>最容易读错的是 <code>100</code>：它是 10 Ω，不是 100 Ω；想写 100 Ω 得印 <code>101</code>。四位是精密电阻（±1%）的写法，前三位是有效数字、末位是零的个数。</p>
+<h3 id="常用丝印速查">常用丝印速查<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#常用丝印速查" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>实际电路里翻来覆去就是这些值：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>丝印</th><th>电阻值</th><th>常见用途</th></tr></thead><tbody><tr><td>000</td><td>0 Ω</td><td>跳线，跨接走线，PCB 上代替飞线</td></tr><tr><td>100</td><td>10 Ω</td><td>小限流、高频电路里串一下</td></tr><tr><td>101</td><td>100 Ω</td><td>小电流限流、滤波</td></tr><tr><td>102</td><td>1 kΩ</td><td>通用上拉/下拉、LED 限流、滤波</td></tr><tr><td>103</td><td>10 kΩ</td><td><strong>最常用的上拉/下拉值</strong>，也是通用阻值</td></tr><tr><td>104</td><td>100 kΩ</td><td>大阻值上拉、分压（顺带：电容 104 = 0.1 µF）</td></tr><tr><td>105</td><td>1 MΩ</td><td>电源滤波、大阻值偏置</td></tr><tr><td>220</td><td>22 Ω</td><td>USB 数据线匹配、小电流限流</td></tr><tr><td>221</td><td>220 Ω</td><td>LED 限流的经典值</td></tr><tr><td>222</td><td>2.2 kΩ</td><td>通用阻值</td></tr><tr><td>223</td><td>22 kΩ</td><td>上拉/下拉、分压</td></tr><tr><td>224</td><td>220 kΩ</td><td>滤波</td></tr><tr><td>330</td><td>33 Ω</td><td>限流、阻抗匹配</td></tr><tr><td>331</td><td>330 Ω</td><td>LED 限流</td></tr><tr><td>332</td><td>3.3 kΩ</td><td>通用阻值</td></tr><tr><td>333</td><td>33 kΩ</td><td>上拉/下拉</td></tr><tr><td>334</td><td>330 kΩ</td><td>滤波</td></tr><tr><td>470</td><td>47 Ω</td><td>限流</td></tr><tr><td>471</td><td>470 Ω</td><td>LED 限流</td></tr><tr><td>472</td><td>4.7 kΩ</td><td><strong>非常常用</strong>：I²C 上拉、按钮上拉</td></tr><tr><td>473</td><td>47 kΩ</td><td>上拉/下拉</td></tr><tr><td>474</td><td>470 kΩ</td><td>滤波</td></tr><tr><td>682</td><td>6.8 kΩ</td><td>通用阻值、滤波</td></tr></tbody></table></div>
+<p>示例：<strong>102 = 1 kΩ、103 = 10 kΩ、473 = 47 kΩ</strong>。</p>
+<h3 id="含-r-的小阻值">含 R 的小阻值<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#含-r-的小阻值" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>小于 10 Ω 的值没法用「加几个零」表示，就把 <code>R</code> 放在小数点的位置：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>丝印</th><th>阻值</th><th>用途</th></tr></thead><tbody><tr><td>0R0 / 000</td><td>0 Ω</td><td>跳线</td></tr><tr><td>1R0</td><td>1.0 Ω</td><td>小阻值限流、采样</td></tr><tr><td>2R2</td><td>2.2 Ω</td><td>限流</td></tr><tr><td>4R7</td><td>4.7 Ω</td><td>限流</td></tr><tr><td>R10</td><td>0.10 Ω</td><td>毫欧级电流采样</td></tr><tr><td>R22</td><td>0.22 Ω</td><td>电流采样</td></tr><tr><td>R47</td><td>0.47 Ω</td><td>电流采样</td></tr></tbody></table></div>
+<h3 id="陶瓷电容上的-104-也是这套读法">陶瓷电容上的 104 也是这套读法<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#陶瓷电容上的-104-也是这套读法" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>只是单位换成 pF：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0085em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span></span></span></span></span></span><span class="mspace"> </span><span class="mord text"><span class="mord">pF</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">100</span><span class="mspace"> </span><span class="mord text"><span class="mord">nF</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">0.1</span><span class="mspace"> </span><span class="mord mathnormal">μ</span><span class="mord text"><span class="mord">F</span></span></span></span></span>。去耦电容上那个 104 就是这么来的，别和电阻的读法搞混——电阻上的数字是「个」，电容上的数字是 pF。</p>
+<h2 id="为什么买不到-5-kω">为什么买不到 5 kΩ<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#为什么买不到-5-kω" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>阻值不是随便取的，而是按 <strong>E 系列</strong> 排好的一串标准值，每十倍重复一轮：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>系列</th><th>每十倍里的标准值</th><th>配套精度</th></tr></thead><tbody><tr><td>E12</td><td>10 12 15 18 22 27 33 39 47 56 68 82</td><td>±10%</td></tr><tr><td>E24</td><td>10 11 12 13 15 16 18 20 22 24 27 30 33 36 39 43 47 51 56 62 68 75 82 91</td><td>±5%</td></tr><tr><td>E96</td><td>96 个三位数，例如 4.99 kΩ</td><td>±1%</td></tr></tbody></table></div>
+<p>相邻两个值之间差一个固定的比例（E24 约 10%），每个值的误差范围刚好和邻居接上，所以整条数轴都被盖住、不留空当。5 kΩ 之所以买不到，是因为标准值只有 4.7 kΩ 和 5.1 kΩ——设计时先算出理想值，再挑最近的标准值回头验算。</p>
+<h3 id="精度">精度<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#精度" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>±5% 的 4.7 kΩ，实测落在 4.465 kΩ 到 4.935 kΩ 之间都算合格。</p>
+<ul>
+<li>限流、上拉下拉这类不敏感的地方，±5% 足够；</li>
+<li>分压取样、电流采样、需要两只电阻比值准确的地方，用 ±1%；</li>
+<li>更严的场合（基准、仪表放大器外围）才考虑 0.1%。</li>
+</ul>
+<h2 id="功率与封装">功率与封装<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#功率与封装" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>电阻把电能变成热，封装越大散热越好：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>封装</th><th>尺寸</th><th>额定功率</th></tr></thead><tbody><tr><td>贴片 0402</td><td>1.0 mm × 0.5 mm</td><td>1/16 W（62.5 mW）</td></tr><tr><td>贴片 0603</td><td>1.6 mm × 0.8 mm</td><td>1/10 W（100 mW）</td></tr><tr><td>贴片 0805</td><td>2.0 mm × 1.25 mm</td><td>1/8 W（125 mW）</td></tr><tr><td>直插（常见那种）</td><td>本体长约 6 mm</td><td>1/4 W（250 mW）</td></tr></tbody></table></div>
+<p>5 V 直接加在一只 100 Ω 上：</p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.3629em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.0179em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">R</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">100</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">25</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">0.25</span><span class="mspace"> </span><span class="mord text"><span class="mord">W</span></span></span></span></span></p>
+<p>0603 只能扛 0.1 W，会烧；直插 1/4 W 也已经顶格。<strong>经验做法是让实际功耗不超过额定值的一半</strong>：满载工作的电阻烫得能伤手，寿命也短。</p>
+<h2 id="电阻典型应用">电阻典型应用<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电阻典型应用" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>八种用法一张表对上号：左边看接法，右边记用途、常放在哪、要注意什么。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>电路</th><th>用途</th><th>常见位置</th><th>提醒</th></tr></thead><tbody><tr><td><img src="../静态文件/元件相关/上拉电阻.png" width="150" height="auto" alt/></td><td><strong>上拉</strong>：引脚无输入时默认拉成高电平，防止悬空电平乱跳</td><td>芯片、连接器的信号引脚旁</td><td>4.7 kΩ ~ 10 kΩ，尽量贴近连接器端子，缩短走线</td></tr><tr><td><img src="../静态文件/元件相关/下拉电阻.png" width="150" height="auto" alt/></td><td><strong>下拉</strong>：空闲状态把引脚固定低电平，避免误触发</td><td>开关、连接器的输入信号脚</td><td>阻值不要过小，否则一直在耗电</td></tr><tr><td><img src="../静态文件/元件相关/限流电阻.png" width="150" height="auto" alt/></td><td><strong>限流</strong>：限制回路电流，保护 LED、芯片不被过流烧坏</td><td>LED、敏感元器件的串联回路</td><td>功率要留余量，电流大时电阻会发热</td></tr><tr><td><img src="../静态文件/元件相关/分压电阻.png" width="150" height="auto" alt/></td><td><strong>分压</strong>：把高电压降下来，给 ADC 采电压信号</td><td>电源检测电路</td><td>两只电阻温漂尽量一致，才保得住采样精度</td></tr><tr><td><img src="../静态文件/元件相关/采样电阻.png" width="150" height="auto" alt/></td><td><strong>采样</strong>：量它两端的电压，换算成回路电流做电流监测</td><td>电源、充电回路，串在主电流通路里</td><td>优先低阻值、高精度，功率一定留足余量</td></tr><tr><td><img src="../静态文件/元件相关/终端电阻.png" width="150" height="auto" alt/></td><td><strong>终端</strong>：给高速差分信号做阻抗匹配，消掉反射</td><td>高速板对板连接器的信号末端</td><td>必须靠近连接器放，一般用 100 Ω 做差分终端</td></tr><tr><td><img src="../静态文件/元件相关/阻尼电阻.png" width="220" height="auto" alt/></td><td><strong>阻尼</strong>：压住信号振铃和毛刺，让波形干净</td><td>高速时钟、信号入口</td><td>阻值不能太大，不然把信号也衰减了</td></tr><tr><td><img src="../静态文件/元件相关/0欧电阻.png" width="150" height="auto" alt/></td><td><strong>0 Ω</strong>：PCB 跳线、割开模拟地 / 数字地、预留调试位</td><td>走线跨接处、地分割处</td><td>0 Ω 也有额定电流，大电流回路别乱用</td></tr></tbody></table></div>
+<h2 id="上拉与下拉把悬空的引脚钉住">上拉与下拉：把悬空的引脚钉住<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#上拉与下拉把悬空的引脚钉住" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>这是新手最容易卡住的一节。先说清楚问题是什么。</p>
+<p>单片机的输入引脚<strong>只认两种电平</strong>：接近 5 V 记作 1，接近 0 V 记作 0。它的输入阻抗很高（通常几 MΩ 以上），意思是——<strong>你不给它接东西，它不会自动变成 0</strong>。它悬在那里，电压由漏电流、附近走线的电场、手上的静电决定，可能读成 1，也可能读成 0，还会来回跳。</p>
+<p>这就是「悬空输入」。表现是：程序时好时坏、按一下按钮偶尔没反应、拿示波器看引脚上是一条乱毛刺。</p>
+<p><strong>上拉/下拉电阻的作用，就是给引脚一条确定的退路</strong>：</p>
+<ul>
+<li><strong>上拉</strong>：电阻接到 VCC（5 V）。平时引脚被拉到 5 V 读作 1；按钮一按下，引脚被短到地，读作 0。</li>
+<li><strong>下拉</strong>：电阻接到 GND。平时引脚被拉到 0 V 读作 0；外部信号给高时读作 1。</li>
+</ul>
+<h3 id="几个必须知道的事">几个必须知道的事<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#几个必须知道的事" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p><strong>为什么常用 10 kΩ / 4.7 kΩ</strong></p>
+<p>上拉电阻太小，按钮按下时会有大电流白白流走（5 V ÷ 1 kΩ = 5 mA，一直流着就费电、还发热）；太大，抗干扰变差，边沿还会被引脚电容拖慢（<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span>：10 kΩ 配 10 pF 约 0.1 µs，1 MΩ 就变成 10 µs，边沿掉得太慢）。<strong>4.7 kΩ ~ 10 kΩ</strong> 是这两头的折中。</p>
+<p><strong>什么时候必须外部上拉</strong></p>
+<ul>
+<li><strong>开漏输出</strong>：芯片内部只能「拉到地」，拉不高，高电平必须靠外部电阻。I²C 的 SDA / SCL 就是典型，标准要求 4.7 kΩ 左右。</li>
+<li>复位脚、中断脚：很多芯片内部上拉很弱（几十 kΩ），旁边有干扰时需要外部再并一个。</li>
+<li>长线、跨板信号：外部上拉比内部上拉稳。</li>
+</ul>
+<p><strong>内部上拉能用吗</strong></p>
+<p>能。大多数单片机引脚可以软件打开内部上拉（通常 10 kΩ ~ 50 kΩ）。做实验够用，但内部上拉阻值不准、还经常关掉就不再生效，产品里还是外部电阻稳。</p>
+<p><strong>上拉不是分压</strong></p>
+<p>上拉电阻只在「输入」这种几乎不取电流的场合工作，它的作用是把电平定住，不是分压。要分压得用两只电阻按比例分，见 <a href="../基础电学/分压器与基尔霍夫定律" class="internal alias" data-slug="基础电学/分压器与基尔霍夫定律">分压器与基尔霍夫定律</a>。</p>
+<h2 id="电阻在电路里的作用">电阻在电路里的作用<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电阻在电路里的作用" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>作用</th><th>做法</th><th>典型值</th></tr></thead><tbody><tr><td>限流</td><td>和 LED、三极管基极串联，限制电流</td><td>LED：220 Ω ~ 1 kΩ；基极：1 kΩ</td></tr><tr><td>分压</td><td>两只串联，从中点取电压</td><td>10 kΩ + 10 kΩ 得到一半</td></tr><tr><td>上拉 / 下拉</td><td>把悬空引脚钉在确定电平</td><td>4.7 kΩ、10 kΩ（见上一节）</td></tr><tr><td>滤波</td><td>和电容组成 RC，滤掉高频</td><td>1 kΩ + 1 µF，截止约 160 Hz</td></tr><tr><td>采样</td><td>串进回路，把电流换成可测的小电压</td><td>0.1 Ω：1 A 就是 0.1 V</td></tr><tr><td>反馈</td><td>把输出的一部分送回输入端，定增益</td><td>运放反相放大：10 kΩ + 1 kΩ = ×11</td></tr><tr><td>负载</td><td>充当负载把能量变成热</td><td>假负载、加热丝</td></tr><tr><td>定时</td><td>和电容组成 RC，决定时间常数</td><td>10 kΩ + 1 µF = 10 ms</td></tr><tr><td>发热</td><td>把电能转成热能</td><td>电热丝、加热棒</td></tr></tbody></table></div>
+<p>几个值得单独说一句的：</p>
+<ul>
+<li><strong>滤波</strong>：RC 低通是最便宜的去毛刺手段，截止频率 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/</span><span class="mopen">(</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.03588em;">π</span><span class="mord mathnormal" style="margin-right:0.07153em;">RC</span><span class="mclose">)</span></span></span></span>。1 kΩ + 1 µF 时约 160 Hz，能压掉开关噪声，但也会把真实信号的快边沿一起磨圆。</li>
+<li><strong>采样</strong>：电流采样用小阻值（毫欧级），因为它在回路里，压降不能大；电压采样用分压，但要注意分压电阻本身也在耗电。</li>
+<li><strong>反馈</strong>：运放电路的增益几乎全由两只电阻的比值决定（<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.10764em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 或 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord">−</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.10764em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>），精度取决于电阻精度。</li>
+<li><strong>定时</strong>：RC 时间常数 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.1132em;">τ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">RC</span></span></span></span>，充电到 63% 用 1τ。555、延时电路、消抖都靠它。</li>
+</ul>
+<h2 id="led-限流最常用的一次计算">LED 限流：最常用的一次计算<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#led-限流最常用的一次计算" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>5 V 电源，红色 LED 正向压降 2 V，目标电流 20 mA：</p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.2336em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8886em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07847em;">I</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.4103em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1645em;"><span style="top:-2.357em;margin-left:-0.2222em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">cc</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.143em;"><span></span></span></span></span></span></span><span class="mbin mtight">−</span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.3567em;margin-left:-0.2222em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1433em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0.02</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span><span class="mbin mtight">−</span><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">150</span><span class="mspace"> </span><span class="mord">Ω</span></span></span></span></p>
+<p>150 Ω 不是 E24 标准值，往上取 <strong>180 Ω</strong> 或 <strong>220 Ω</strong>（电流小一点更保险）。再校核功率：</p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord">0.0</span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">180</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">0.072</span><span class="mspace"> </span><span class="mord text"><span class="mord">W</span></span></span></span></span></p>
+<p>0805（1/8 W）留了一倍以上余量，够用。</p>
+<p>指示用的 LED 在 2 ~ 5 mA 就已经很亮，不必非要 20 mA——亮度不够再往上加。</p>
+<h2 id="常见错法">常见错法<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#常见错法" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>把 <code>100</code> 读成 100 Ω</strong>：末位是零的个数，<code>100</code> 是 10 Ω。</li>
+<li><strong>只算阻值不算功率</strong>：电阻发烫、变色、烧断，多半是功率没校核。</li>
+<li><strong>按理想值去买</strong>：5 kΩ、1.5 kΩ 这类不在 E 系列里的值买不到，要就近取标准值。</li>
+<li><strong>色环从错的一头读起</strong>：金色、银色只会出现在精度环那一端。</li>
+<li><strong>以为贴片电阻有极性</strong>：没有极性，正反都能焊；0 Ω 跳线也一样。</li>
+<li><strong>输入引脚什么都不接</strong>：悬空输入读出来是随机的，必须上拉或下拉（见上文）。</li>
+</ul>
+<h2 id="小结">小结<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#小结" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>色环和贴片丝印是同一套读法：<strong>有效数字 + 倍率</strong>；色环再加一环精度。</li>
+<li>阻值只有 E 系列标准值：理想值算完，选最近的 E24（±5%）或 E96（±1%）。</li>
+<li>选电阻看三样：阻值、精度、额定功率；实际功耗控制在额定值的一半以内。</li>
+<li>直插常用 1/4 W；贴片 0402、0603、0805 分别是 1/16 W、1/10 W、1/8 W。</li>
+<li>输入引脚不能悬空：上拉（默认高、按下低）或下拉（默认低、按下高），常用 4.7 kΩ ~ 10 kΩ。</li>
+</ul>
+<h2 id="相关">相关<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../基础电学/欧姆定律" class="internal alias" data-slug="基础电学/欧姆定律">欧姆定律</a></li>
+<li><a href="../基础电学/功率与能量" class="internal alias" data-slug="基础电学/功率与能量">功率与能量</a></li>
+<li><a href="../基础电学/分压器与基尔霍夫定律" class="internal alias" data-slug="基础电学/分压器与基尔霍夫定律">分压器与基尔霍夫定律</a></li>
+<li><a href="../基础电学/串联与并联" class="internal alias" data-slug="基础电学/串联与并联">串联与并联</a></li>
+<li><a href="../符号速查/元件符号速查" class="internal alias" data-slug="符号速查/元件符号速查">元件符号速查</a></li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-11" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#电阻器" data-for="电阻器">电阻器</a></li><li class="depth-1"><a href="#电路符号" data-for="电路符号">电路符号</a></li><li class="depth-1"><a href="#三种常见的电阻" data-for="三种常见的电阻">三种常见的电阻</a></li><li class="depth-1"><a href="#阻值怎么读" data-for="阻值怎么读">阻值怎么读</a></li><li class="depth-2"><a href="#色环规则与口诀" data-for="色环规则与口诀">色环：规则与口诀</a></li><li class="depth-2"><a href="#颜色对照表" data-for="颜色对照表">颜色对照表</a></li><li class="depth-2"><a href="#读法示例棕-黑-红-金4-环" data-for="读法示例棕-黑-红-金4-环">读法示例：棕 黑 红 金（4 环）</a></li><li class="depth-2"><a href="#两个算例" data-for="两个算例">两个算例</a></li><li class="depth-2"><a href="#从哪一头读起" data-for="从哪一头读起">从哪一头读起</a></li><li class="depth-1"><a href="#贴片电阻上的数字" data-for="贴片电阻上的数字">贴片电阻上的数字</a></li><li class="depth-2"><a href="#三位与四位" data-for="三位与四位">三位与四位</a></li><li class="depth-2"><a href="#常用丝印速查" data-for="常用丝印速查">常用丝印速查</a></li><li class="depth-2"><a href="#含-r-的小阻值" data-for="含-r-的小阻值">含 R 的小阻值</a></li><li class="depth-2"><a href="#陶瓷电容上的-104-也是这套读法" data-for="陶瓷电容上的-104-也是这套读法">陶瓷电容上的 104 也是这套读法</a></li><li class="depth-1"><a href="#为什么买不到-5-kω" data-for="为什么买不到-5-kω">为什么买不到 5 kΩ</a></li><li class="depth-2"><a href="#精度" data-for="精度">精度</a></li><li class="depth-1"><a href="#功率与封装" data-for="功率与封装">功率与封装</a></li><li class="depth-1"><a href="#电阻典型应用" data-for="电阻典型应用">电阻典型应用</a></li><li class="depth-1"><a href="#上拉与下拉把悬空的引脚钉住" data-for="上拉与下拉把悬空的引脚钉住">上拉与下拉：把悬空的引脚钉住</a></li><li class="depth-2"><a href="#几个必须知道的事" data-for="几个必须知道的事">几个必须知道的事</a></li><li class="depth-1"><a href="#电阻在电路里的作用" data-for="电阻在电路里的作用">电阻在电路里的作用</a></li><li class="depth-1"><a href="#led-限流最常用的一次计算" data-for="led-限流最常用的一次计算">LED 限流：最常用的一次计算</a></li><li class="depth-1"><a href="#常见错法" data-for="常见错法">常见错法</a></li><li class="depth-1"><a href="#小结" data-for="小结">小结</a></li><li class="depth-1"><a href="#相关" data-for="相关">相关</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../半导体器件/概览" class="internal">概览</a></li><li><a href="../基本元件/电感器" class="internal">电感器</a></li><li><a href="../基本定理/戴维南定理" class="internal">戴维南定理</a></li><li><a href="../基础电学/电压源与电流源" class="internal">电压源与电流源</a></li><li><a href="../应用/惠斯通电桥" class="internal">惠斯通电桥</a></li><li><a href="../面试复习/电阻电容电感-一页速记" class="internal">电阻电容电感 一页速记</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>

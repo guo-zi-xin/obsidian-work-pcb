@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>元件符号速查</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="硬件笔记"/><meta property="og:title" content="元件符号速查"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="元件符号速查"/><meta name="twitter:description" content="元件符号速查 一张表把常见元件的电路符号、名称、位号字母对上号。看原理图时先认符号，再看位号，最后才看参数。 每张表最左边一列就是元件自己的手绘矢量符号（9 组 46 种 + 二极管 10 种），深浅主题都看得清；图标认形，右边三列记名称、位号和坑。原来的 PDF 截图留在 静态文件/元件符号/ 里备查。 怎么认符号 先看方向：二极管/三极管的箭头指向，决定它是 N 型还是 P 型、电流往哪边走。 再看有没有圈：带圆圈的多半是分立器件（三极管、晶闸管、光耦），矩形框的是电阻/电感/保险。 最后看位号：R/C/L/D/Q/U，位号字母告诉你它属于哪一族，比图形更可靠。 二极管 三角形指向阴极，竖..."/><meta property="og:description" content="元件符号速查 一张表把常见元件的电路符号、名称、位号字母对上号。看原理图时先认符号，再看位号，最后才看参数。 每张表最左边一列就是元件自己的手绘矢量符号（9 组 46 种 + 二极管 10 种），深浅主题都看得清；图标认形，右边三列记名称、位号和坑。原来的 PDF 截图留在 静态文件/元件符号/ 里备查。 怎么认符号 先看方向：二极管/三极管的箭头指向，决定它是 N 型还是 P 型、电流往哪边走。 再看有没有圈：带圆圈的多半是分立器件（三极管、晶闸管、光耦），矩形框的是电阻/电感/保险。 最后看位号：R/C/L/D/Q/U，位号字母告诉你它属于哪一族，比图形更可靠。 二极管 三角形指向阴极，竖..."/><meta property="og:image:alt" content="元件符号速查 一张表把常见元件的电路符号、名称、位号字母对上号。看原理图时先认符号，再看位号，最后才看参数。 每张表最左边一列就是元件自己的手绘矢量符号（9 组 46 种 + 二极管 10 种），深浅主题都看得清；图标认形，右边三列记名称、位号和坑。原来的 PDF 截图留在 静态文件/元件符号/ 里备查。 怎么认符号 先看方向：二极管/三极管的箭头指向，决定它是 N 型还是 P 型、电流往哪边走。 再看有没有圈：带圆圈的多半是分立器件（三极管、晶闸管、光耦），矩形框的是电阻/电感/保险。 最后看位号：R/C/L/D/Q/U，位号字母告诉你它属于哪一族，比图形更可靠。 二极管 三角形指向阴极，竖..."/><meta property="twitter:domain" content="guo-zi-xin.github.io/obsidian-work-pcb"/><meta property="og:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/符号速查/元件符号速查"/><meta property="twitter:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/符号速查/元件符号速查"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="元件符号速查 一张表把常见元件的电路符号、名称、位号字母对上号。看原理图时先认符号，再看位号，最后才看参数。 每张表最左边一列就是元件自己的手绘矢量符号（9 组 46 种 + 二极管 10 种），深浅主题都看得清；图标认形，右边三列记名称、位号和坑。原来的 PDF 截图留在 静态文件/元件符号/ 里备查。 怎么认符号 先看方向：二极管/三极管的箭头指向，决定它是 N 型还是 P 型、电流往哪边走。 再看有没有圈：带圆圈的多半是分立器件（三极管、晶闸管、光耦），矩形框的是电阻/电感/保险。 最后看位号：R/C/L/D/Q/U，位号字母告诉你它属于哪一族，比图形更可靠。 二极管 三角形指向阴极，竖..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvb2JzaWRpYW4td29yay1wY2Ivb2JzaWRpYW4td29yay1wY2IvcXVhcnR6L3F1YXJ0ei9jb21wb25lbnRzL3N0eWxlcyIsInNvdXJjZXMiOlsibWVybWFpZC5pbmxpbmUuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTs7O0FBS0Y7RUFDRTtFQUNBOzs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcG9zaXRpb246IHJlbGF0aXZlO1xuICAgICAgdHJhbnNmb3JtLW9yaWdpbjogMCAwO1xuICAgICAgdHJhbnNpdGlvbjogdHJhbnNmb3JtIDAuMXMgZWFzZTtcbiAgICAgIG92ZXJmbG93OiB2aXNpYmxlO1xuICAgICAgbWluLWhlaWdodDogMjAwcHg7XG4gICAgICBtaW4td2lkdGg6IDIwMHB4O1xuXG4gICAgICBwcmUge1xuICAgICAgICBtYXJnaW46IDA7XG4gICAgICAgIGJvcmRlcjogbm9uZTtcbiAgICAgIH1cblxuICAgICAgc3ZnIHtcbiAgICAgICAgbWF4LXdpZHRoOiBub25lO1xuICAgICAgICBoZWlnaHQ6IGF1dG87XG4gICAgICB9XG4gICAgfVxuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRyb2xzIHtcbiAgICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgICAgIGJvdHRvbTogMjBweDtcbiAgICAgIHJpZ2h0OiAyMHB4O1xuICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgIGdhcDogOHB4O1xuICAgICAgcGFkZGluZzogOHB4O1xuICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgIGJvcmRlci1yYWRpdXM6IDZweDtcbiAgICAgIGJveC1zaGFkb3c6IDAgMnB4IDRweCByZ2JhKDAsIDAsIDAsIDAuMSk7XG4gICAgICB6LWluZGV4OiAyO1xuXG4gICAgICAubWVybWFpZC1jb250cm9sLWJ1dHRvbiB7XG4gICAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gICAgICAgIGp1c3RpZnktY29udGVudDogY2VudGVyO1xuICAgICAgICB3aWR0aDogMzJweDtcbiAgICAgICAgaGVpZ2h0OiAzMnB4O1xuICAgICAgICBwYWRkaW5nOiAwO1xuICAgICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICAgIGNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgICAgICAgYm9yZGVyLXJhZGl1czogNHB4O1xuICAgICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgICAgIGZvbnQtc2l6ZTogMTZweDtcbiAgICAgICAgZm9udC1mYW1pbHk6IHZhcigtLWJvZHlGb250KTtcbiAgICAgICAgdHJhbnNpdGlvbjogYWxsIDAuMnMgZWFzZTtcblxuICAgICAgICAmOmhvdmVyIHtcbiAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICB9XG5cbiAgICAgICAgJjphY3RpdmUge1xuICAgICAgICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgxcHgpO1xuICAgICAgICB9XG5cbiAgICAgICAgLy8gU3R5bGUgdGhlIHJlc2V0IGJ1dHRvbiBkaWZmZXJlbnRseVxuICAgICAgICAmOm50aC1jaGlsZCgyKSB7XG4gICAgICAgICAgd2lkdGg6IGF1dG87XG4gICAgICAgICAgcGFkZGluZzogMCAxMnB4O1xuICAgICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgfVxuICAgICAgfVxuICAgIH1cbiAgfVxufVxuIl19 */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://guo-zi-xin.github.io/obsidian-work-pcb/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/符号速查/元件符号速查-og-image.webp"/><meta property="og:image:url" content="https://guo-zi-xin.github.io/obsidian-work-pcb/符号速查/元件符号速查-og-image.webp"/><meta name="twitter:image" content="https://guo-zi-xin.github.io/obsidian-work-pcb/符号速查/元件符号速查-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="符号速查/元件符号速查"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">硬件笔记</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-80"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-80" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../符号速查/">符号速查</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>元件符号速查</a></div></nav><h1 class="article-title">元件符号速查</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-27T11:46:00.000Z">Nov 27, 2026</time><span>10 min read</span></p><ul class="tags"><li><a href="../tags/半导体器件" class="internal tag-link">半导体器件</a></li><li><a href="../tags/基本元件" class="internal tag-link">基本元件</a></li></ul></div></div><article class="popover-hint"><h1 id="元件符号速查">元件符号速查<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#元件符号速查" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote>
+<p>一张表把常见元件的<strong>电路符号、名称、位号字母</strong>对上号。看原理图时先认符号，再看位号，最后才看参数。</p>
+</blockquote>
+<p>每张表最左边一列就是元件自己的手绘矢量符号（9 组 46 种 + 二极管 10 种），深浅主题都看得清；图标认形，右边三列记名称、位号和坑。原来的 PDF 截图留在 <code>静态文件/元件符号/</code> 里备查。</p>
+<h2 id="怎么认符号">怎么认符号<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#怎么认符号" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li><strong>先看方向</strong>：二极管/三极管的箭头指向，决定它是 N 型还是 P 型、电流往哪边走。</li>
+<li><strong>再看有没有圈</strong>：带圆圈的多半是分立器件（三极管、晶闸管、光耦），矩形框的是电阻/电感/保险。</li>
+<li><strong>最后看位号</strong>：R/C/L/D/Q/U，位号字母告诉你它属于哪一族，比图形更可靠。</li>
+</ol>
+<h2 id="二极管">二极管<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二极管" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>三角形指向阴极，竖线是阴极（K）。稳压管、TVS、肖特基在竖线上加”钩子”，但各家画法不统一，认型号比认符号可靠；变容管是”二极管 + 电容极板”，恒流管（CRD）在阴极上加一横，双向触发（DIAC）是两只二极管反向并联。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="5.0 27.0 86.0 36.0" width="81.2" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M8 45 H30"></path><path d="M30 30 V60 L66 45 Z"></path><path d="M66 30 V60"></path><path d="M66 45 H88"></path></svg></td><td>普通整流 / 开关二极管</td><td style="text-align:center;">D</td><td>单向导通；硅管 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.6</span></span></span></span>–<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.7</span></span></span></span> V，反向只看漏电与耐压</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="157.0 27.0 86.0 36.0" width="81.2" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M160 45 H182"></path><path d="M182 30 V60 L218 45 Z"></path><path d="M218 30 V60"></path><path d="M218 45 H240"></path></svg></td><td>快恢复二极管</td><td style="text-align:center;">D</td><td>符号和普通整流管完全一样，只能靠型号区分（FR107、1N4937…）</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="309.0 21.0 86.0 48.0" width="60.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M312 45 H334"></path><path d="M334 30 V60 L370 45 Z"></path><path d="M364 24 L370 30 V60 L376 66"></path><path d="M370 45 H392"></path></svg></td><td>稳压二极管（齐纳）</td><td style="text-align:center;">ZD/D</td><td>工作在反向击穿区，必须串限流电阻，否则直接烧</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="461.0 21.0 86.0 48.0" width="60.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M464 45 H486"></path><path d="M486 30 V60 L522 45 Z"></path><path d="M522 30 V60"></path><path d="M522 30 H528 V24"></path><path d="M522 60 H516 V66"></path><path d="M522 45 H544"></path></svg></td><td>TVS（瞬态电压抑制）</td><td style="text-align:center;">D/TVS</td><td>和稳压管长得像，但为吸收浪涌而生：响应更快、能扛更大的脉冲</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="613.0 21.0 86.0 48.0" width="60.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M616 45 H638"></path><path d="M638 30 V60 L674 45 Z"></path><path d="M674 30 V60"></path><path d="M674 30 H668 V24"></path><path d="M674 60 H680 V66"></path><path d="M674 45 H696"></path></svg></td><td>肖特基二极管</td><td style="text-align:center;">D</td><td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.3</span></span></span></span>–<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.5</span></span></span></span> V、速度快；反向漏电大，耐压通常 &lt; 100 V</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="5.0 121.0 86.0 52.0" width="56.2" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M8 155 H30"></path><path d="M30 140 V170 L66 155 Z"></path><path d="M66 140 V170"></path><path d="M66 155 H88"></path><path d="M62 136 L74 124"></path><path d="M74 124 L67 125 M74 124 L73 131"></path><path d="M72 144 L84 132"></path><path d="M84 132 L77 133 M84 132 L83 139"></path></svg></td><td>发光二极管（LED）</td><td style="text-align:center;">LED/D</td><td>必须串限流电阻，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em;">CC</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="157.0 125.0 86.0 48.0" width="60.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M160 155 H182"></path><path d="M182 140 V170 L218 155 Z"></path><path d="M218 140 V170"></path><path d="M218 155 H240"></path><path d="M228 128 L216 140"></path><path d="M216 140 L223 139 M216 140 L217 133"></path><path d="M238 136 L226 148"></path><path d="M226 148 L233 147 M226 148 L227 141"></path></svg></td><td>光电二极管</td><td style="text-align:center;">D</td><td>反向偏置使用，光电流正比于照度</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="309.0 137.0 86.0 36.0" width="81.2" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M312 155 H334"></path><path d="M334 140 V170 L366 155 Z"></path><path d="M366 140 V170"></path><path d="M372 140 V170"></path><path d="M372 155 H392"></path></svg></td><td>变容二极管</td><td style="text-align:center;">D/CV</td><td>反偏时结电容随电压变化，用于调谐与压控振荡</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="461.0 137.0 82.0 36.0" width="77.4" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M464 155 H486"></path><path d="M486 140 V170 L518 155 Z"></path><path d="M518 140 V170"></path><path d="M508 140 H528"></path><path d="M518 155 H540"></path></svg></td><td>恒流二极管（CRD）</td><td style="text-align:center;">D</td><td>恒流源，常见于 LED 恒流与偏置</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="613.0 134.0 90.0 47.0" width="65.1" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M616 145 H638"></path><path d="M638 137 V153 L662 145 Z"></path><path d="M662 137 V153"></path><path d="M662 145 H700"></path><path d="M616 170 H642"></path><path d="M668 162 V178 L642 170 Z"></path><path d="M642 162 V178"></path><path d="M668 170 H700"></path><path d="M616 145 V170"></path><path d="M700 145 V170"></path></svg></td><td>双向触发二极管（DIAC）</td><td style="text-align:center;">D</td><td>双向导通，常用来触发可控硅 / TRIAC</td></tr></tbody></table></div>
+<h2 id="三极管">三极管<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三极管" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="47.0 9.0 66.0 74.0" width="30.3" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M50 46L82 46"></path><path d="M82 27L82 65"></path><path d="M110 12L110 27"></path><path d="M110 27L82 38"></path><path d="M82 54L110 65"></path><path d="M110 65L110 80"></path><path d="M104 62L94.4 63.1L97.9 54.5Z"></path></svg></td><td>NPN 三极管</td><td style="text-align:center;">Q</td><td>箭头朝外；I_C = β·I_B，工作在放大区要保证 V_CE > 0.3 V</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="237.0 9.0 66.0 74.0" width="30.3" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M240 46L272 46"></path><path d="M272 27L272 65"></path><path d="M300 12L300 27"></path><path d="M300 27L272 38"></path><path d="M272 54L300 65"></path><path d="M300 65L300 80"></path><path d="M289 60L298.6 58.9L295.1 67.5Z"></path></svg></td><td>PNP 三极管</td><td style="text-align:center;">Q</td><td>箭头朝内；发射极接高电位，常做高边开关</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="414.0 9.0 88.0 74.0" width="40.4" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M417 46L437 46"></path><path d="M437 32L437 60"></path><path d="M437 39L451 30"></path><path d="M451 30L451 20"></path><path d="M437 53L451 62"></path><path d="M451 62L451 56"></path><path d="M451 56L485 56"></path><path d="M485 28L485 64"></path><path d="M485 37L499 28"></path><path d="M499 28L499 20"></path><path d="M485 55L499 64"></path><path d="M499 64L499 80"></path><path d="M451 20L499 20"></path><path d="M499 20L499 12"></path><path d="M446 59L438.6 58.5L442.5 52.5Z"></path><path d="M495 62L487 61.5L491.2 55Z"></path></svg></td><td>复合三极管（达林顿）</td><td style="text-align:center;">Q</td><td>β ≈ β1·β2，但 V_BE 要两个结压降，饱和压降也高</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="617.0 13.0 91.0 66.0" width="46.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M625 16L705 16L705 76L625 76Z"></path><path d="M620 46L649 46"></path><path d="M649 29L649 63"></path><path d="M673 18L673 31"></path><path d="M673 31L649 40"></path><path d="M649 52L673 61"></path><path d="M673 61L673 74"></path><path d="M631 46L631 53"></path><path d="M631 53L634 56L628 59L634 62L631 66"></path><path d="M631 66L631 68"></path><path d="M631 68L673 68"></path><path d="M673 68L673 61"></path><path d="M673 31L691 31"></path><path d="M691 31L691 38"></path><path d="M685 38L697 38L691 49Z"></path><path d="M685 49L697 49"></path><path d="M691 49L691 61"></path><path d="M691 61L673 61"></path><path d="M668 57L660.7 58.5L662.9 51.6Z"></path></svg></td><td>带阻尼二极管的 NPN</td><td style="text-align:center;">Q</td><td>内部带 B-E 分流电阻和 C-E 阻尼管，继电器/电机驱动常用</td></tr></tbody></table></div>
+<h2 id="场效应管与-igbt">场效应管与 IGBT<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#场效应管与-igbt" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="28.0 9.0 77.0 74.0" width="35.4" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M82 24L82 68"></path><path d="M72 31L72 61"></path><path d="M31 46L72 46"></path><path d="M72 46L74 46"></path><path d="M82 24L102 24"></path><path d="M102 24L102 12"></path><path d="M82 68L102 68"></path><path d="M102 68L102 80"></path><path d="M82 46L73.5 50.7L73.5 41.3Z"></path></svg></td><td>N 沟道 JFET</td><td style="text-align:center;">Q/J</td><td>结型，栅极必须反偏；常用于小信号与恒流源</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="180.0 9.0 77.0 74.0" width="35.4" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M234 24L234 68"></path><path d="M224 31L224 61"></path><path d="M183 46L224 46"></path><path d="M234 24L254 24"></path><path d="M254 24L254 12"></path><path d="M234 68L254 68"></path><path d="M254 68L254 80"></path><path d="M224 46L232.5 41.3L232.5 50.7Z"></path></svg></td><td>P 沟道 JFET</td><td style="text-align:center;">Q/J</td><td>同上，极性相反</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="332.0 9.0 75.0 74.0" width="34.5" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M374 30L374 62"></path><path d="M335 46L374 46"></path><path d="M384 26L384 36"></path><path d="M384 40L384 52"></path><path d="M384 56L384 66"></path><path d="M384 31L404 31"></path><path d="M404 31L404 12"></path><path d="M384 61L404 61"></path><path d="M404 61L404 80"></path><path d="M385 46L394 46"></path><path d="M394 46L394 61"></path><path d="M385 46L393.5 41.3L393.5 50.7Z"></path></svg></td><td>N 沟道 MOSFET（增强型）</td><td style="text-align:center;">Q/M</td><td>栅极绝缘；注意 V_GS 上限、栅极电荷与 ESD</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="484.0 9.0 75.0 74.0" width="34.5" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M526 30L526 62"></path><path d="M487 46L526 46"></path><path d="M536 26L536 36"></path><path d="M536 40L536 52"></path><path d="M536 56L536 66"></path><path d="M536 31L556 31"></path><path d="M556 31L556 12"></path><path d="M536 61L556 61"></path><path d="M556 61L556 80"></path><path d="M536 46L546 46"></path><path d="M546 46L546 61"></path><path d="M546 46L537.5 50.7L537.5 41.3Z"></path></svg></td><td>P 沟道 MOSFET（增强型）</td><td style="text-align:center;">Q/M</td><td>常做高边开关，导通电阻比同规格 N 管大 2–3 倍</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="636.0 9.0 73.0 74.0" width="33.5" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M676 30L676 62"></path><path d="M639 46L676 46"></path><path d="M686 24L686 68"></path><path d="M686 32L706 32"></path><path d="M706 32L706 12"></path><path d="M686 60L697 60"></path><path d="M705 60L706 60"></path><path d="M706 60L706 80"></path><path d="M705 60L697 64.4L697 55.6Z"></path></svg></td><td>IGBT</td><td style="text-align:center;">Q</td><td>输入像 MOS、输出像 BJT，高压大电流场合的主力</td></tr></tbody></table></div>
+<h2 id="晶闸管与光耦">晶闸管与光耦<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#晶闸管与光耦" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="47.0 28.0 96.0 48.0" width="68.0" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M50 46L75 46"></path><path d="M75 31L75 61L107 46Z"></path><path d="M107 31L107 61"></path><path d="M107 46L140 46"></path><path d="M107 61L121 73"></path><path d="M121 73L135 73"></path></svg></td><td>单向可控硅 SCR</td><td style="text-align:center;">Q/SCR</td><td>门极一触发就自锁，只有电流过零或断流才关断</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="237.0 27.0 96.0 48.0" width="68.0" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M240 46L271 46"></path><path d="M299 46L330 46"></path><path d="M271 30L271 62"></path><path d="M299 30L299 62"></path><path d="M271 30L271 44L299 37Z"></path><path d="M299 48L299 62L271 55Z"></path><path d="M299 62L311 72"></path><path d="M311 72L323 72"></path></svg></td><td>双向可控硅 TRIAC</td><td style="text-align:center;">Q/TRIAC</td><td>两个方向都导通，交流调功；注意换向 dv/dt</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="418.0 13.0 114.0 66.0" width="58.7" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M437 16L513 16L513 76L437 76Z"></path><path d="M421 30L453 30"></path><path d="M453 30L453 40"></path><path d="M447 40L459 40L453 50Z"></path><path d="M447 50L459 50"></path><path d="M453 50L453 62"></path><path d="M453 62L421 62"></path><path d="M463 38L477 32"></path><path d="M463 46L477 40"></path><path d="M487 36L487 56"></path><path d="M487 42L499 34"></path><path d="M499 34L499 30"></path><path d="M499 30L529 30"></path><path d="M487 50L499 58"></path><path d="M499 58L499 62"></path><path d="M499 62L529 62"></path><path d="M478 31L474.8 36.4L471.7 31.2Z"></path><path d="M478 39L474.8 44.4L471.7 39.2Z"></path><path d="M494 56L486.6 55.5L490.5 49.5Z"></path></svg></td><td>光电耦合器（四端）</td><td style="text-align:center;">U/OC</td><td>隔离器件；CTR 会随温度和老化衰减，设计要留余量</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="608.0 13.0 114.0 66.0" width="58.7" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M627 16L703 16L703 76L627 76Z"></path><path d="M611 30L643 30"></path><path d="M643 30L643 40"></path><path d="M637 40L649 40L643 50Z"></path><path d="M637 50L649 50"></path><path d="M643 50L643 62"></path><path d="M643 62L611 62"></path><path d="M653 38L667 32"></path><path d="M653 46L667 40"></path><path d="M677 36L677 56"></path><path d="M677 42L689 34"></path><path d="M689 34L689 30"></path><path d="M689 30L719 30"></path><path d="M677 50L689 58"></path><path d="M689 58L689 62"></path><path d="M689 62L719 62"></path><path d="M677 46L719 46"></path><path d="M668 31L664.8 36.4L661.7 31.2Z"></path><path d="M668 39L664.8 44.4L661.7 39.2Z"></path><path d="M684 56L676.6 55.5L680.5 49.5Z"></path></svg></td><td>光电耦合器（六端）</td><td style="text-align:center;">U/OC</td><td>带基极引出，可调速度/增益</td></tr></tbody></table></div>
+<h2 id="电阻">电阻<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电阻" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="47.0 35.0 96.0 22.0" width="100.0" height="22.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M50 46L65 46"></path><path d="M65 46L75 54L85 38L95 54L105 38L115 54L125 38L125 46"></path><path d="M125 46L140 46"></path></svg></td><td>固定电阻</td><td style="text-align:center;">R</td><td>选它只看三件事：阻值精度、温漂、功率余量</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="237.0 9.0 96.0 48.0" width="68.0" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M240 46L255 46"></path><path d="M255 46L265 54L275 38L285 54L295 38L305 54L315 38L315 46"></path><path d="M315 46L330 46"></path><path d="M285 12L285 37"></path><path d="M285 39L280.6 31L289.4 31Z"></path></svg></td><td>电位器</td><td style="text-align:center;">RV</td><td>三端可调分压；滑动端接触不良是常见故障源</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="427.0 17.0 96.0 60.0" width="54.4" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M430 46L445 46"></path><path d="M445 46L455 54L465 38L475 54L485 38L495 54L505 38L505 46"></path><path d="M505 46L520 46"></path><path d="M443 74L503 22"></path><path d="M505 20L502.8 27.7L497.3 22.2Z"></path></svg></td><td>可调电阻（变阻器）</td><td style="text-align:center;">RV</td><td>两端接法，只用一个可变电阻段</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="617.0 17.0 96.0 58.0" width="56.3" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M620 46L639 46"></path><path d="M691 46L710 46"></path><path d="M639 32L691 32L691 60L639 60Z"></path><path d="M633 72L687 24"></path><path d="M691 20L689.1 26.6L684.4 21.9Z"></path><text x="665" y="50" font-size="9" fill="currentColor" stroke="none">U</text></svg></td><td>压敏电阻 MOV</td><td style="text-align:center;">RV/MOV</td><td>过压钳位用；每次动作都在老化，失效后可能短路</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="47.0 129.0 96.0 62.0" width="52.6" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M50 164L69 164"></path><path d="M121 164L140 164"></path><path d="M69 151L121 151L121 177L69 177Z"></path><path d="M65 188L113 144"></path><path d="M117 140L115.1 146.6L110.4 141.9Z"></path><text x="121" y="144" font-size="11" fill="currentColor" stroke="none">−t</text></svg></td><td>热敏电阻 NTC</td><td style="text-align:center;">RT</td><td>负温度系数；用于测温或抑制开机浪涌</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="237.0 129.0 96.0 62.0" width="52.6" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M240 164L259 164"></path><path d="M311 164L330 164"></path><path d="M259 151L311 151L311 177L259 177Z"></path><path d="M255 188L303 144"></path><path d="M307 140L305.1 146.6L300.4 141.9Z"></path><text x="311" y="144" font-size="11" fill="currentColor" stroke="none">+t</text></svg></td><td>消磁电阻 PTC</td><td style="text-align:center;">RT</td><td>正温度系数，彩电消磁电路的常客</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="427.0 127.0 96.0 52.0" width="62.8" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M430 164L449 164"></path><path d="M501 164L520 164"></path><path d="M449 152L501 152L501 176L449 176Z"></path><path d="M445 134L463 146"></path><path d="M453 130L471 142"></path><path d="M463 146L456.2 145.3L460 139.9Z"></path><path d="M471 142L464.2 141.3L468 135.9Z"></path></svg></td><td>光敏电阻</td><td style="text-align:center;">RL</td><td>亮阻与暗阻差好几个数量级，慢但便宜</td></tr></tbody></table></div>
+<h2 id="电容">电容<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电容" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="78.7 27.0 96.0 38.0" width="85.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M81.7 46L122.7 46"></path><path d="M122.7 30L122.7 62"></path><path d="M130.7 46L171.7 46"></path><path d="M130.7 30L130.7 62"></path></svg></td><td>无极性电容</td><td style="text-align:center;">C</td><td>陶瓷/薄膜；陶瓷电容要留意直流偏压导致的容量衰减</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="332.0 9.0 96.0 56.0" width="58.3" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M335 46L376 46"></path><path d="M376 30L376 62"></path><path d="M392 30.0Q382 46 392 62"></path><path d="M388 46L425 46"></path><text x="366" y="24" font-size="11" fill="currentColor" stroke="none">+</text></svg></td><td>有极性电容</td><td style="text-align:center;">C</td><td>电解/钽电容；接反会鼓包甚至炸，钽电容还要降额 50%</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="585.3 16.0 96.0 61.0" width="53.5" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M588.3 46L629.3 46"></path><path d="M629.3 30L629.3 62"></path><path d="M637.3 46L678.3 46"></path><path d="M637.3 30L637.3 62"></path><path d="M603.3 74L659.3 22"></path><path d="M663.3 19L661.1 26.7L655.7 21.2Z"></path></svg></td><td>可调电容</td><td style="text-align:center;">CV</td><td>老式收音机调谐用，现在多用变容二极管替代</td></tr></tbody></table></div>
+<h2 id="电感与变压器">电感与变压器<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电感与变压器" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="78.7 36.0 96.0 13.0" width="100.0" height="13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M81.7 46L98.7 46"></path><path d="M98.7 46.0A7 7 0 0 1 112.7 46"></path><path d="M112.7 46.0A7 7 0 0 1 126.7 46"></path><path d="M126.7 46.0A7 7 0 0 1 140.7 46"></path><path d="M140.7 46.0A7 7 0 0 1 154.7 46"></path><path d="M154.7 46L171.7 46"></path></svg></td><td>电感</td><td style="text-align:center;">L</td><td>储能与滤波；选型必须看饱和电流和直流电阻 DCR</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="332.0 24.0 96.0 25.0" width="100.0" height="26.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M335 46L352 46"></path><path d="M352 46.0A7 7 0 0 1 366 46"></path><path d="M366 46.0A7 7 0 0 1 380 46"></path><path d="M380 46.0A7 7 0 0 1 394 46"></path><path d="M394 46.0A7 7 0 0 1 408 46"></path><path d="M408 46L425 46"></path><path d="M350 27L410 27"></path><path d="M350 31L410 31"></path></svg></td><td>带磁芯电感</td><td style="text-align:center;">L</td><td>同体积下电感量更大，但更容易饱和</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="596.3 9.0 74.0 74.0" width="34.0" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M599.3 12L599.3 22"></path><path d="M599.3 22L619.3 22"></path><path d="M619.3 22.0A6 6 0 0 0 619.3 34"></path><path d="M619.3 34.0A6 6 0 0 0 619.3 46"></path><path d="M619.3 46.0A6 6 0 0 0 619.3 58"></path><path d="M619.3 58.0A6 6 0 0 0 619.3 70"></path><path d="M619.3 70L599.3 70"></path><path d="M599.3 70L599.3 80"></path><path d="M667.3 12L667.3 22"></path><path d="M667.3 22L647.3 22"></path><path d="M647.3 22.0A6 6 0 0 1 647.3 34"></path><path d="M647.3 34.0A6 6 0 0 1 647.3 46"></path><path d="M647.3 46.0A6 6 0 0 1 647.3 58"></path><path d="M647.3 58.0A6 6 0 0 1 647.3 70"></path><path d="M647.3 70L667.3 70"></path><path d="M667.3 70L667.3 80"></path><path d="M630.3 20L630.3 72"></path><path d="M636.3 20L636.3 72"></path></svg></td><td>变压器</td><td style="text-align:center;">T</td><td>匝比决定电压比；注意同名端与绝缘等级</td></tr></tbody></table></div>
+<h2 id="开关保护与继电器">开关、保护与继电器<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#开关保护与继电器" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="28.0 19.0 96.0 32.5" width="100.0" height="33.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M31 46L60 46"></path><path d="M92 46L121 46"></path><path d="M57.5 46.0A2.5 2.5 0 1 0 62.5 46.0A2.5 2.5 0 1 0 57.5 46"></path><path d="M89.5 46.0A2.5 2.5 0 1 0 94.5 46.0A2.5 2.5 0 1 0 89.5 46"></path><path d="M60 46L60 38"></path><path d="M92 46L92 38"></path><path d="M58 38L94 38"></path><path d="M76 38L76 22"></path><path d="M66 22L86 22"></path></svg></td><td>按键开关</td><td style="text-align:center;">SW</td><td>机械触点会抖动，要么软件消抖，要么加 RC/Schmitt</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="180.0 23.0 96.0 40.5" width="80.6" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M183 34L212 34"></path><path d="M244 34L273 34"></path><path d="M209.5 34.0A2.5 2.5 0 1 0 214.5 34.0A2.5 2.5 0 1 0 209.5 34"></path><path d="M241.5 34.0A2.5 2.5 0 1 0 246.5 34.0A2.5 2.5 0 1 0 241.5 34"></path><path d="M212 34L236 26"></path><path d="M183 58L212 58"></path><path d="M244 58L273 58"></path><path d="M209.5 58.0A2.5 2.5 0 1 0 214.5 58.0A2.5 2.5 0 1 0 209.5 58"></path><path d="M241.5 58.0A2.5 2.5 0 1 0 246.5 58.0A2.5 2.5 0 1 0 241.5 58"></path><path d="M212 58L236 50"></path><path d="M236 26L236 31"></path><path d="M236 34L236 39"></path><path d="M236 42L236 47"></path></svg></td><td>双极开关</td><td style="text-align:center;">SW</td><td>同时断开两根线，安全场合常用</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="325.0 28.5 110.0 39.0" width="95.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M328 46L340 46"></path><path d="M340 35L364 35L364 57L340 57Z"></path><path d="M364 46L370 46"></path><path d="M370 46L376 46"></path><path d="M379 46L387 46"></path><path d="M390 46L398 46"></path><path d="M432 62L392 62"></path><path d="M389.5 62.0A2.5 2.5 0 1 0 394.5 62.0A2.5 2.5 0 1 0 389.5 62"></path><path d="M392 62L410 42"></path><path d="M407.5 34.0A2.5 2.5 0 1 0 412.5 34.0A2.5 2.5 0 1 0 407.5 34"></path><path d="M410 34L432 34"></path></svg></td><td>继电器</td><td style="text-align:center;">K</td><td>线圈是电感，驱动管两端必须加续流二极管</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="484.0 34.0 96.0 24.0" width="100.0" height="25.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M487 46L577 46"></path><path d="M508 37L556 37L556 55L508 55Z"></path></svg></td><td>保险管</td><td style="text-align:center;">F</td><td>看额定电流和分断能力，快断/慢断别选错</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="636.0 33.0 96.0 26.0" width="100.0" height="27.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M639 46L729 46"></path><path d="M658 36L710 36L710 56L658 56Z"></path><path d="M666 36L666 56"></path><path d="M702 36L702 56"></path></svg></td><td>保险管（盒式）</td><td style="text-align:center;">F</td><td>同上，插件封装</td></tr></tbody></table></div>
+<h2 id="电源接地与指示">电源、接地与指示<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#电源接地与指示" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="28.0 9.0 96.0 58.0" width="56.3" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M31 46L70 46"></path><path d="M82 46L121 46"></path><path d="M70 28L70 64"></path><path d="M82 37L82 55"></path><text x="62" y="24" font-size="11" fill="currentColor" stroke="none">+</text></svg></td><td>电池</td><td style="text-align:center;">BT</td><td>注意内阻随电量上升，低压时压降会突然变大</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="180.0 27.0 96.0 38.0" width="85.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M183 46L212 46"></path><path d="M244 46L273 46"></path><path d="M212 46.0A16 16 0 1 0 244 46.0A16 16 0 1 0 212 46"></path><path d="M228 55L228 37"></path><path d="M228 33L231.8 40L224.2 40Z"></path></svg></td><td>电压源</td><td style="text-align:center;">—</td><td>恒压输出，电流由外电路决定</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="180.0 27.0 96.0 38.0" width="85.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M183 46L212 46"></path><path d="M244 46L273 46"></path><path d="M212 46.0A16 16 0 1 0 244 46.0A16 16 0 1 0 212 46"></path><path d="M212 46L244 46"></path></svg></td><td>电流源</td><td style="text-align:center;">—</td><td>恒流输出，负载变化时电压自己调整</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="359.0 9.0 42.0 54.0" width="26.4" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M380 12L380 46"></path><path d="M362 46L398 46"></path><path d="M369 53L391 53"></path><path d="M376 60L384 60"></path></svg></td><td>接地</td><td style="text-align:center;">GND</td><td>原理图上同一个节点，PCB 上可能是几块不同的铜皮</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="511.0 25.0 42.0 38.0" width="37.6" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M514 60L550 60L532 28Z"></path><path d="M532 38L532 49"></path><path d="M530.4 55.0A1.6 1.6 0 1 0 533.6 55.0A1.6 1.6 0 1 0 530.4 55"></path></svg></td><td>警告标记</td><td style="text-align:center;">—</td><td>高压或危险提示，画在原理图上提醒后来人</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="636.0 17.0 76.0 58.0" width="44.6" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M639 46L654 46"></path><path d="M654 32L668 32L668 60L654 60Z"></path><path d="M668 32L688 20L688 72L668 60Z"></path><path d="M692 37.0A9 9 0 0 1 692 55"></path><path d="M692 29.0A17 17 0 0 1 692 63"></path></svg></td><td>扬声器</td><td style="text-align:center;">LS</td><td>阻抗 4/8 Ω，功放要匹配</td></tr></tbody></table></div>
+<h2 id="数字与集成电路">数字与集成电路<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#数字与集成电路" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>符号</th><th>名称</th><th style="text-align:center;">位号</th><th>一看就记</th></tr></thead><tbody><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="28.0 27.0 96.0 38.0" width="85.9" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M31 46L66 46"></path><path d="M86 46L121 46"></path><path d="M66 30L66 62"></path><path d="M71 34L71 58"></path><path d="M81 34L81 58"></path><path d="M86 30L86 62"></path></svg></td><td>晶体振荡器</td><td style="text-align:center;">X/Y</td><td>负载电容要按手册匹配，否则频率偏或起振慢</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="180.0 23.0 96.0 46.0" width="71.0" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M210 26L246 26L246 66L210 66Z"></path><path d="M183 46L218 46"></path><path d="M238 46L273 46"></path><path d="M218 33L218 59"></path><path d="M224 36L224 56"></path><path d="M232 36L232 56"></path><path d="M238 33L238 59"></path></svg></td><td>石英晶体滤波器</td><td style="text-align:center;">X</td><td>窄带滤波，老式通信机里常见</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="343.0 12.0 74.0 61.0" width="41.2" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M358 22L402 22L402 70L358 70Z"></path><path d="M358 30L346 30"></path><path d="M402 30L414 30"></path><path d="M358 46L346 46"></path><path d="M402 46L414 46"></path><path d="M358 62L346 62"></path><path d="M402 62L414 62"></path><path d="M373 22.0A7 7 0 0 1 387 22"></path></svg></td><td>双列集成电路</td><td style="text-align:center;">U</td><td>DIP/SOP 类封装</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="501.0 31.0 62.0 42.0" width="50.2" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M504 34L560 34L560 58L504 58Z"></path><path d="M511 58L511 70"></path><path d="M525 58L525 70"></path><path d="M539 58L539 70"></path><path d="M553 58L553 70"></path><text x="516" y="44" font-size="8" fill="currentColor" stroke="none">●</text></svg></td><td>单列集成电路</td><td style="text-align:center;">U</td><td>SIP 类封装</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="636.0 17.0 96.0 58.0" width="56.3" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M662 20L662 72L710 46Z"></path><path d="M639 34L662 34"></path><path d="M639 58L662 58"></path><path d="M710 46L729 46"></path><text x="670" y="38" font-size="10" fill="currentColor" stroke="none">+</text><text x="670" y="61" font-size="11" fill="currentColor" stroke="none">−</text></svg></td><td>运算放大器</td><td style="text-align:center;">U</td><td>选型看 GBW、V_OS、失调漂移、SR 与输入共模范围</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="28.0 137.0 96.0 54.0" width="60.4" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M56 140L56 188L90 164Z"></path><path d="M89 164.0A5 5 0 1 0 99 164.0A5 5 0 1 0 89 164"></path><path d="M31 164L56 164"></path><path d="M99 164L121 164"></path></svg></td><td>反相器</td><td style="text-align:center;">U</td><td>数字反相，也可以当廉价放大器（不推荐）</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="180.0 143.0 96.0 42.0" width="77.7" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M210 146V182H230.0A18 18 0 0 0 230 146Z"></path><path d="M183 156L210 156"></path><path d="M183 172L210 172"></path><path d="M248 164L273 164"></path></svg></td><td>与门 AND</td><td style="text-align:center;">U</td><td>全 1 出 1</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="332.0 143.0 96.0 42.0" width="77.7" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M362 146V182H382.0A18 18 0 0 0 382 146Z"></path><path d="M335 156L362 156"></path><path d="M335 172L362 172"></path><path d="M398 164.0A5 5 0 1 0 408 164.0A5 5 0 1 0 398 164"></path><path d="M408 164L425 164"></path></svg></td><td>与非门 NAND</td><td style="text-align:center;">U</td><td>全 1 出 0，数字电路的基本积木</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="484.0 143.0 96.0 42.0" width="77.7" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M514 146.0Q524 164 514 182.0Q540 182 550 164.0Q540 146 514 146Z"></path><path d="M487 156L516 156"></path><path d="M487 172L516 172"></path><path d="M552 164L577 164"></path></svg></td><td>或门 OR</td><td style="text-align:center;">U</td><td>有 1 出 1</td></tr><tr><td><svg xmlns="http://www.w3.org/2000/svg" viewBox="636.0 143.0 96.0 42.0" width="77.7" height="34.0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle"><path d="M666 146.0Q676 164 666 182.0Q692 182 702 164.0Q692 146 666 146Z"></path><path d="M639 156L668 156"></path><path d="M639 172L668 172"></path><path d="M702 164.0A5 5 0 1 0 712 164.0A5 5 0 1 0 702 164"></path><path d="M712 164L729 164"></path></svg></td><td>或非门 NOR</td><td style="text-align:center;">U</td><td>有 1 出 0</td></tr></tbody></table></div>
+<h2 id="画图时的约定">画图时的约定<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#画图时的约定" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>位号不许重名</strong>：原理图改完一定要让 EDA 重新标注（Re-Annotate），别手工编号。</li>
+<li><strong>一根线跨过的两个点是同一个节点</strong>：图上有圆点才是连接，没有圆点的交叉不相连。</li>
+<li><strong>符号只管连接关系，不管物理尺寸</strong>：同一个符号在 0402 和 1206 上长得一样，封装在 PCB 那边定。</li>
+<li><strong>地有几种画法</strong>：三角地是信号地，横线地是机壳地，别在一个原理图里混用两种含义。</li>
+</ul>
+<h2 id="相关">相关<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#相关" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../符号速查/符号与单位速查" class="internal alias" data-slug="符号速查/符号与单位速查">符号与单位速查</a>：位号、缩写、单位词头的文字版</li>
+</ul></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-32" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#元件符号速查" data-for="元件符号速查">元件符号速查</a></li><li class="depth-1"><a href="#怎么认符号" data-for="怎么认符号">怎么认符号</a></li><li class="depth-1"><a href="#二极管" data-for="二极管">二极管</a></li><li class="depth-1"><a href="#三极管" data-for="三极管">三极管</a></li><li class="depth-1"><a href="#场效应管与-igbt" data-for="场效应管与-igbt">场效应管与 IGBT</a></li><li class="depth-1"><a href="#晶闸管与光耦" data-for="晶闸管与光耦">晶闸管与光耦</a></li><li class="depth-1"><a href="#电阻" data-for="电阻">电阻</a></li><li class="depth-1"><a href="#电容" data-for="电容">电容</a></li><li class="depth-1"><a href="#电感与变压器" data-for="电感与变压器">电感与变压器</a></li><li class="depth-1"><a href="#开关保护与继电器" data-for="开关保护与继电器">开关、保护与继电器</a></li><li class="depth-1"><a href="#电源接地与指示" data-for="电源接地与指示">电源、接地与指示</a></li><li class="depth-1"><a href="#数字与集成电路" data-for="数字与集成电路">数字与集成电路</a></li><li class="depth-1"><a href="#画图时的约定" data-for="画图时的约定">画图时的约定</a></li><li class="depth-1"><a href="#相关" data-for="相关">相关</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-2" class="overflow"><li><a href="../使用工具/PADS/PADS-Logic-速查" class="internal">PADS Logic 速查</a></li><li><a href="../半导体器件/三极管" class="internal">三极管</a></li><li><a href="../半导体器件/二极管" class="internal">二极管</a></li><li><a href="../基本元件/电阻器" class="internal">电阻器</a></li><li><a href="../基础电学/串联与并联" class="internal">串联与并联</a></li><li><a href="../基础电学/功率与能量" class="internal">功率与能量</a></li><li><a href="../基础电学/欧姆定律" class="internal">欧姆定律</a></li><li><a href="../混合信号与PCB/PCB-封装设计规范" class="internal">PCB 封装设计规范</a></li><li><a href="../符号速查/概览" class="internal">概览</a></li><li><a href="../符号速查/符号与单位速查" class="internal">符号与单位速查</a></li><li><a href="../面试复习/工程计算清单" class="internal">工程计算清单</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>
