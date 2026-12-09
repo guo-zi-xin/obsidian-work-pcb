@@ -24,10 +24,11 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: 把当前 gh-pages 镜像到 release-tag 并打标签
+      - name: 把当前 gh-pages 镜像到 release-tag、同步 release，并各打一个标签
         run: |
           set -euo pipefail
           git fetch --no-tags origin gh-pages:refs/heads/gh-pages
+          git fetch --no-tags origin master:refs/remotes/origin/master
           SHA=$(git rev-parse refs/heads/gh-pages)
           echo "gh-pages = $SHA"
 
@@ -41,6 +42,12 @@ jobs:
           git tag -f "$TAG" "$SHA"
           git push --force origin "refs/tags/$TAG"
 
-          echo "### 已备份" >> "$GITHUB_STEP_SUMMARY"
+          # 稳定版源码：master → release，并打 v 标签
+          git push --force origin "$(git rev-parse refs/remotes/origin/master):refs/heads/release"
+          V="v$(date -u +%Y-%m-%d)"
+          git tag -f -a "$V" -m "源码稳定版 $V（master $(git rev-parse --short refs/remotes/origin/master)）" refs/remotes/origin/master
+          git push --force origin "refs/tags/$V"
+
+          echo "### 已发布稳定版" >> "$GITHUB_STEP_SUMMARY"
           echo "- 分支：\`release-tag\`（$SHA）" >> "$GITHUB_STEP_SUMMARY"
           echo "- 标签：\`$TAG\`" >> "$GITHUB_STEP_SUMMARY"
