@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "标签名（留空则自动用 release-YYYYMMDD-HHmm）"
+        description: "标签名（留空自动 release-YYYYMMDD-HHmm；不带 release- 前缀会自动补上）"
         required: false
         default: ""
 
@@ -24,30 +24,52 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: 把当前 gh-pages 镜像到 release-tag、同步 release，并各打一个标签
+      - name: 镜像 gh-pages → release-tag、master → release，并打标签
         run: |
           set -euo pipefail
+
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          push_retry() {
+            for i in 1 2 3; do
+              if git push "$@"; then return 0; fi
+              echo "push 失败（第 $i 次），5 秒后重试…"
+              sleep 5
+            done
+            return 1
+          }
+
           git fetch --no-tags origin gh-pages:refs/heads/gh-pages
           git fetch --no-tags origin master:refs/remotes/origin/master
           SHA=$(git rev-parse refs/heads/gh-pages)
-          echo "gh-pages = $SHA"
+          SRC=$(git rev-parse refs/remotes/origin/master)
+          echo "gh-pages=${SHA}  master=${SRC}"
 
-          # 只动 release-tag，不碰 release / master / gh-pages
-          git push --force origin "$SHA:refs/heads/release-tag"
+          # 1) 站点快照 → release-tag（不碰 release / master / gh-pages）
+          push_retry --force origin "$SHA:refs/heads/release-tag"
 
           TAG="${{ inputs.tag }}"
           if [ -z "$TAG" ]; then
             TAG="release-$(date -u +%Y%m%d-%H%M)"
           fi
+          case "$TAG" in
+            release-*) ;;
+            *) TAG="release-$TAG" ;;
+          esac
           git tag -f "$TAG" "$SHA"
-          git push --force origin "refs/tags/$TAG"
+          push_retry --force origin "refs/tags/$TAG"
 
-          # 稳定版源码：master → release，并打 v 标签
-          git push --force origin "$(git rev-parse refs/remotes/origin/master):refs/heads/release"
+          # 2) 稳定版源码 → release，并打 v 标签（annotated tag 需要 git 身份）
+          push_retry --force origin "$SRC:refs/heads/release"
+
           V="v$(date -u +%Y-%m-%d)"
-          git tag -f -a "$V" -m "源码稳定版 $V（master $(git rev-parse --short refs/remotes/origin/master)）" refs/remotes/origin/master
-          git push --force origin "refs/tags/$V"
+          git tag -f -a "$V" -m "源码稳定版 $V（master ${SRC:0:7}）" "$SRC"
+          push_retry --force origin "refs/tags/$V"
 
-          echo "### 已发布稳定版" >> "$GITHUB_STEP_SUMMARY"
-          echo "- 分支：\`release-tag\`（$SHA）" >> "$GITHUB_STEP_SUMMARY"
-          echo "- 标签：\`$TAG\`" >> "$GITHUB_STEP_SUMMARY"
+          {
+            echo "### 已发布稳定版"
+            echo "- 站点快照：\`release-tag\` = \`${SHA:0:7}\`"
+            echo "- 源码稳定版：\`release\` = \`${SRC:0:7}\`"
+            echo "- 标签：\`$TAG\`（站点）、\`$V\`（源码）"
+          } >> "$GITHUB_STEP_SUMMARY"
