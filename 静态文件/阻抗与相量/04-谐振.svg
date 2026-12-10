@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360">
+  <rect x="0" y="0" width="760" height="360" fill="#fdfdfb"/>
+  <defs>
+    <marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <g font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#1f2933">
+    <g fill="none" stroke="#1f2933" stroke-width="1.6">
+      <path d="M110 300 H700" marker-end="url(#ar4)"/>
+      <path d="M110 300 V66" marker-end="url(#ar4)"/>
+    </g>
+    <text x="698" y="288" font-size="12" text-anchor="end">f / Hz</text>
+    <text x="98" y="72" font-size="12" text-anchor="end">|Z| / Ω</text>
+
+    <g stroke="#1f2933" stroke-width="1.6" stroke-linecap="round">
+      <path d="M110 300 V305"/>
+      <path d="M240 300 V305"/>
+      <path d="M412 300 V305"/>
+      <path d="M540 300 V305"/>
+      <path d="M670 300 V305"/>
+    </g>
+    <text x="110" y="320" font-size="11" text-anchor="middle">10</text>
+    <text x="240" y="320" font-size="11" text-anchor="middle">20</text>
+    <text x="412" y="320" font-size="11" text-anchor="middle">50</text>
+    <text x="540" y="320" font-size="11" text-anchor="middle">100</text>
+    <text x="670" y="320" font-size="11" text-anchor="middle">200</text>
+
+    <polyline points="110,80 240,203 315,251 369,278 391,289 412,295 429,291 445,283 474,269 499,256 540,232 603,190 670,131"
+              fill="none" stroke="#1f2933" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="412" cy="295" r="4.2" fill="#1f2933"/>
+
+    <path d="M412 292 V156" stroke="#1f2933" stroke-width="1.2" stroke-dasharray="5 5" fill="none"/>
+    <path d="M412 295 H332" stroke="#1f2933" stroke-width="1.2" stroke-dasharray="3 4" fill="none"/>
+
+    <text x="424" y="172" font-size="12">f₀ = 1/(2π√(LC)) ≈ 50 Hz</text>
+    <text x="424" y="192" font-size="12" fill="#52606d">此处 X_L = X_C，φ = 0，I 最大</text>
+    <text x="332" y="286" font-size="11" text-anchor="end" fill="#52606d">|Z| 最小 = R</text>
+
+    <text x="215" y="104" font-size="12" text-anchor="middle" fill="#52606d">容性区：电流超前</text>
+    <text x="628" y="112" font-size="12" text-anchor="middle" fill="#52606d">感性区：电流滞后</text>
+
+    <text x="380" y="346" text-anchor="middle" font-size="12" fill="#52606d">偏离 f₀ 往两边，|Z| 都变大、电流都变小；只有 f₀ 处电压与电流同相</text>
+  </g>
+</svg>

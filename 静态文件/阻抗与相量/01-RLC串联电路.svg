@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330">
+  <rect x="0" y="0" width="760" height="330" fill="#fdfdfb"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <g font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#1f2933">
+    <g fill="none" stroke="#1f2933" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 100 H220"/>
+      <path d="M300 100 H360"/>
+      <path d="M460 100 H505"/>
+      <path d="M529 100 H620"/>
+      <path d="M620 100 V240 H150 V204"/>
+      <path d="M150 136 V100"/>
+      <circle cx="150" cy="170" r="34"/>
+      <path d="M126 170 C132 152 142 152 150 170 C158 188 168 188 174 170"/>
+    </g>
+
+    <rect x="220" y="86" width="80" height="28" fill="#fdfdfb" stroke="#1f2933" stroke-width="2"/>
+    <text x="260" y="70" text-anchor="middle">R = 30 Ω</text>
+
+    <g fill="none" stroke="#1f2933" stroke-width="2" stroke-linecap="round">
+      <path d="M360 100 a12.5 12.5 0 0 1 25 0 a12.5 12.5 0 0 1 25 0 a12.5 12.5 0 0 1 25 0 a12.5 12.5 0 0 1 25 0"/>
+    </g>
+    <text x="410" y="70" text-anchor="middle">L = 100 mH</text>
+
+    <g stroke="#1f2933" stroke-width="2.4" stroke-linecap="round">
+      <path d="M505 78 V122"/>
+      <path d="M529 78 V122"/>
+    </g>
+    <text x="532" y="70" text-anchor="middle">C = 100 µF</text>
+
+    <path d="M170 100 H208" fill="none" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ar)"/>
+    <text x="188" y="89" text-anchor="middle" font-size="12" font-style="italic">i</text>
+
+    <g stroke="#1f2933" stroke-width="1.1" stroke-dasharray="4 4" fill="none">
+      <path d="M220 116 V150"/>
+      <path d="M300 116 V150"/>
+      <path d="M360 116 V150"/>
+      <path d="M460 116 V150"/>
+      <path d="M505 126 V150"/>
+      <path d="M529 126 V150"/>
+    </g>
+    <g stroke="#1f2933" stroke-width="1.4" fill="none" marker-end="url(#ar)" marker-start="url(#ar)">
+      <path d="M220 150 H300"/>
+      <path d="M360 150 H460"/>
+      <path d="M505 150 H529"/>
+    </g>
+    <text x="260" y="140" text-anchor="middle" font-size="12" font-style="italic">u<tspan dy="3" font-size="9" font-style="normal">R</tspan></text>
+    <text x="410" y="140" text-anchor="middle" font-size="12" font-style="italic">u<tspan dy="3" font-size="9" font-style="normal">L</tspan></text>
+    <text x="517" y="140" text-anchor="middle" font-size="11" font-style="italic">u<tspan dy="3" font-size="8" font-style="normal">C</tspan></text>
+
+    <text x="150" y="272" text-anchor="middle" font-size="12">u = 220 V / 50 Hz</text>
+
+    <text x="380" y="308" text-anchor="middle" font-size="12.5">串联：电流 i 相同；u<tspan dy="3" font-size="9">R</tspan><tspan dy="-3"> 与 i 同相，u</tspan><tspan dy="3" font-size="9">L</tspan><tspan dy="-3"> 超前 90°，u</tspan><tspan dy="3" font-size="9">C</tspan><tspan dy="-3"> 滞后 90°</tspan></text>
+  </g>
+</svg>

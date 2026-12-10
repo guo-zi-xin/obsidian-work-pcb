@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <rect x="0" y="0" width="760" height="400" fill="#fdfdfb"/>
+  <defs>
+    <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <g font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#1f2933">
+    <text x="145" y="112" text-anchor="middle" font-size="13.5">阻抗三角形</text>
+    <text x="375" y="112" text-anchor="middle" font-size="13.5">电压三角形（乘 I）</text>
+    <text x="605" y="112" text-anchor="middle" font-size="13.5">功率三角形（再乘 I）</text>
+
+    <g fill="none" stroke="#1f2933" stroke-width="2.2">
+      <path d="M70 250 H220 V140 Z"/>
+      <path d="M70 250 L220 330" stroke-dasharray="6 5" stroke-width="1.5"/>
+    </g>
+    <path d="M100 250 Q100 236 92 233" fill="none" stroke="#1f2933" stroke-width="1.3"/>
+    <text x="95" y="244" font-size="12">φ</text>
+    <text x="145" y="272" text-anchor="middle" font-size="13">R</text>
+    <text x="210" y="192" text-anchor="end" font-size="13">X</text>
+    <text x="210" y="210" text-anchor="end" font-size="10.5">= X<tspan dy="3" font-size="8">L</tspan><tspan dy="-3"> − X</tspan><tspan dy="3" font-size="8">C</tspan></text>
+    <text x="135" y="170" text-anchor="middle" font-size="13" transform="rotate(-36.3 135 170)">|Z|</text>
+    <text x="145" y="134" text-anchor="middle" font-size="11" fill="#52606d">感性：X 为正，φ 为正</text>
+    <text x="145" y="352" text-anchor="middle" font-size="11" fill="#52606d">容性：X 为负，φ 为负</text>
+
+    <g fill="none" stroke="#1f2933" stroke-width="2.2">
+      <path d="M300 250 H450 V140 Z"/>
+    </g>
+    <path d="M330 250 Q330 236 322 233" fill="none" stroke="#1f2933" stroke-width="1.3"/>
+    <text x="325" y="244" font-size="12">φ</text>
+    <text x="375" y="272" text-anchor="middle" font-size="13">U<tspan dy="3" font-size="9">R</tspan></text>
+    <text x="440" y="200" text-anchor="end" font-size="10.5">U<tspan dy="3" font-size="8">L</tspan><tspan dy="-3"> − U</tspan><tspan dy="3" font-size="8">C</tspan></text>
+    <text x="365" y="170" text-anchor="middle" font-size="13" transform="rotate(-36.3 365 170)">U</text>
+
+    <g fill="none" stroke="#1f2933" stroke-width="2.2">
+      <path d="M530 250 H680 V140 Z"/>
+    </g>
+    <path d="M560 250 Q560 236 552 233" fill="none" stroke="#1f2933" stroke-width="1.3"/>
+    <text x="555" y="244" font-size="12">φ</text>
+    <text x="605" y="272" text-anchor="middle" font-size="12">P（W）</text>
+    <text x="670" y="202" text-anchor="end" font-size="11">Q（var）</text>
+    <text x="595" y="170" text-anchor="middle" font-size="12" transform="rotate(-36.3 595 170)">S（VA）</text>
+
+    <path d="M232 200 H288" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#ar2)"/>
+    <text x="260" y="192" text-anchor="middle" font-size="12">× I</text>
+    <path d="M462 200 H518" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#ar2)"/>
+    <text x="490" y="192" text-anchor="middle" font-size="12">× I</text>
+
+    <text x="380" y="382" text-anchor="middle" font-size="12" fill="#52606d">三个三角形同角 φ、彼此相似：|Z| 乘 I 得 U，U 再乘 I 得 S。图为感性，容性时竖直边向下</text>
+  </g>
+</svg>
