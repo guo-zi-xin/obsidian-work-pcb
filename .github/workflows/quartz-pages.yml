@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: jackyzha0/quartz
-          ref: v4.5.2   # 锁定版本：v4 分支已并入 v5，样式管线变了
+          ref: v4
           path: quartz
           fetch-depth: 1
 
@@ -56,17 +56,6 @@ jobs:
           fi
           head -6 quartz/content/index.md
           ls -l quartz/quartz/styles | head -20
-
-      - name: Apply site theme
-        run: |
-          exec > >(tee -a "$RUNNER_TEMP/ci-build.log") 2>&1
-          set -euxo pipefail
-          test -f vault/site/custom.scss
-          test -f quartz/quartz/styles/custom.scss
-          cp vault/site/custom.scss quartz/quartz/styles/custom.scss
-          sed -i 's#baseUrl: "quartz.jzhao.xyz"#baseUrl: "guo-zi-xin.github.io/obsidian-work-pcb"#' quartz/quartz.config.ts
-          sed -i 's#pageTitle: "Quartz 4"#pageTitle: "硬件笔记"#' quartz/quartz.config.ts
-          grep -n 'pageTitle\|baseUrl' quartz/quartz.config.ts | head -4
 
       - name: Install
         run: |
