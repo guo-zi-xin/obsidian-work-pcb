@@ -1,21 +1,22 @@
 /* ==========================================================
    站点配色覆盖（Quartz v4）
-   原则：只调整「标题 + 链接」的颜色，正文保持默认黑/深灰
-   主色：#7380f1
+   主色 #7380f1：只染标题与链接，正文保持默认黑/深灰
+   注意：Quartz 的 index.scss 先 @use 本文件、后 @use base，
+   所以这里用 `html:root` / `html[saved-theme]` 提高特异性，
+   否则会被 base.scss 里同级的 :root 覆盖。
    ========================================================== */
 
-/* 链接、强调色 */
-:root {
+html:root {
   --secondary: #7380f1;
   --tertiary: #9aa3f5;
 }
 
-[saved-theme="dark"] {
+html[saved-theme="dark"] {
   --secondary: #8e98f5;
   --tertiary: #a9b1f7;
 }
 
-/* 标题颜色（正文文字不受影响） */
+/* 标题 */
 article h1,
 article h2,
 article h3,
@@ -25,25 +26,21 @@ article h6 {
   color: #7380f1;
 }
 
-[saved-theme="dark"] article h1,
-[saved-theme="dark"] article h2,
-[saved-theme="dark"] article h3,
-[saved-theme="dark"] article h4,
-[saved-theme="dark"] article h5,
-[saved-theme="dark"] article h6 {
+html[saved-theme="dark"] article h1,
+html[saved-theme="dark"] article h2,
+html[saved-theme="dark"] article h3,
+html[saved-theme="dark"] article h4,
+html[saved-theme="dark"] article h5,
+html[saved-theme="dark"] article h6 {
   color: #8e98f5;
 }
 
-/* 标题里的锚点链接继承标题色，别被默认的 --dark 盖掉 */
+/* 标题里的锚点链接继承标题色（base 里被写死成 --dark） */
 article h1 a[role="anchor"],
 article h2 a[role="anchor"],
 article h3 a[role="anchor"],
 article h4 a[role="anchor"],
 article h5 a[role="anchor"],
 article h6 a[role="anchor"] {
-  color: inherit;
+  color: inherit !important;
 }
-
-/* 触发一次构建：调整主色后验证 */
-
-/* 修正 Quartz 样式路径后再次触发构建 */
