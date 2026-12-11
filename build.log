@@ -1,0 +1,20 @@
+== run 48737621058 sha d73a2d2856b0b4a28e07b5bd6bd1e9f3b8f804fb ==
++ rm -rf quartz/content
++ mkdir -p quartz/content
++ rsync -a --exclude=.git --exclude=.github --exclude=.obsidian --exclude=.trash --exclude=.backup --exclude=node_modules --exclude=.DS_Store --exclude=site vault/ quartz/content/
++ cp quartz/content/首页.md quartz/content/index.md
+++ head -1 quartz/content/index.md
++ '[' '# 首页' '!=' --- ']'
++ printf -- '---\ntitle: 首页\n---\n\n'
++ cat - quartz/content/index.md
++ mv quartz/content/.index.tmp quartz/content/index.md
++ head -6 quartz/content/index.md
+---
+title: 首页
+---
+
+# 首页
+
++ ls -l quartz/styles
++ head -20
+ls: cannot access 'quartz/styles': No such file or directory
