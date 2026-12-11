@@ -1,70 +1,70 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
     <channel>
-      <title>硬件笔记</title>
-      <link>https://guo-zi-xin.github.io/obsidian-work-pcb</link>
-      <description>Last 10 notes on 硬件笔记</description>
+      <title>Quartz 4</title>
+      <link>https://quartz.jzhao.xyz</link>
+      <description>Last 10 notes on Quartz 4</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
     <title>首页</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/</guid>
+    <link>https://quartz.jzhao.xyz/</link>
+    <guid>https://quartz.jzhao.xyz/</guid>
     <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 应用 —— 经典电路示例：电桥、采样、整流、稳压… 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 器件、放大、电源、滤波 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师职责 —— 从立项到量产要过哪些关 调试与失效 —— 板子不工作时从哪下手 使用工具 —— ED... ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:02:00 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:06:39 GMT</pubDate>
   </item><item>
     <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</guid>
+    <link>https://quartz.jzhao.xyz/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 面试复习 面试前翻的东西：常用算式、八股、项目复盘。这一区放「怎么说清楚」。 本区笔记 工程计算清单 器件高频问答（二极管·三极管·MOS） —— 20 道常考题：参数、选型、工作区、米勒平台 电阻·电容·电感 一页速记 —— 每个元件只记「做什么、怎么选、怎么坏」 待写清单 器件八股：二极管参数、三极管工作区与开关、MOS 米勒平台 → 器件高频问答 面试八股：运放虚短虚断、时序违例、电源拓扑 项目复盘模板：背景 / 我做了什么 / 数字结果 / 踩过的坑 常见追问与答法：为什么这样选、换个条件还成立吗 相关 基础电学 模拟电路 数字电路 . ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
   </item><item>
     <title>首页</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</guid>
+    <link>https://quartz.jzhao.xyz/%E9%A6%96%E9%A1%B5</link>
+    <guid>https://quartz.jzhao.xyz/%E9%A6%96%E9%A1%B5</guid>
     <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 应用 —— 经典电路示例：电桥、采样、整流、稳压… 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 器件、放大、电源、滤波 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师职责 —— 从立项到量产要过哪些关 调试与失效 —— 板子不工作时从哪下手 使用工具 —— ED... ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
   </item><item>
     <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%B7%B7%E5%90%88%E4%BF%A1%E5%8F%B7%E4%B8%8EPCB/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%B7%B7%E5%90%88%E4%BF%A1%E5%8F%B7%E4%B8%8EPCB/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 混合信号与 PCB 模拟与数字在同一条地上怎么相处：地平面、回流、去耦、叠层、EMC。这一区放「板子怎么画才不翻车」。 本区笔记 PCB 封装设计规范 —— 焊盘尺寸、钻孔补偿、丝印与原点，照着能出封装 待写清单 地平面与回流路径：为什么「地不是万能的」 去耦电容：容值怎么选、放多远才算近 叠层与阻抗：四层板怎么排、50 Ω 怎么算 EMC 三要素：从电流环路开始算 ADC 前端的地：统一地还是分割地 差分与等长：什么时候必须等长 流程层面看 PCB设计流程。 相关 模拟电路 数字电路 硬件工程师职责 . ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
-  </item><item>
-    <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 器件与选型 电阻、电容、电感、二极管、MOS、连接器——每个参数在真实电路里意味着什么。这一区放「选哪个型号、为什么」。 本区笔记 元件符号速查 —— 符号图形 + 位号 + 一句工程提示 符号与单位速查 —— 位号、缩写、单位词头 待写清单 电阻：精度、功率、温度系数怎么取舍 MLCC 直流偏压效应：标称 10 µF 实际剩多少 电解电容与钽电容：寿命、ESR、失效模式 电感与磁珠：饱和电流、DCR、怎么选 二极管选型：V_F、反向恢复、耐压降额 MOSFET 选型：R_DS(on) 与 Q_g 的权衡 连接器与线束：载流、插拔次数、防呆 相关 模拟电路 数字电路 . ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
-  </item><item>
-    <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 调试与失效 板子不工作时从哪下手：上电检查、故障树、测量陷阱、失效分析。这一区放「坏了怎么办」。 本区笔记 （暂无，从下面的「待写清单」里挑一条开始） 待写清单 上电前检查清单：短路、极性、电源轨 常见故障树：不亮 / 不启动 / 发热 / 反复复位 / 通信不通 示波器测量陷阱：探头地线、带宽、共模 失效分析：烧毁、虚焊、ESD、应力 热问题定位：结温、红外、热电偶 相关 混合信号与PCB 器件与选型 硬件工程师职责 . ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
-  </item><item>
-    <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 基础电学 所有分区的前置知识。 笔记 电流、电压与电阻 —— 三个基本量是什么、单位怎么定、谁驱动谁 欧姆定律 —— 知道 V / I / R 里任意两个求第三个，含伏安特性与非欧姆器件 电压源与电流源 —— 理想源/实际源、V-I 曲线、内阻该多大（恒压/恒流对偶）、电源变换与受控源 功率与能量 —— P = UI = I²R = U²/R、额定功率、E = Pt 与电池续航 串联与并联 —— 等效电阻、分压、分流、节点判断 分压器与基尔霍夫定律 —— KCL / KVL、分压公式、负载效应与 10 倍规则 交流电与三相电 —— 正弦量三要素、有效值、相位差、三相四线制与 220/380 V... ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
-  </item><item>
-    <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 数字电路 从门到系统：电平、时序、状态机、总线、存储器。这一区放「信号怎么传、时序怎么算」。 本区笔记 CMOS 的功耗到底从哪来 待写清单 逻辑电平与噪声容限：V_IH/V_IL 到底留多少余量 时序预算：建立/保持、时钟偏斜、抖动 亚稳态与跨时钟域：同步器、握手、异步 FIFO 状态机：一段式还是三段式、怎么防跑飞 串行总线：UART / I²C / SPI / CAN 的电气与协议差异 存储器：SRAM / DRAM / Flash / EEPROM 怎么选 相关 基础电学 混合信号与PCB 面试复习 . ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
-  </item><item>
-    <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</guid>
+    <link>https://quartz.jzhao.xyz/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 模拟电路 从器件到系统：二极管、三极管、MOS、运放、电源、滤波器与数据转换。这一区放「电路怎么工作、参数怎么算」。 本区笔记 （暂无，从下面的「待写清单」里挑一条开始） 待写清单 三极管开关：基极电阻、饱和深度、关断速度 MOSFET 驱动：Q_g、米勒平台、栅极电阻与开关损耗 运放三个参数：GBW、压摆率、共模范围（够用就停） LDO 与 Buck：什么时候必须用开关电源、什么时候 LDO 更省事 RC / LC 滤波器：截止频率、阻尼、Q 值 ADC 前端：驱动运放、抗混叠、基准 负反馈与稳定性：相位裕度、补偿电容 相关 基础电学 器件与选型 混合信号与PCB . ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
   </item><item>
     <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%99%A8%E4%BB%B6/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%99%A8%E4%BB%B6/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 半导体器件 从 PN 结到开关管：二极管、三极管、MOSFET、IGBT、可控硅。这一区放「器件怎么导通、怎么选、怎么不炸」。 本区笔记 二极管 —— PN 结、八种作用、11 种常见类型、选型与常见错法 三极管（BJT） —— N/P 型半导体、结构与电流关系、三种工作状态 待写清单 三极管开关：基极电阻、饱和深度、关断速度、续流 MOSFET：N/P 沟道、V_{GS(th)}、R_{DS(on)}、Q_g、米勒平台 MOSFET 选型：耐压、导通电阻、栅极电荷、热阻、SOA IGBT 与可控硅：什么时候非它不可 器件参数表怎么读：Absolute Maximum 与 Recommende... ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:01:58 GMT</pubDate>
+    <link>https://quartz.jzhao.xyz/%E6%B7%B7%E5%90%88%E4%BF%A1%E5%8F%B7%E4%B8%8EPCB/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E6%B7%B7%E5%90%88%E4%BF%A1%E5%8F%B7%E4%B8%8EPCB/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 混合信号与 PCB 模拟与数字在同一条地上怎么相处：地平面、回流、去耦、叠层、EMC。这一区放「板子怎么画才不翻车」。 本区笔记 PCB 封装设计规范 —— 焊盘尺寸、钻孔补偿、丝印与原点，照着能出封装 待写清单 地平面与回流路径：为什么「地不是万能的」 去耦电容：容值怎么选、放多远才算近 叠层与阻抗：四层板怎么排、50 Ω 怎么算 EMC 三要素：从电流环路开始算 ADC 前端的地：统一地还是分割地 差分与等长：什么时候必须等长 流程层面看 PCB设计流程。 相关 模拟电路 数字电路 硬件工程师职责 . ]]></description>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
+  </item><item>
+    <title>概览</title>
+    <link>https://quartz.jzhao.xyz/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 器件与选型 电阻、电容、电感、二极管、MOS、连接器——每个参数在真实电路里意味着什么。这一区放「选哪个型号、为什么」。 本区笔记 元件符号速查 —— 符号图形 + 位号 + 一句工程提示 符号与单位速查 —— 位号、缩写、单位词头 待写清单 电阻：精度、功率、温度系数怎么取舍 MLCC 直流偏压效应：标称 10 µF 实际剩多少 电解电容与钽电容：寿命、ESR、失效模式 电感与磁珠：饱和电流、DCR、怎么选 二极管选型：V_F、反向恢复、耐压降额 MOSFET 选型：R_DS(on) 与 Q_g 的权衡 连接器与线束：载流、插拔次数、防呆 相关 模拟电路 数字电路 . ]]></description>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
+  </item><item>
+    <title>概览</title>
+    <link>https://quartz.jzhao.xyz/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 调试与失效 板子不工作时从哪下手：上电检查、故障树、测量陷阱、失效分析。这一区放「坏了怎么办」。 本区笔记 （暂无，从下面的「待写清单」里挑一条开始） 待写清单 上电前检查清单：短路、极性、电源轨 常见故障树：不亮 / 不启动 / 发热 / 反复复位 / 通信不通 示波器测量陷阱：探头地线、带宽、共模 失效分析：烧毁、虚焊、ESD、应力 热问题定位：结温、红外、热电偶 相关 混合信号与PCB 器件与选型 硬件工程师职责 . ]]></description>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
+  </item><item>
+    <title>概览</title>
+    <link>https://quartz.jzhao.xyz/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 基本定理 网络怎么化简、多源怎么算。基础电学之后的一层「工具」——定律是起点，定理是拿来用的结论。 笔记 叠加定理 —— 多源分解再相加，功率为什么不能叠加；附替代定理 戴维南定理 —— 开路电压 + 等效内阻，带载衰减与最大功率传输 诺顿定理 —— 短路电流 + 并联内阻，与戴维南互换、电源变换 最大功率传输定理 —— 负载取内阻时功率最大、效率却只有 50%；匹配与供电是两条路 待写 替代定理 —— 现在合在 叠加定理 末尾，等内容多了再独立成篇 密勒定理、互易定理 —— 遇到再补 和其他分区的关系 推导起点在 基础电学：欧姆定律、KCL / KVL、串并联 电源内的内阻与电源变换在 电压... ]]></description>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
+  </item><item>
+    <title>概览</title>
+    <link>https://quartz.jzhao.xyz/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 基础电学 所有分区的前置知识。 笔记 电流、电压与电阻 —— 三个基本量是什么、单位怎么定、谁驱动谁 欧姆定律 —— 知道 V / I / R 里任意两个求第三个，含伏安特性与非欧姆器件 电压源与电流源 —— 理想源/实际源、V-I 曲线、内阻该多大（恒压/恒流对偶）、电源变换与受控源 功率与能量 —— P = UI = I²R = U²/R、额定功率、E = Pt 与电池续航 串联与并联 —— 等效电阻、分压、分流、节点判断 分压器与基尔霍夫定律 —— KCL / KVL、分压公式、负载效应与 10 倍规则 交流电与三相电 —— 正弦量三要素、有效值、相位差、三相四线制与 220/380 V... ]]></description>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
+  </item><item>
+    <title>概览</title>
+    <link>https://quartz.jzhao.xyz/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</link>
+    <guid>https://quartz.jzhao.xyz/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 数字电路 从门到系统：电平、时序、状态机、总线、存储器。这一区放「信号怎么传、时序怎么算」。 本区笔记 CMOS 的功耗到底从哪来 待写清单 逻辑电平与噪声容限：V_IH/V_IL 到底留多少余量 时序预算：建立/保持、时钟偏斜、抖动 亚稳态与跨时钟域：同步器、握手、异步 FIFO 状态机：一段式还是三段式、怎么防跑飞 串行总线：UART / I²C / SPI / CAN 的电气与协议差异 存储器：SRAM / DRAM / Flash / EEPROM 怎么选 相关 基础电学 混合信号与PCB 面试复习 . ]]></description>
+    <pubDate>Fri, 11 Dec 2026 08:06:37 GMT</pubDate>
   </item>
     </channel>
   </rss>
