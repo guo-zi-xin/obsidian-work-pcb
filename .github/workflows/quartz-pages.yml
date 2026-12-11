@@ -3,7 +3,6 @@ name: Quartz Pages
 on:
   push:
     branches: [master]
-    # 只有笔记内容变化才构建；纯配置/元数据提交跳过，避免无效构建
     paths-ignore:
       - '.obsidian/**'
       - '.github/**'
@@ -40,7 +39,9 @@ jobs:
 
       - name: Prepare content
         run: |
-          set -e
+          mkdir -p "$RUNNER_TEMP"
+          exec > >(tee -a "$RUNNER_TEMP/ci-build.log") 2>&1
+          set -euxo pipefail
           rm -rf quartz/content
           mkdir -p quartz/content
           rsync -a \
@@ -49,13 +50,19 @@ jobs:
             --exclude='.DS_Store' --exclude='site' \
             vault/ quartz/content/
           cp quartz/content/首页.md quartz/content/index.md
-          # 首页标题：Quartz 按文件名取标题，会显示成 index；补 frontmatter 让它显示「首页」
           if [ "$(head -1 quartz/content/index.md)" != "---" ]; then
             printf -- '---\ntitle: 首页\n---\n\n' | cat - quartz/content/index.md > quartz/content/.index.tmp
             mv quartz/content/.index.tmp quartz/content/index.md
           fi
           head -6 quartz/content/index.md
-          # 主题配色：用库里的 site/custom.scss 覆盖 Quartz 默认样式
+          ls -l quartz/styles | head -20
+
+      - name: Apply site theme
+        run: |
+          exec > >(tee -a "$RUNNER_TEMP/ci-build.log") 2>&1
+          set -euxo pipefail
+          test -f vault/site/custom.scss
+          test -f quartz/styles/custom.scss
           cp vault/site/custom.scss quartz/styles/custom.scss
           sed -i 's#baseUrl: "quartz.jzhao.xyz"#baseUrl: "guo-zi-xin.github.io/obsidian-work-pcb"#' quartz/quartz.config.ts
           sed -i 's#pageTitle: "Quartz 4"#pageTitle: "硬件笔记"#' quartz/quartz.config.ts
@@ -63,13 +70,17 @@ jobs:
 
       - name: Install
         run: |
+          exec > >(tee -a "$RUNNER_TEMP/ci-build.log") 2>&1
+          set -euxo pipefail
           cd quartz
-          npm install --no-audit --no-fund 2>&1 | tee ../ci-build.log
+          npm install --no-audit --no-fund
 
       - name: Build
         run: |
+          exec > >(tee -a "$RUNNER_TEMP/ci-build.log") 2>&1
+          set -euxo pipefail
           cd quartz
-          npx quartz build 2>&1 | tee -a ../ci-build.log
+          npx quartz build
 
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@v4
@@ -83,11 +94,15 @@ jobs:
       - name: Save build log on failure
         if: failure()
         run: |
-          git config user.name "ci-bot"
-          git config user.email "ci@local"
-          git checkout --orphan ci-log-new
-          git rm -rf . >/dev/null 2>&1 || true
-          cp ci-build.log build.log 2>/dev/null || echo "no log" > build.log
+          set -x
+          mkdir -p "$RUNNER_TEMP"
+          touch "$RUNNER_TEMP/ci-build.log"
+          { echo "== run ${GITHUB_RUN_ID} sha ${GITHUB_SHA} =="; tail -n 500 "$RUNNER_TEMP/ci-build.log"; } > "$RUNNER_TEMP/fail.log"
+          cd vault
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B ci-log
+          cp "$RUNNER_TEMP/fail.log" build.log
           git add -f build.log
-          git commit -m "ci build log" || true
-          git push -f origin HEAD:ci-log
+          git commit -m "ci: failure log for ${GITHUB_SHA}" || true
+          git push -f origin ci-log
