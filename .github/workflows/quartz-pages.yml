@@ -46,7 +46,7 @@ jobs:
           rsync -a \
             --exclude='.git' --exclude='.github' --exclude='.obsidian' \
             --exclude='.trash' --exclude='.backup' --exclude='node_modules' \
-            --exclude='.DS_Store' \
+            --exclude='.DS_Store' --exclude='site' \
             vault/ quartz/content/
           cp quartz/content/首页.md quartz/content/index.md
           # 首页标题：Quartz 按文件名取标题，会显示成 index；补 frontmatter 让它显示「首页」
@@ -55,6 +55,8 @@ jobs:
             mv quartz/content/.index.tmp quartz/content/index.md
           fi
           head -6 quartz/content/index.md
+          # 主题配色：用库里的 site/custom.scss 覆盖 Quartz 默认样式
+          cp vault/site/custom.scss quartz/styles/custom.scss
           sed -i 's#baseUrl: "quartz.jzhao.xyz"#baseUrl: "guo-zi-xin.github.io/obsidian-work-pcb"#' quartz/quartz.config.ts
           sed -i 's#pageTitle: "Quartz 4"#pageTitle: "硬件笔记"#' quartz/quartz.config.ts
           grep -n 'pageTitle\|baseUrl' quartz/quartz.config.ts | head -4
