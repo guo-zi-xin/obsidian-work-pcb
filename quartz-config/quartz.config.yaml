@@ -1,0 +1,23 @@
+# Quartz 站点配置（Quartz 5）
+# 只写与 quartz.config.default.yaml 的差异，其余沿用 Quartz 对应版本的默认值。
+# CI 构建时会把它复制到 quartz/quartz.config.yaml；不要把别的文件放进这个文件夹。
+
+extends: default
+
+configuration:
+  pageTitle: 硬件笔记
+  # GitHub Pages 真实地址，不带 https://，子路径要一起写上
+  baseUrl: guo-zi-xin.github.io/obsidian-work-pcb
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - quartz-config
+
+plugins:
+  # Quartz 5 自带的 Obsidian 主题插件（默认禁用），开启后用本地 Obsidian 也是的 Cupertino 主题
+  - source: "@quartz-themes/core"
+    enabled: true
+    options:
+      theme: Cupertino
+      mode: both
