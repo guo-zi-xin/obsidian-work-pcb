@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 520" width="1560" height="520" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
+<rect x="0" y="0" width="1560" height="520" fill="#ffffff"/>
+<text x="30" y="38" font-size="20" text-anchor="start" fill="#1f2933" font-weight="700" >三极管小信号模型：把非线性器件换成线性电路</text>
+<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400" >先在 Q 点把输入/输出特性线性化：B–E 之间 rbe，C–E 之间受控电流源 βib</text>
+<rect x="30" y="86" width="490" height="430" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
+<text x="46" y="112" font-size="13" text-anchor="start" fill="#1f2933" font-weight="700" >① 小信号模型（h 参数）</text>
+<rect x="535" y="86" width="490" height="430" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
+<text x="551" y="112" font-size="13" text-anchor="start" fill="#1f2933" font-weight="700" >② 交直流等效规则</text>
+<rect x="1040" y="86" width="490" height="430" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
+<text x="1056" y="112" font-size="13" text-anchor="start" fill="#1f2933" font-weight="700" >③ 先直流，后交流</text>
+<text x="70" y="290" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="700" >B</text>
+<text x="370" y="330" font-size="14" text-anchor="middle" fill="#15803d" font-weight="700" >E</text>
+<text x="370" y="170" font-size="14" text-anchor="middle" fill="#c2410c" font-weight="700" >C</text>
+<line x1="76" y1="300" x2="126" y2="300" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
+<rect x="126" y="292.0" width="104" height="16" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8" />
+<line x1="230" y1="300" x2="370" y2="300" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
+<text x="178" y="326" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="700" >rbe</text>
+<line x1="82" y1="300" x2="122" y2="300" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round" />
+<polyline points="122,300 117.7,302.6 117.7,297.4" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="94" y="288" font-size="11.5" text-anchor="start" fill="#2563eb" font-weight="700" >ib</text>
+<line x1="370" y1="178" x2="370" y2="222" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
+<circle cx="370" cy="238" r="16" fill="#fff" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="370" y1="224" x2="370" y2="251" stroke="#1f2933" stroke-width="1.6" stroke-linecap="round" />
+<polyline points="370,251 367.4,246.7 372.6,246.7" fill="none" stroke="#1f2933" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370" y1="254" x2="370" y2="300" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
+<circle cx="370" cy="300" r="3.2" fill="#1f2933"/>
+<text x="394" y="234" font-size="12" text-anchor="start" fill="#1f2933" font-weight="700" >βib</text>
+<text x="394" y="250" font-size="10.5" text-anchor="start" fill="#64748b" font-weight="400" >受控源</text>
+<text x="394" y="266" font-size="10.5" text-anchor="start" fill="#64748b" font-weight="400" >C→E</text>
+<text x="70" y="370" font-size="12" text-anchor="start" fill="#1f2933" font-weight="700" >ib = vbe / rbe</text>
+<text x="70" y="392" font-size="12" text-anchor="start" fill="#1f2933" font-weight="700" >ic = β·ib</text>
+<text x="70" y="418" font-size="11" text-anchor="start" fill="#64748b" font-weight="400" >rce 很大，常忽略</text>
+<text x="555" y="160" font-size="13" text-anchor="start" fill="#2563eb" font-weight="700" >直流通路（求 Q 点）</text>
+<text x="555" y="188" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 电容 → 开路</text>
+<text x="555" y="214" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 电感 → 短路</text>
+<text x="555" y="240" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 信号源 → 置零</text>
+<text x="555" y="266" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· Vcc、偏置电阻 → 保留</text>
+<line x1="555" y1="310" x2="1005" y2="310" stroke="#e3e9f1" stroke-width="1.2" stroke-linecap="round" />
+<text x="555" y="344" font-size="13" text-anchor="start" fill="#15803d" font-weight="700" >交流通路（求 Au、Ri、Ro）</text>
+<text x="555" y="372" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 电容 → 短路</text>
+<text x="555" y="398" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· Vcc → 置零（交流地）</text>
+<text x="555" y="424" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 信号源 → 保留</text>
+<text x="555" y="450" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 三极管 → rbe + βib 模型</text>
+<text x="555" y="486" font-size="11" text-anchor="start" fill="#64748b" font-weight="400" >耦合电容 / 旁路电容在交流里都是导线</text>
+<rect x="1060" y="150" width="430" height="60" rx="8" fill="#fff" stroke="#2563eb" stroke-width="1.2" />
+<text x="1076" y="175" font-size="12.5" text-anchor="start" fill="#2563eb" font-weight="700" >① 直流通路</text>
+<text x="1076" y="197" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >定 Q 点：IBQ、ICQ、VCEQ</text>
+<rect x="1060" y="250" width="430" height="60" rx="8" fill="#fff" stroke="#15803d" stroke-width="1.2" />
+<text x="1076" y="275" font-size="12.5" text-anchor="start" fill="#15803d" font-weight="700" >② 确定 rbe</text>
+<text x="1076" y="297" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >rbe = rbb&#x27; + (1+β) · 26 mV / IE(mA)</text>
+<rect x="1060" y="350" width="430" height="60" rx="8" fill="#fff" stroke="#c2410c" stroke-width="1.2" />
+<text x="1076" y="375" font-size="12.5" text-anchor="start" fill="#c2410c" font-weight="700" >③ 交流小信号</text>
+<text x="1076" y="397" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >算 Au、Ri、Ro</text>
+<line x1="1275" y1="212" x2="1275" y2="246" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" />
+<polyline points="1275,246 1271.9,240.9 1278.1,240.9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1275" y1="312" x2="1275" y2="346" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" />
+<polyline points="1275,346 1271.9,340.9 1278.1,340.9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1060" y="424" width="430" height="82" rx="8" fill="#fff" stroke="#e3e9f1" stroke-width="1.2" />
+<text x="1074" y="448" font-size="11.5" text-anchor="start" fill="#1f2933" font-weight="400" >例：IEQ = 8.4 mA，β = 100</text>
+<text x="1074" y="470" font-size="11.5" text-anchor="start" fill="#15803d" font-weight="700" >rbe = 200 + (101)(26/8.4) ≈ 513 Ω</text>
+<text x="1074" y="492" font-size="11" text-anchor="start" fill="#64748b" font-weight="400" >Q 点一变，rbe 跟着变，增益也变</text>
+</svg>
