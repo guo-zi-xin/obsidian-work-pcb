@@ -6,6 +6,18 @@
       <description>Last 10 notes on 硬件笔记</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>共基极放大电路</title>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E5%85%B1%E5%9F%BA%E6%9E%81%E6%94%BE%E5%A4%A7%E7%94%B5%E8%B7%AF</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E5%85%B1%E5%9F%BA%E6%9E%81%E6%94%BE%E5%A4%A7%E7%94%B5%E8%B7%AF</guid>
+    <description><![CDATA[ 共基极放大电路：发射极进、集电极出，同相 基极交流接地（C_b 短路），输入从发射极进、输出从集电极取。电压同相、增益与共射同量级、输入电阻小、高频性能好。 是什么：三极管接成「公共基极」：基极经旁路电容 C_b 交流接地，信号从发射极进、集电极出。 什么时候用：高频/射频放大（密勒效应小、带宽大）、电流缓冲、需要低输入阻抗匹配的场合；也是差分对的半边。 关键数字：A_u=+\beta\dfrac{R_C\parallel R_L}{r_{be}}（同相）；R_i\approx r_{be}/(1+\beta) 很小；R_o\approx R_C。 电路与等效 左：原理图（信号从发射极经 C_... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 20:25:00 GMT</pubDate>
+  </item><item>
+    <title>共集电极放大电路</title>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E5%85%B1%E9%9B%86%E7%94%B5%E6%9E%81%E6%94%BE%E5%A4%A7%E7%94%B5%E8%B7%AF</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E5%85%B1%E9%9B%86%E7%94%B5%E6%9E%81%E6%94%BE%E5%A4%A7%E7%94%B5%E8%B7%AF</guid>
+    <description><![CDATA[ 共集电极放大电路（射极输出器）：电压跟随 输入进基极、输出从发射极取、集电极接 V_{CC}（= 交流地）。输出电压跟着输入走，只差一个 V_{BE}：放大倍数 ≈ 1、同相、输入电阻大、输出电阻小。 是什么：三极管接成「发射极跟随器」，本质是电流放大 + 电压跟随。 什么时候用：缓冲/阻抗变换（高阻源驱动低阻负载）、驱动大电流负载、级间隔离、电池供电/传感器前级。 关键数字：A_u&lt;1 且接近 1；R_i 可达百 kΩ–MΩ；R_o 只有几十 Ω 量级；V_{BE}\approx0.7 V 的直流偏移。 电路与等效 左：原理图（C2 从发射极引出）；中：直流通路；右：交流等效（集电极交... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 20:20:00 GMT</pubDate>
+  </item><item>
     <title>共发射极放大电路</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E5%85%B1%E5%8F%91%E5%B0%84%E6%9E%81%E6%94%BE%E5%A4%A7%E7%94%B5%E8%B7%AF</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E5%85%B1%E5%8F%91%E5%B0%84%E6%9E%81%E6%94%BE%E5%A4%A7%E7%94%B5%E8%B7%AF</guid>
@@ -46,25 +58,13 @@
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/</guid>
     <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 应用 —— 经典电路示例：电桥、采样、整流、稳压… 电路分析 —— 整张电路图的拆解：原理图 → 等效电路 → 分步分析 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 器件、放大、电源、滤波 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师职责 —— 从立项到量产要... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 12:11:47 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 12:19:08 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 面试复习 面试前翻的东西：常用算式、八股、项目复盘。这一区放「怎么说清楚」。 本区笔记 工程计算清单 器件高频问答（二极管·三极管·MOS） —— 20 道常考题：参数、选型、工作区、米勒平台 电阻·电容·电感 一页速记 —— 每个元件只记「做什么、怎么选、怎么坏」 待写清单 器件八股：二极管参数、三极管工作区与开关、MOS 米勒平台 → 器件高频问答 面试八股：运放虚短虚断、时序违例、电源拓扑 项目复盘模板：背景 / 我做了什么 / 数字结果 / 踩过的坑 常见追问与答法：为什么这样选、换个条件还成立吗 相关 基础电学 模拟电路 数字电路 . ]]></description>
-    <pubDate>Thu, 17 Dec 2026 12:11:37 GMT</pubDate>
-  </item><item>
-    <title>首页</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</guid>
-    <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 应用 —— 经典电路示例：电桥、采样、整流、稳压… 电路分析 —— 整张电路图的拆解：原理图 → 等效电路 → 分步分析 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 器件、放大、电源、滤波 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师职责 —— 从立项到量产要... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 12:11:37 GMT</pubDate>
-  </item><item>
-    <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 电路分析 拿到一张电路图，先数节点、拆模块、画等效电路，再一步步算。这一区放「整张图怎么读懂」的拆解笔记。 本区笔记 光控开关 —— 光敏分压 → 两级三极管开关 → 继电器；戴维南等效 + 三极管开关模型 并联稳压电路 —— 稳压管 + 限流电阻，最基础的稳压结构 串联型三极管稳压电路 —— 调整管 + 取样 + 基准 + 比较放大，线性稳压的原型 三端稳压器 —— 78xx / 79xx / LM317，集成版与 LDO 怎么读一张电路图 数节点：每种电位标一个字母（A、B、C），电源轨和地各算一个；同一根导线上的点同电位。 拆块：输入/分压、控制（三极管、运放）、负载/输出，三块分开看。... ]]></description>
-    <pubDate>Thu, 17 Dec 2026 12:11:37 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 12:19:06 GMT</pubDate>
   </item>
     </channel>
   </rss>
