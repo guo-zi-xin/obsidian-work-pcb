@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 690" width="990" height="690" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
+<rect x="0" y="0" width="990" height="690" fill="#ffffff"/>
+<text x="30" y="38" font-size="20" text-anchor="start" fill="#1f2933" font-weight="700">四种 MOSFET 的电路符号：断续/连续沟道 + 体二极管 + 箭头</text>
+<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">栅极竖线与沟道线之间的空隙就是绝缘层；箭头按 P→N 画（NMOS 指向沟道，PMOS 朝外）</text>
+<rect x="30" y="86" width="450" height="268" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="44" y="114" font-size="13" text-anchor="start" fill="#1f2933" font-weight="700">① N 沟道增强型（常关）</text>
+<line x1="150" y1="176" x2="150" y2="210" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="150" y1="226" x2="150" y2="246" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="150" y1="262" x2="150" y2="296" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="126" y1="186" x2="126" y2="286" stroke="#1f2933" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="126" y1="276" x2="84" y2="276" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="78" y="280" font-size="13" text-anchor="end" fill="#1f2933" font-weight="700">G</text>
+<line x1="150" y1="176" x2="150" y2="140" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="150" y="132" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">D</text>
+<line x1="150" y1="296" x2="150" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="150" y="352" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">S</text>
+<line x1="150" y1="236" x2="220" y2="236" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="184" y1="236" x2="158" y2="236" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 164.0 232.4 L 158 236 L 164.0 239.6" fill="none" stroke="#1f2933" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="220" y1="236" x2="220" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="228" y="296" font-size="11" text-anchor="start" fill="#64748b" font-weight="400">B</text>
+<line x1="150" y1="140" x2="248" y2="140" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="248" y1="140" x2="248" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="248" y1="332" x2="150" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="150" cy="140" r="3.2" fill="#1f2933"/>
+<circle cx="150" cy="332" r="3.2" fill="#1f2933"/>
+<polygon points="238,246 258,246 248,226" fill="#fff" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="236" y1="226" x2="260" y2="226" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round"/>
+<text x="262" y="262" font-size="10" text-anchor="start" fill="#64748b" font-weight="400">体二极管</text>
+<text x="316" y="170" font-size="11.5" text-anchor="start" fill="#1f2933" font-weight="700">断续线</text>
+<text x="316" y="202" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">VGS=0：无沟道</text>
+<text x="316" y="234" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">箭头：指向沟道</text>
+<text x="316" y="266" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">导通：VG&gt;VS 且超 Vth</text>
+<rect x="510" y="86" width="450" height="268" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="524" y="114" font-size="13" text-anchor="start" fill="#1f2933" font-weight="700">② P 沟道增强型（常关）</text>
+<line x1="630" y1="176" x2="630" y2="210" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="630" y1="226" x2="630" y2="246" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="630" y1="262" x2="630" y2="296" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="606" y1="186" x2="606" y2="286" stroke="#1f2933" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="606" y1="276" x2="564" y2="276" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="558" y="280" font-size="13" text-anchor="end" fill="#1f2933" font-weight="700">G</text>
+<line x1="630" y1="176" x2="630" y2="140" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="630" y="132" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">D</text>
+<line x1="630" y1="296" x2="630" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="630" y="352" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">S</text>
+<line x1="630" y1="236" x2="700" y2="236" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="664" y1="236" x2="696" y2="236" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 690.0 239.6 L 696 236 L 690.0 232.4" fill="none" stroke="#1f2933" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="700" y1="236" x2="700" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="708" y="296" font-size="11" text-anchor="start" fill="#64748b" font-weight="400">B</text>
+<line x1="630" y1="140" x2="728" y2="140" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="728" y1="140" x2="728" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="728" y1="332" x2="630" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="630" cy="140" r="3.2" fill="#1f2933"/>
+<circle cx="630" cy="332" r="3.2" fill="#1f2933"/>
+<polygon points="718,226 738,226 728,246" fill="#fff" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="716" y1="246" x2="740" y2="246" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round"/>
+<text x="742" y="262" font-size="10" text-anchor="start" fill="#64748b" font-weight="400">体二极管</text>
+<text x="796" y="170" font-size="11.5" text-anchor="start" fill="#1f2933" font-weight="700">断续线</text>
+<text x="796" y="202" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">VGS=0：无沟道</text>
+<text x="796" y="234" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">箭头：朝外（离开沟道）</text>
+<text x="796" y="266" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">导通：VS&gt;VG 且超 |Vth|</text>
+<rect x="30" y="366" width="450" height="268" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="44" y="394" font-size="13" text-anchor="start" fill="#1f2933" font-weight="700">③ N 沟道耗尽型（常通）</text>
+<line x1="150" y1="456" x2="150" y2="576" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="126" y1="466" x2="126" y2="566" stroke="#1f2933" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="126" y1="556" x2="84" y2="556" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="78" y="560" font-size="13" text-anchor="end" fill="#1f2933" font-weight="700">G</text>
+<line x1="150" y1="456" x2="150" y2="420" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="150" y="412" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">D</text>
+<line x1="150" y1="576" x2="150" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="150" y="632" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">S</text>
+<line x1="150" y1="516" x2="220" y2="516" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="184" y1="516" x2="158" y2="516" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 164.0 512.4 L 158 516 L 164.0 519.6" fill="none" stroke="#1f2933" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="220" y1="516" x2="220" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="228" y="576" font-size="11" text-anchor="start" fill="#64748b" font-weight="400">B</text>
+<line x1="150" y1="420" x2="248" y2="420" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="248" y1="420" x2="248" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="248" y1="612" x2="150" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="150" cy="420" r="3.2" fill="#1f2933"/>
+<circle cx="150" cy="612" r="3.2" fill="#1f2933"/>
+<polygon points="238,526 258,526 248,506" fill="#fff" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="236" y1="506" x2="260" y2="506" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round"/>
+<text x="262" y="542" font-size="10" text-anchor="start" fill="#64748b" font-weight="400">体二极管</text>
+<text x="316" y="450" font-size="11.5" text-anchor="start" fill="#1f2933" font-weight="700">连续线</text>
+<text x="316" y="482" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">VGS=0：已有沟道</text>
+<text x="316" y="514" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">箭头：指向沟道</text>
+<text x="316" y="546" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">截止：VG 比 VS 低过 VGS(off)</text>
+<rect x="510" y="366" width="450" height="268" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="524" y="394" font-size="13" text-anchor="start" fill="#1f2933" font-weight="700">④ P 沟道耗尽型（常通）</text>
+<line x1="630" y1="456" x2="630" y2="576" stroke="#1f2933" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="606" y1="466" x2="606" y2="566" stroke="#1f2933" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="606" y1="556" x2="564" y2="556" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="558" y="560" font-size="13" text-anchor="end" fill="#1f2933" font-weight="700">G</text>
+<line x1="630" y1="456" x2="630" y2="420" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="630" y="412" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">D</text>
+<line x1="630" y1="576" x2="630" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="630" y="632" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="700">S</text>
+<line x1="630" y1="516" x2="700" y2="516" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="664" y1="516" x2="696" y2="516" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 690.0 519.6 L 696 516 L 690.0 512.4" fill="none" stroke="#1f2933" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="700" y1="516" x2="700" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="708" y="576" font-size="11" text-anchor="start" fill="#64748b" font-weight="400">B</text>
+<line x1="630" y1="420" x2="728" y2="420" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="728" y1="420" x2="728" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="728" y1="612" x2="630" y2="612" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="630" cy="420" r="3.2" fill="#1f2933"/>
+<circle cx="630" cy="612" r="3.2" fill="#1f2933"/>
+<polygon points="718,506 738,506 728,526" fill="#fff" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="716" y1="526" x2="740" y2="526" stroke="#1f2933" stroke-width="2.2" stroke-linecap="round"/>
+<text x="742" y="542" font-size="10" text-anchor="start" fill="#64748b" font-weight="400">体二极管</text>
+<text x="796" y="450" font-size="11.5" text-anchor="start" fill="#1f2933" font-weight="700">连续线</text>
+<text x="796" y="482" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">VGS=0：已有沟道</text>
+<text x="796" y="514" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">箭头：朝外（离开沟道）</text>
+<text x="796" y="546" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="500">截止：VG 比 VS 高过 VGS(off)</text>
+<text x="30" y="668" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">分立管的体二极管：NMOS 阳极接 S、阴极接 D；PMOS 阳极接 D、阴极接 S。增强型沟道线画成断续线段，耗尽型画成一条连续线。</text>
+</svg>
