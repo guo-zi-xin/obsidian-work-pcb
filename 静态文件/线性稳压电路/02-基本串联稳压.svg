@@ -44,7 +44,7 @@
 <text x="50" y="440" font-size="12.5" text-anchor="start" fill="#1f2933" font-weight="700" >Uo = Vz − VBE ≈ Vz − 0.7 V</text>
 <text x="50" y="466" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >IE = (1 + β)IB：负载电流比稳压管能直接给的电流大得多</text>
 <rect x="500" y="86" width="460" height="400" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
-<text x="520" y="116" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >为什么能稳</text>
+<text x="520" y="116" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >能稳到什么程度</text>
 <text x="520" y="150" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600" >射极跟随的局部负反馈：</text>
 <text x="520" y="172" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >Uo↓ → VBE↑ → IE↑ → Uo↑（反向同理）</text>
 <text x="520" y="194" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >Ui↑ → 多出的压降落在 VCE 上，Uo 近似不变（VZ 随 IZ 略变）</text>
