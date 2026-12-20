@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 520" width="990" height="520" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
 <rect x="0" y="0" width="990" height="520" fill="#ffffff"/>
 <text x="30" y="38" font-size="20" text-anchor="start" fill="#1f2933" font-weight="700" >基本串联稳压：三极管当射极跟随器</text>
-<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400" >基极被稳压管钉住，发射极跟着基极（低 0.7 V）；三极管串在通路里当「可变电阻」</text>
+<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400" >基极被稳压管钉住，发射极跟着基极（低约 0.7 V）；自身只有射极跟随的局部负反馈</text>
 <rect x="30" y="86" width="440" height="400" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
 <line x1="70" y1="150" x2="420" y2="150" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <line x1="70" y1="400" x2="420" y2="400" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
@@ -45,16 +45,16 @@
 <text x="50" y="466" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >IE = (1 + β)IB：负载电流比稳压管能直接给的电流大得多</text>
 <rect x="500" y="86" width="460" height="400" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
 <text x="520" y="116" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >为什么能稳</text>
-<text x="520" y="150" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600" >负反馈一圈：</text>
-<text x="520" y="172" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >Uo↑ → VBE↓ → T 导通减弱 → VCE↑ → Uo↓</text>
-<text x="520" y="194" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >Vi↑ → Uo↑ → VBE↓ → T 导通减弱 → VCE↑ 吸收压升</text>
+<text x="520" y="150" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600" >射极跟随的局部负反馈：</text>
+<text x="520" y="172" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >Uo↓ → VBE↑ → IE↑ → Uo↑（反向同理）</text>
+<text x="520" y="194" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >Ui↑ → 多出的压降落在 VCE 上，Uo 近似不变（VZ 随 IZ 略变）</text>
 <text x="520" y="238" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600" >优点：</text>
 <text x="520" y="260" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 三极管扩流，输出电流比稳压管大</text>
 <text x="520" y="282" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 输出跟随基准，结构简单</text>
 <text x="520" y="326" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600" >缺点：</text>
-<text x="520" y="348" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 输出 = Vz − 0.7 V，比基准低 0.7 V</text>
+<text x="520" y="348" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 输出≈Vz−VBE，比基准低约 0.7 V</text>
 <text x="520" y="370" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· VBE 漂移（−2 mV/℃）→ 输出漂移</text>
-<text x="520" y="392" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 负载调整率差：负载一变，Uo 就跟着动</text>
+<text x="520" y="392" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >· 负载/输入/温度变 → Uo 跟着动</text>
 <text x="520" y="436" font-size="12" text-anchor="start" fill="#c2410c" font-weight="600" >改进：</text>
 <text x="520" y="458" font-size="12" text-anchor="start" fill="#c2410c" font-weight="500" >加取样 + 比较放大 → 见「带反馈的串联稳压」</text>
 </svg>
