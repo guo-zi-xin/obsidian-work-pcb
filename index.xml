@@ -22,49 +22,49 @@
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/</guid>
     <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 应用 —— 经典电路示例：电桥、采样、整流、稳压… 电路分析 —— 整张电路图的拆解：放大、稳压、开关、过零检测 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 以后放系统级模拟电路：运放、反馈、滤波器、电源架构 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师职责 ... ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:21 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:31:58 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 面试复习 面试前翻的东西：常用算式、八股、项目复盘。这一区放「怎么说清楚」。 本区笔记 工程计算清单 器件高频问答（二极管·三极管·MOS） —— 20 道常考题：参数、选型、工作区、米勒平台 电阻·电容·电感 一页速记 —— 每个元件只记「做什么、怎么选、怎么坏」 待写清单 器件八股：二极管参数、三极管工作区与开关、MOS 米勒平台 → 器件高频问答 面试八股：运放虚短虚断、时序违例、电源拓扑 项目复盘模板：背景 / 我做了什么 / 数字结果 / 踩过的坑 常见追问与答法：为什么这样选、换个条件还成立吗 相关 基础电学 模拟电路 数字电路 . ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:19 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:31:56 GMT</pubDate>
   </item><item>
     <title>首页</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</guid>
     <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 应用 —— 经典电路示例：电桥、采样、整流、稳压… 电路分析 —— 整张电路图的拆解：放大、稳压、开关、过零检测 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 以后放系统级模拟电路：运放、反馈、滤波器、电源架构 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师职责 ... ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:19 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:31:56 GMT</pubDate>
+  </item><item>
+    <title>概览</title>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 器件与选型 电阻、电容、电感、二极管、MOS、连接器——每个参数在真实电路里意味着什么。这一区放「选哪个型号、为什么」。 本区笔记 元件符号速查 —— 符号图形 + 位号 + 一句工程提示 符号与单位速查 —— 位号、缩写、单位词头 待写清单 电阻：精度、功率、温度系数怎么取舍 MLCC 直流偏压效应：标称 10 µF 实际剩多少 电解电容与钽电容：寿命、ESR、失效模式 电感与磁珠：饱和电流、DCR、怎么选 二极管选型：V_F、反向恢复、耐压降额 MOSFET 选型：R_DS(on) 与 Q_g 的权衡 连接器与线束：载流、插拔次数、防呆 相关 模拟电路 数字电路 . ]]></description>
+    <pubDate>Sun, 20 Dec 2026 06:31:56 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 调试与失效 板子不工作时从哪下手：上电检查、故障树、测量陷阱、失效分析。这一区放「坏了怎么办」。 本区笔记 （暂无，从下面的「待写清单」里挑一条开始） 待写清单 上电前检查清单：短路、极性、电源轨 常见故障树：不亮 / 不启动 / 发热 / 反复复位 / 通信不通 示波器测量陷阱：探头地线、带宽、共模 失效分析：烧毁、虚焊、ESD、应力 热问题定位：结温、红外、热电偶 相关 混合信号与PCB 器件与选型 硬件工程师职责 . ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:19 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:31:56 GMT</pubDate>
+  </item><item>
+    <title>概览</title>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</guid>
+    <description><![CDATA[ 数字电路 从门到系统：电平、时序、状态机、总线、存储器。这一区放「信号怎么传、时序怎么算」。 本区笔记 CMOS 的功耗到底从哪来 待写清单 逻辑电平与噪声容限：V_IH/V_IL 到底留多少余量 时序预算：建立/保持、时钟偏斜、抖动 亚稳态与跨时钟域：同步器、握手、异步 FIFO 状态机：一段式还是三段式、怎么防跑飞 串行总线：UART / I²C / SPI / CAN 的电气与协议差异 存储器：SRAM / DRAM / Flash / EEPROM 怎么选 相关 基础电学 混合信号与PCB 面试复习 . ]]></description>
+    <pubDate>Sun, 20 Dec 2026 06:31:56 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 模拟电路 这里以后放系统级的模拟电路：运放、反馈、滤波器、电源架构、ADC 前端。单级放大、稳压、开关、过零检测等具体电路的拆解，现已放到 电路分析。 本区笔记 本区暂时没有笔记。已有笔记都在 电路分析。 待写清单 三极管开关：基极电阻、饱和深度、关断速度 MOSFET 驱动：Q_g、米勒平台、栅极电阻与开关损耗 运放三个参数：GBW、压摆率、共模范围（够用就停） LDO 与 Buck：什么时候必须用开关电源、什么时候 LDO 更省事 RC / LC 滤波器：截止频率、阻尼、Q 值 ADC 前端：驱动运放、抗混叠、基准 负反馈与稳定性：相位裕度、补偿电容 相关 基础电学 器件与选型 混合信号与... ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:19 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:31:56 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%B7%B7%E5%90%88%E4%BF%A1%E5%8F%B7%E4%B8%8Epcb/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E6%B7%B7%E5%90%88%E4%BF%A1%E5%8F%B7%E4%B8%8Epcb/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 混合信号与 PCB 模拟与数字在同一条地上怎么相处：地平面、回流、去耦、叠层、EMC。这一区放「板子怎么画才不翻车」。 本区笔记 PCB 封装设计规范 —— 焊盘尺寸、钻孔补偿、丝印与原点，照着能出封装 待写清单 地平面与回流路径：为什么「地不是万能的」 去耦电容：容值怎么选、放多远才算近 叠层与阻抗：四层板怎么排、50 Ω 怎么算 EMC 三要素：从电流环路开始算 ADC 前端的地：统一地还是分割地 差分与等长：什么时候必须等长 流程层面看 PCB设计流程。 相关 模拟电路 数字电路 硬件工程师职责 . ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:19 GMT</pubDate>
-  </item><item>
-    <title>H桥电路</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90/h%E6%A1%A5%E7%94%B5%E8%B7%AF</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90/h%E6%A1%A5%E7%94%B5%E8%B7%AF</guid>
-    <description><![CDATA[  H桥电路图 也称BTL电路，一般用作电机正转反转，只能对角线对应的开关同时打开或者闭合 S1和S4通，S2和S3断： 此时电路中电流流向： 电源正极 -&gt; S1 -&gt;电机 -&gt;S4 -&gt; 接地；此时电动机顺转； S2和S3通，S1和S4断： 此时电路中电流流向： 电源正极 -&gt;S2 -&gt;电机 -&gt; S3 -&gt;接地；此时电动机反转； S3和S4通，S1和S2断： 此时电动机的正负极短接，电动机会被锁住，处于刹车(制动)状态 应用 用三极管来做开关： Q1、Q2、Q13、Q14 为NPN三极管； Q15、Q16 为PNP管； M1 为电机 PWM1... ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:19 GMT</pubDate>
-  </item><item>
-    <title>概览</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90/%E6%A6%82%E8%A7%88</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%94%B5%E8%B7%AF%E5%88%86%E6%9E%90/%E6%A6%82%E8%A7%88</guid>
-    <description><![CDATA[ 电路分析 拿到一张电路图，先数节点、拆模块、画等效电路，再一步步算。这一区放「整张图怎么读懂」的拆解笔记：放大、稳压、开关、过零检测都在这里。 本区笔记 放大电路 三极管的放大电路 —— 共射（详细）/ 共集 / 共基三种组态：偏置、增益、输入输出电阻、负载线 三极管小信号模型 —— rbe + 受控源，先算 Q 点再算增益 稳压与电源 并联稳压电路 —— 稳压管 + 限流电阻，最基础的稳压结构 串联型三极管稳压电路 —— 调整管 + 取样 + 基准 + 比较放大，线性稳压的原型 三端稳压器 —— 78xx / 79xx / LM317，集成版与 LDO 开关与接口 光控开关 —— 光敏分压 ... ]]></description>
-    <pubDate>Sun, 20 Dec 2026 06:31:19 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:31:56 GMT</pubDate>
   </item>
     </channel>
   </rss>
