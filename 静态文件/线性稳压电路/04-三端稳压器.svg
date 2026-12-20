@@ -33,8 +33,8 @@
 <line x1="400" y1="200" x2="430" y2="200" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <circle cx="130" cy="290" r="3.4" fill="#1f2933"/>
 <circle cx="400" cy="290" r="3.4" fill="#1f2933"/>
-<text x="50" y="356" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >78xx 固定正压；79xx 固定负压（引脚不同，不能直接替换）</text>
-<text x="50" y="382" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >输入要高出输出 2～3 V；超出芯片功耗要加散热</text>
+<text x="50" y="356" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >78xx 固定正压；79xx 固定负压（引脚/接法不同，以手册为准）</text>
+<text x="50" y="382" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >输入需高于输出的最小压差（典型 2～3 V，按手册）；超功耗要散热</text>
 <rect x="510" y="86" width="450" height="330" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
 <text x="530" y="116" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >LM317 可调正电压</text>
 <rect x="700" y="132" width="100" height="80" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8" />
@@ -60,7 +60,7 @@
 <text x="762" y="302" font-size="11" text-anchor="start" fill="#1f2933" font-weight="700" >R2</text>
 <text x="530" y="382" font-size="12" text-anchor="start" fill="#1f2933" font-weight="700" >Vout = 1.25 (1 + R2/R1) + Iadj·R2</text>
 <text x="530" y="406" font-size="11" text-anchor="start" fill="#64748b" font-weight="400" >R1 常用 240 Ω；Iadj ≈ 50 µA，通常忽略</text>
-<text x="30" y="456" font-size="12" text-anchor="start" fill="#1f2933" font-weight="500" >LDO（低压差）：压差可低到 0.1～0.5 V，适合电池供电；78xx/LM317 一般要留 2 V 以上压差。</text>
+<text x="30" y="456" font-size="12" text-anchor="start" fill="#1f2933" font-weight="500" >LDO（低压差）：典型压差 0.1～0.5 V（看型号/电流）；78xx/LM317 一般留 2 V 以上（按手册）。</text>
 <text x="30" y="484" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >发热：P = (Vin − Vout) × I；输入 12 V 输出 5 V、1 A → 7 W，必须加散热片。</text>
-<text x="30" y="512" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >外接扩流三极管可把电流做大，但输出会再低约两个 VBE（≈1.4 V），保护要自己加。</text>
+<text x="30" y="512" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >外接扩流管可增大电流，但输出压降取决于接法（射极跟随约低 1 个 VBE，达林顿约 2 个），保护要自己设计。</text>
 </svg>

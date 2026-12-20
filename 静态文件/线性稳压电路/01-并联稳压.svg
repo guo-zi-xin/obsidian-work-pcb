@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 520" width="990" height="520" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
 <rect x="0" y="0" width="990" height="520" fill="#ffffff"/>
 <text x="30" y="38" font-size="20" text-anchor="start" fill="#1f2933" font-weight="700" >并联稳压：稳压管 + 限流电阻</text>
-<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400" >稳压管反向击穿后电压几乎不变；多余的电流从稳压管走掉</text>
+<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400" >稳压管反向击穿后电压几乎不变；多余的电流从稳压管走掉（需在稳压区）</text>
 <rect x="30" y="86" width="440" height="400" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
 <text x="50" y="116" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >电路</text>
 <line x1="70" y1="150" x2="420" y2="150" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
@@ -30,21 +30,21 @@
 <line x1="400" y1="265.0" x2="400" y2="150" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" />
 <polyline points="400,150 403.1,155.1 396.9,155.1" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="410" y="270" font-size="13" text-anchor="start" fill="#2563eb" font-weight="700" >Uo</text>
-<text x="50" y="430" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >IR = IZ + IL：输出不变时，输入涨跌由稳压管吞吐</text>
+<text x="50" y="430" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >IR = IZ + IL：稳区内 Uo≈UZ，输入涨跌由稳压管吞吐</text>
 <text x="50" y="454" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400" >稳压管要选在 IZmin～IZmax 之间工作</text>
 <rect x="500" y="86" width="460" height="400" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2" />
 <text x="520" y="116" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >稳压管反向特性</text>
 <line x1="560" y1="340" x2="920" y2="340" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" />
 <line x1="560" y1="340" x2="560" y2="150" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" />
-<text x="920" y="356" font-size="11" text-anchor="end" fill="#64748b" font-weight="400" >U（反向）</text>
-<text x="568" y="158" font-size="11" text-anchor="start" fill="#64748b" font-weight="400" >I</text>
+<text x="920" y="356" font-size="11" text-anchor="end" fill="#64748b" font-weight="400" >U（反向幅值）</text>
+<text x="568" y="158" font-size="11" text-anchor="start" fill="#64748b" font-weight="400" >I（反向幅值）</text>
 <rect x="790" y="150" width="60" height="190" rx="2" fill="#dbeafe" stroke="none" stroke-width="1.2" />
 <path d="M 575,318 L 700,318 Q 760,316 790,300 L 800,250 L 810,170" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="790" y1="150" x2="790" y2="340" stroke="#c2410c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
 <text x="790" y="358" font-size="12" text-anchor="middle" fill="#c2410c" font-weight="700" >Uz</text>
 <text x="820" y="200" font-size="11" text-anchor="start" fill="#2563eb" font-weight="400" >稳压区</text>
-<text x="820" y="218" font-size="10.5" text-anchor="start" fill="#64748b" font-weight="400" >IZ 可在较大范围变</text>
+<text x="820" y="218" font-size="10.5" text-anchor="start" fill="#64748b" font-weight="400" >IZ 变化时 UZ 近似不变</text>
 <text x="520" y="400" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600" >Ui = UR + Uo，Uo = Ui − UR</text>
 <text x="520" y="428" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >Ui↑ → IZ↑ → UR↑ → Uo 被拉回</text>
-<text x="520" y="456" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >负载↑ → IL↑ → IZ↓（让出电流）→ Uo 不变</text>
+<text x="520" y="456" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400" >负载↑ → IL↑ → IZ↓ → Uo 略降（稳压区内近似不变）</text>
 </svg>
