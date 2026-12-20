@@ -8,13 +8,15 @@
 <text x="66" y="144" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >+</text>
 <text x="66" y="416" font-size="14" text-anchor="start" fill="#1f2933" font-weight="700" >−</text>
 <text x="60" y="280" font-size="13" text-anchor="end" fill="#1f2933" font-weight="700" >Ui</text>
-<rect x="151.0" y="150" width="18" height="50" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8" />
+<line x1="160" y1="150" x2="160" y2="162" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
+<circle cx="160" cy="150" r="3.4" fill="#1f2933"/>
+<rect x="151.0" y="162" width="18" height="48" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8" />
 <text x="148" y="190" font-size="13" text-anchor="end" fill="#1f2933" font-weight="700" >R</text>
 <line x1="160" y1="330" x2="160" y2="289.0" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <line x1="160" y1="271.0" x2="160" y2="230" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <polygon points="150,289.0 170,289.0 160,271.0" fill="#fff" stroke="#1f2933" stroke-width="1.8" stroke-linejoin="round"/>
 <polyline points="146,267.0 150,271.0 170,271.0 174,275.0" fill="none" stroke="#1f2933" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="160" y1="200" x2="160" y2="230" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
+<line x1="160" y1="210" x2="160" y2="230" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <line x1="160" y1="330" x2="160" y2="400" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <circle cx="160" cy="230" r="3.4" fill="#1f2933"/>
 <text x="122" y="280" font-size="12" text-anchor="end" fill="#2563eb" font-weight="400" >Vz</text>
@@ -31,7 +33,9 @@
 <line x1="276" y1="178" x2="276" y2="150" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <line x1="276" y1="282" x2="276" y2="320" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <line x1="276" y1="320" x2="400" y2="320" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
-<rect x="341.0" y="320" width="18" height="70" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8" />
+<line x1="350" y1="320" x2="350" y2="332" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
+<circle cx="350" cy="320" r="3.4" fill="#1f2933"/>
+<rect x="341.0" y="332" width="18" height="58" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8" />
 <line x1="350" y1="390" x2="350" y2="400" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
 <circle cx="276" cy="320" r="3.4" fill="#1f2933"/>
 <line x1="276" y1="320" x2="350" y2="320" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" />
