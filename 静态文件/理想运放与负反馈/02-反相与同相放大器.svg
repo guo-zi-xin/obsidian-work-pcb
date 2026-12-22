@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 600" width="990" height="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
+<rect x="0" y="0" width="990" height="600" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="30" y="38" font-size="20" text-anchor="start" fill="#1f2933" font-weight="700">负反馈的两个基本接法：反相与同相</text>
+<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">深度负反馈、理想运放、输出未饱和时，闭环增益只由 R_f、R_1 决定；输入阻抗和相位不同</text>
+<rect x="30" y="86" width="460" height="474" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="50" y="118" font-size="13" text-anchor="start" fill="#1f2933" font-weight="600">① 反相放大器（虚地）</text>
+<circle cx="70" cy="280" r="3.2" fill="#1f2933"/>
+<text x="70" y="264" font-size="12" text-anchor="middle" fill="#2563eb" font-weight="600">u_i</text>
+<line x1="70" y1="280" x2="80" y2="280" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="80" y="271" width="46" height="18" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="126" y1="280" x2="210" y2="280" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="140.0" y="262" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="400">R_1</text>
+<line x1="210" y1="280" x2="270" y2="280" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="230" cy="280" r="3.2" fill="#1f2933"/>
+<polygon points="270,240 270,380 390,310.0" fill="#ffffff" stroke="#1f2933" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="308" y="314.0" font-size="11.5" text-anchor="start" fill="#1f2933" font-weight="600">A</text>
+<text x="278" y="285" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600">−</text>
+<text x="278" y="350" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600">+</text>
+<line x1="230" y1="280" x2="230" y2="170" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="230" y1="170" x2="240" y2="170" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="240" y="161" width="46" height="18" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="286" y1="170" x2="440" y2="170" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="335.0" y="152" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="400">R_f</text>
+<line x1="440" y1="170" x2="440" y2="310" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="440" cy="310" r="3.2" fill="#1f2933"/>
+<line x1="390" y1="310" x2="455" y2="310" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="455" y="298" font-size="12" text-anchor="start" fill="#2563eb" font-weight="600">u_o</text>
+<line x1="270" y1="345" x2="200" y2="345" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="200" y1="345" x2="200" y2="440" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="186" y1="440" x2="214" y2="440" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+<line x1="191" y1="445" x2="209" y2="445" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="196" y1="450" x2="204" y2="450" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="50" y="482" font-size="14" text-anchor="start" fill="#c2410c" font-weight="700">A_u = − R_f / R_1</text>
+<text x="50" y="506" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400">虚地：v− ≈ 0 V，输入电流全部流过 R_f</text>
+<text x="50" y="528" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400">输入电阻 ≈ R_1（虚地使 R_1 左端看入近似 R_1）</text>
+<rect x="500" y="86" width="460" height="474" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="520" y="118" font-size="13" text-anchor="start" fill="#1f2933" font-weight="600">② 同相放大器（高输入阻抗）</text>
+<circle cx="540" cy="345" r="3.2" fill="#1f2933"/>
+<text x="540" y="329" font-size="12" text-anchor="middle" fill="#2563eb" font-weight="600">u_i</text>
+<line x1="540" y1="345" x2="740" y2="345" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="740,240 740,380 860,310.0" fill="#ffffff" stroke="#1f2933" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="778" y="314.0" font-size="11.5" text-anchor="start" fill="#1f2933" font-weight="600">A</text>
+<text x="748" y="280" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600">−</text>
+<text x="748" y="350" font-size="12" text-anchor="start" fill="#1f2933" font-weight="600">+</text>
+<line x1="740" y1="275" x2="640" y2="275" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="640" cy="275" r="3.2" fill="#1f2933"/>
+<line x1="640" y1="275" x2="640" y2="310" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="640" y1="310" x2="640" y2="329.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="631" y="329.5" width="18" height="46" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="640" y1="375.5" x2="640" y2="395" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="657" y="356.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="400">R_1</text>
+<line x1="640" y1="395" x2="640" y2="440" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="626" y1="440" x2="654" y2="440" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+<line x1="631" y1="445" x2="649" y2="445" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="636" y1="450" x2="644" y2="450" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="640" y1="275" x2="640" y2="170" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="640" y1="170" x2="650" y2="170" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="650" y="161" width="46" height="18" rx="0" fill="#fff" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="696" y1="170" x2="890" y2="170" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="765.0" y="152" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="400">R_f</text>
+<line x1="890" y1="170" x2="890" y2="310" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="890" cy="310" r="3.2" fill="#1f2933"/>
+<line x1="860" y1="310" x2="930" y2="310" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round"/>
+<text x="930" y="298" font-size="12" text-anchor="start" fill="#2563eb" font-weight="600">u_o</text>
+<text x="520" y="482" font-size="14" text-anchor="start" fill="#c2410c" font-weight="700">A_u = 1 + R_f / R_1</text>
+<text x="520" y="506" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400">v+ 接输入，v− ≈ v+（虚短）；输入阻抗近似运放输入级的高阻</text>
+<text x="520" y="528" font-size="11.5" text-anchor="start" fill="#64748b" font-weight="400">共模输入 ≈ u_i，要检查 V_CM 范围</text>
+<text x="30" y="584" font-size="11" text-anchor="start" fill="#64748b" font-weight="400">以上都假设理想运放、深度负反馈、输出未饱和；实际误差来自有限 A_OL、失调/偏置电流、电阻误差、共模范围和 GBW/压摆率。</text>
+</svg>
