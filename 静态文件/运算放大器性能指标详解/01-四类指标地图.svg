@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 560" width="990" height="560" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
+<rect x="0" y="0" width="990" height="560" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="30" y="38" font-size="20" text-anchor="start" fill="#1f2933" font-weight="700">运放性能指标地图：四类参数各管什么</text>
+<text x="30" y="62" font-size="12" text-anchor="start" fill="#64748b" font-weight="400">先分清芯片固有参数与电路级参数；手册中的数值都要带测试条件（V_S、T_A、V_CM、负载）</text>
+<rect x="30" y="90" width="450" height="196" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="50" y="120" font-size="13" text-anchor="start" fill="#2563eb" font-weight="700">① 直流精度：零点准不准</text>
+<text x="50" y="148" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· V_OS 输入失调电压：输入端等效的小直流电压源</text>
+<text x="50" y="170" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   零输入时输出也偏；输出误差 ≈ V_OS × 噪声增益</text>
+<text x="50" y="192" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· I_B / I_OS：输入端真实直流电流 / 两端之差</text>
+<text x="50" y="214" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   流过外阻变成压降；BJT nA~µA，CMOS/JFET pA 级</text>
+<text x="50" y="236" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· A_OL：开环差模增益；有限大 → 闭环误差、虚短不完美</text>
+<text x="50" y="258" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· CMRR / PSRR：共模/电源波动折到输入的误差，越高越好</text>
+<rect x="510" y="90" width="450" height="196" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="530" y="120" font-size="13" text-anchor="start" fill="#15803d" font-weight="700">② 交流/动态：快不快、稳不稳</text>
+<text x="530" y="148" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· GBW / f_T：小信号；A_CL × f_CL ≈ GBW</text>
+<text x="530" y="170" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   增益越高，闭环带宽越窄；反相按噪声增益算</text>
+<text x="530" y="192" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· SR 压摆率：大信号最大斜率；超限 → 正弦变三角波</text>
+<text x="530" y="214" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   正弦要求 SR ≥ 2π·f·V_peak</text>
+<text x="530" y="236" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· t_s 建立时间：阶跃后进入误差带的总时间</text>
+<text x="530" y="258" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· PM 相位裕度：不足 → 过冲、振铃，甚至自激</text>
+<rect x="30" y="302" width="450" height="196" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="50" y="332" font-size="13" text-anchor="start" fill="#c2410c" font-weight="700">③ 信号质量：信号干不干净</text>
+<text x="50" y="360" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· 电压噪声 nV/√Hz、电流噪声 pA/√Hz：注意 1/f 噪声</text>
+<text x="50" y="382" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   总噪声由源阻抗、带宽和放大器噪声共同决定</text>
+<text x="50" y="404" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· THD 总谐波失真：谐波 / 基波，越低越干净</text>
+<text x="50" y="426" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   音频、精密测量更敏感；注意测试频率和幅度</text>
+<text x="50" y="448" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· 输出摆幅：输出离电源轨的余量，受负载电流影响</text>
+<text x="50" y="470" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   输入可以到地 ≠ 输出轨到轨；低压供电尤其要查</text>
+<rect x="510" y="302" width="450" height="196" rx="12" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.2"/>
+<text x="530" y="332" font-size="13" text-anchor="start" fill="#64748b" font-weight="700">④ 电源与功耗：能不能正常干活</text>
+<text x="530" y="360" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· 电源电压范围：单/双电源、最低工作电压</text>
+<text x="530" y="382" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· I_Q 静态电流：空载自身耗电；电池设备重点看</text>
+<text x="530" y="404" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· 输出电流能力：能提供/吸收多少负载电流，有无限流</text>
+<text x="530" y="426" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   驱动 ADC、继电器、较大负载时要核对</text>
+<text x="530" y="448" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">· 供电边界决定可用输入共模、输出摆幅和功耗</text>
+<text x="530" y="470" font-size="11.1" text-anchor="start" fill="#1f2933" font-weight="400">   精度、带宽再好，越过供电与负载边界也无法工作</text>
+<text x="30" y="532" font-size="11.2" text-anchor="start" fill="#64748b" font-weight="400">读指标时先问：它折到输入端是多少？测试条件是什么？本笔记只讲定义和用法，按场景的选型清单留在草稿。</text>
+</svg>
