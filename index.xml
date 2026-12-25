@@ -13,58 +13,58 @@
     <pubDate>Fri, 25 Dec 2026 21:55:00 GMT</pubDate>
   </item><item>
     <title>安培环路定理</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E5%AE%89%E5%9F%B9%E7%8E%AF%E8%B7%AF%E5%AE%9A%E7%90%86</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E5%AE%89%E5%9F%B9%E7%8E%AF%E8%B7%AF%E5%AE%9A%E7%90%86</guid>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E5%AE%89%E5%9F%B9%E7%8E%AF%E8%B7%AF%E5%AE%9A%E7%90%86</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E5%AE%89%E5%9F%B9%E7%8E%AF%E8%B7%AF%E5%AE%9A%E7%90%86</guid>
     <description><![CDATA[ 安培环路定理：闭合路径上的磁场与穿过它的电流 是什么：磁场强度 \mathbf H 沿任意闭合路径 C 的线积分，等于穿过以 C 为边界的曲面的净传导电流 I_{\text{enc}}（静磁/恒定电流条件）：\oint_C\mathbf H\cdot d\mathbf l=I_{\text{enc}}。真空/非磁性介质里也常写成 \oint_C\mathbf B\cdot d\mathbf l=\mu_0 I_{\text{enc}}。时变情况下要用法拉第/麦克斯韦–安培的完整形式，多加位移电流项。 什么时候用：手算无限长导线、螺线管、环形磁芯的磁场；理解电感、变压器、继电器/电机线圈；解释 ... ]]></description>
     <pubDate>Fri, 25 Dec 2026 21:48:00 GMT</pubDate>
   </item><item>
     <title>麦克斯韦方程组</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E9%BA%A6%E5%85%8B%E6%96%AF%E9%9F%A6%E6%96%B9%E7%A8%8B%E7%BB%84</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E9%BA%A6%E5%85%8B%E6%96%AF%E9%9F%A6%E6%96%B9%E7%A8%8B%E7%BB%84</guid>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E9%BA%A6%E5%85%8B%E6%96%AF%E9%9F%A6%E6%96%B9%E7%A8%8B%E7%BB%84</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E9%BA%A6%E5%85%8B%E6%96%AF%E9%9F%A6%E6%96%B9%E7%A8%8B%E7%BB%84</guid>
     <description><![CDATA[ 麦克斯韦方程组：电场、磁场与电磁波的四条规则 是什么：描述电场 \mathbf E、电位移 \mathbf D、磁场 \mathbf B、磁场强度 \mathbf H 与电荷密度 \rho、电流密度 \mathbf J 之间关系的四个基本方程。它们说明：电荷产生电场、变化的磁场产生电场、磁场没有“磁荷”、电流和变化的电场产生磁场。四个方程合起来允许相互激发的电场和磁场以波的形式传播，这就是电磁波。 什么时候用：理解电容/电感/变压器为什么储能、高频走线和线缆为什么不能只当“理想导线”、PCB 为什么要控制回流路径和电磁兼容（EMC），以及从电路理论切换到传输线/电磁场视角时。 关键数字：真空中... ]]></description>
     <pubDate>Fri, 25 Dec 2026 21:45:00 GMT</pubDate>
   </item><item>
     <title>拉普拉斯变换</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E5%8F%98%E6%8D%A2</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E5%8F%98%E6%8D%A2</guid>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E5%8F%98%E6%8D%A2</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E5%8F%98%E6%8D%A2</guid>
     <description><![CDATA[ 拉普拉斯变换：把微分方程变成代数方程 是什么：把时间函数 f(t) 变换到复频域 F(s)（s=\sigma+j\omega）的积分变换。它把线性时不变电路的微分方程变成代数方程，把电感、电容变成 sL、1/(sC)，可以同时处理初始条件和暂态/稳态。 什么时候用：求 RC/RL/RLC 的暂态、阶跃响应、过冲与振铃，分析滤波器和控制环路的传递函数、极点零点与稳定性；SPICE 的 .tran 和 .ac 背后分别是时域和 s=j\omega 频域两种视角。 关键数字：RC 一阶极点 s=-1/(RC)，时间常数 \tau=RC；指数衰减 e^{-t/\tau}；阶跃进入 1% 误差带约需 4... ]]></description>
     <pubDate>Fri, 25 Dec 2026 21:42:00 GMT</pubDate>
   </item><item>
     <title>傅立叶变换</title>
-    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E5%82%85%E7%AB%8B%E5%8F%B6%E5%8F%98%E6%8D%A2</link>
-    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E7%A1%80%E7%94%B5%E5%AD%A6/%E5%82%85%E7%AB%8B%E5%8F%B6%E5%8F%98%E6%8D%A2</guid>
+    <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E5%82%85%E7%AB%8B%E5%8F%B6%E5%8F%98%E6%8D%A2</link>
+    <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86/%E5%82%85%E7%AB%8B%E5%8F%B6%E5%8F%98%E6%8D%A2</guid>
     <description><![CDATA[ 傅立叶变换：把信号拆成不同频率的正弦波 是什么：把时域信号 x(t) 分解成不同频率正弦/复指数信号的叠加，得到幅度和相位随频率的分布（频谱）。周期信号得到离散谱，非周期信号得到连续谱；FFT 是离散傅立叶变换的快速算法。 什么时候用：看滤波器/带宽、谐波失真、噪声频谱、采样与抗混叠、开关电源和 EMC 的频谱，以及从频域理解反馈环路的 Bode 图与相位裕度。 关键数字：方波的傅立叶级数只含奇次谐波，幅度按 1/n 下降；采样率要满足 f_s\ge2f_{max}；上升时间与带宽常用 BW\approx0.35/t_r 估算（10%–90% 上升沿、一阶近似，仅作检查）。 1. ]]></description>
     <pubDate>Fri, 25 Dec 2026 21:40:00 GMT</pubDate>
   </item><item>
     <title>首页</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/</guid>
-    <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联、交流电与相量，以及傅立叶/拉普拉斯变换与电磁场基础，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 电路分析 —— 整张电路图的拆解：放大、稳压、开关、过零检测、电桥 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 以后放系统级模拟电路：运放、反馈、滤波器、电源架构 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师... ]]></description>
-    <pubDate>Fri, 25 Dec 2026 13:52:15 GMT</pubDate>
+    <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联、交流电与相量，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，以及傅立叶/拉普拉斯变换、麦克斯韦方程组、安培环路定理 电路分析 —— 整张电路图的拆解：放大、稳压、开关、过零检测、电桥 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 以后放系统级模拟电路：运放、反馈、滤波器、电源架构 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程... ]]></description>
+    <pubDate>Fri, 25 Dec 2026 14:02:29 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%9D%A2%E8%AF%95%E5%A4%8D%E4%B9%A0/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 面试复习 面试前翻的东西：常用算式、八股、项目复盘。这一区放「怎么说清楚」。 本区笔记 工程计算清单 器件高频问答（二极管·三极管·MOS） —— 20 道常考题：参数、选型、工作区、米勒平台 电阻·电容·电感 一页速记 —— 每个元件只记「做什么、怎么选、怎么坏」 待写清单 器件八股：二极管参数、三极管工作区与开关、MOS 米勒平台 → 器件高频问答 面试八股：运放虚短虚断、时序违例、电源拓扑 项目复盘模板：背景 / 我做了什么 / 数字结果 / 踩过的坑 常见追问与答法：为什么这样选、换个条件还成立吗 相关 基础电学 模拟电路 数字电路 . ]]></description>
-    <pubDate>Fri, 25 Dec 2026 13:52:12 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 14:02:27 GMT</pubDate>
   </item><item>
     <title>首页</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E9%A6%96%E9%A1%B5</guid>
-    <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联、交流电与相量，以及傅立叶/拉普拉斯变换与电磁场基础，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，网络化简四件套 电路分析 —— 整张电路图的拆解：放大、稳压、开关、过零检测、电桥 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 以后放系统级模拟电路：运放、反馈、滤波器、电源架构 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程师... ]]></description>
-    <pubDate>Fri, 25 Dec 2026 13:52:12 GMT</pubDate>
+    <description><![CDATA[ 首页 硬件知识库。分区按「你会怎么找它」来分，不按学科目录硬拆。 学什么 基础电学 —— 欧姆定律、功率、串并联、交流电与相量，跨分区的前置 基本定理 —— 叠加、戴维南、诺顿、最大功率传输，以及傅立叶/拉普拉斯变换、麦克斯韦方程组、安培环路定理 电路分析 —— 整张电路图的拆解：放大、稳压、开关、过零检测、电桥 半导体器件 —— 二极管、三极管、MOS 管，器件层的地基 模拟电路 —— 以后放系统级模拟电路：运放、反馈、滤波器、电源架构 数字电路 —— 电平、时序、总线、存储 混合信号与PCB —— 地、回流、去耦、叠层、EMC 器件与选型 —— 参数在真实电路里意味着什么 怎么做 硬件工程... ]]></description>
+    <pubDate>Fri, 25 Dec 2026 14:02:27 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E7%AC%A6%E5%8F%B7%E9%80%9F%E6%9F%A5/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 器件与选型 电阻、电容、电感、二极管、MOS、连接器——每个参数在真实电路里意味着什么。这一区放「选哪个型号、为什么」。 本区笔记 元件符号速查 —— 符号图形 + 位号 + 一句工程提示 符号与单位速查 —— 位号、缩写、单位词头 待写清单 电阻：精度、功率、温度系数怎么取舍 MLCC 直流偏压效应：标称 10 µF 实际剩多少 电解电容与钽电容：寿命、ESR、失效模式 电感与磁珠：饱和电流、DCR、怎么选 二极管选型：V_F、反向恢复、耐压降额 MOSFET 选型：R_DS(on) 与 Q_g 的权衡 连接器与线束：载流、插拔次数、防呆 相关 模拟电路 数字电路 . ]]></description>
-    <pubDate>Fri, 25 Dec 2026 13:52:12 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 14:02:27 GMT</pubDate>
   </item><item>
     <title>概览</title>
     <link>https://guo-zi-xin.github.io/obsidian-work-pcb/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</link>
     <guid>https://guo-zi-xin.github.io/obsidian-work-pcb/%E8%B0%83%E8%AF%95%E4%B8%8E%E5%A4%B1%E6%95%88/%E6%A6%82%E8%A7%88</guid>
     <description><![CDATA[ 调试与失效 板子不工作时从哪下手：上电检查、故障树、测量陷阱、失效分析。这一区放「坏了怎么办」。 本区笔记 （暂无，从下面的「待写清单」里挑一条开始） 待写清单 上电前检查清单：短路、极性、电源轨 常见故障树：不亮 / 不启动 / 发热 / 反复复位 / 通信不通 示波器测量陷阱：探头地线、带宽、共模 失效分析：烧毁、虚焊、ESD、应力 热问题定位：结温、红外、热电偶 相关 混合信号与PCB 器件与选型 硬件工程师职责 . ]]></description>
-    <pubDate>Fri, 25 Dec 2026 13:52:12 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 14:02:27 GMT</pubDate>
   </item>
     </channel>
   </rss>
