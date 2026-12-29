@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300">
+<rect x="0" y="0" width="760" height="300" fill="#fdfdfb"/>
+<defs><marker id="ar-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker><marker id="ar-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#15803d"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#b91c1c"/></marker></defs>
+<g font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif">
+<text x="380.0" y="30.0" font-size="15.5" text-anchor="middle" fill="#1f2933" font-weight="700">② 避免直角布线：90° → 45° 斜角或圆弧</text>
+<rect x="24.0" y="58.0" width="228.0" height="176.0" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.5"/>
+<rect x="266.0" y="58.0" width="228.0" height="176.0" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.5"/>
+<rect x="508.0" y="58.0" width="228.0" height="176.0" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.5"/>
+<rect x="94.1" y="72.0" width="87.8" height="24.0" rx="12.0" fill="#c2410c" fill-opacity="0.12" stroke="#c2410c" stroke-width="1"/><text x="105.1" y="88.3" font-size="12" text-anchor="start" fill="#c2410c" font-weight="600">✗ 90° 直角</text>
+<rect x="336.1" y="72.0" width="87.8" height="24.0" rx="12.0" fill="#15803d" fill-opacity="0.12" stroke="#15803d" stroke-width="1"/><text x="347.1" y="88.3" font-size="12" text-anchor="start" fill="#15803d" font-weight="600">✓ 45° 斜角</text>
+<rect x="580.0" y="72.0" width="83.9" height="24.0" rx="12.0" fill="#15803d" fill-opacity="0.12" stroke="#15803d" stroke-width="1"/><text x="591.0" y="88.3" font-size="12" text-anchor="start" fill="#15803d" font-weight="600">✓ 圆弧过渡</text>
+<polyline points="60.0,184.0 138.0,184.0 138.0,112.0" fill="none" stroke="#c2410c" stroke-width="12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="138.0" y="216.0" font-size="11.5" text-anchor="middle" fill="#c2410c" font-weight="400">阻抗不连续 · 反射</text>
+<polyline points="302.0,184.0 348.0,184.0 380.0,152.0 380.0,112.0" fill="none" stroke="#15803d" stroke-width="12" stroke-linejoin="round" stroke-linecap="butt"/>
+<text x="380.0" y="216.0" font-size="11.5" text-anchor="middle" fill="#15803d" font-weight="400">斜角过渡 · 易画易查</text>
+<path d="M 544 184 L 590 184 Q 622 184 622 152 L 622 112" fill="none" stroke="#15803d" stroke-width="12" stroke-linejoin="round" stroke-linecap="butt"/>
+<text x="622.0" y="216.0" font-size="11.5" text-anchor="middle" fill="#15803d" font-weight="400">最接近均匀传输线</text>
+<text x="380.0" y="262.0" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">高速、阻抗控制、RF、大电流走线避免 90°/锐角；差分对拐弯保持对称、间距不变</text>
+<text x="380.0" y="284.0" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">低速短数字线影响可能小，但 45°/圆弧几乎不增加成本，统一用更好</text>
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300">
+<rect x="0" y="0" width="760" height="300" fill="#fdfdfb"/>
+<defs><marker id="ar-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker><marker id="ar-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#15803d"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#b91c1c"/></marker></defs>
+<g font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif">
+<text x="380.0" y="30.0" font-size="15.5" text-anchor="middle" fill="#1f2933" font-weight="700">⑤ 圆滑走线：线宽渐变 / 泪滴，别突变</text>
+<rect x="24.0" y="58.0" width="346.0" height="176.0" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.5"/>
+<rect x="390.0" y="58.0" width="346.0" height="176.0" rx="10" fill="#f8fafc" stroke="#e3e9f1" stroke-width="1.5"/>
+<rect x="40.0" y="72.0" width="83.9" height="24.0" rx="12.0" fill="#c2410c" fill-opacity="0.12" stroke="#c2410c" stroke-width="1"/><text x="51.0" y="88.3" font-size="12" text-anchor="start" fill="#c2410c" font-weight="600">✗ 线宽突变</text>
+<rect x="406.0" y="72.0" width="104.8" height="24.0" rx="12.0" fill="#15803d" fill-opacity="0.12" stroke="#15803d" stroke-width="1"/><text x="417.0" y="88.3" font-size="12" text-anchor="start" fill="#15803d" font-weight="600">✓ 渐变 / 泪滴</text>
+<rect x="48.0" y="157.0" width="190.0" height="8.0" rx="0" fill="#c2410c" stroke="#c2410c" stroke-width="0.5"/>
+<rect x="238.0" y="146.0" width="108.0" height="30.0" rx="0" fill="#c2410c" stroke="#c2410c" stroke-width="0.5"/>
+<text x="100.0" y="148.0" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">细线</text>
+<text x="292.0" y="138.0" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">宽线</text>
+<text x="197.0" y="216.0" font-size="11.5" text-anchor="middle" fill="#c2410c" font-weight="400">突然变宽 → 阻抗台阶、电场集中</text>
+<rect x="414.0" y="157.0" width="150.0" height="8.0" rx="0" fill="#15803d" stroke="#15803d" stroke-width="0.5"/>
+<polyline points="564.0,157.0 604.0,146.0 660.0,146.0 660.0,176.0 604.0,176.0 564.0,165.0" fill="#15803d" stroke="#15803d" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470.0" y="148.0" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">细线</text>
+<text x="630.0" y="138.0" font-size="11" text-anchor="middle" fill="#64748b" font-weight="400">宽线</text>
+<text x="563.0" y="216.0" font-size="11.5" text-anchor="middle" fill="#15803d" font-weight="400">渐变 / 泪滴 → 平滑过渡</text>
+<text x="380.0" y="262.0" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">宽线、大电流、RF：避免突然变宽/变窄；拐弯用圆弧或 45°，焊盘、过孔附近别急转</text>
+<text x="380.0" y="284.0" font-size="12" text-anchor="middle" fill="#64748b" font-weight="400">圆滑 ≠ 绕远：路径长度、间距和回流连续仍然优先</text>
+</g></svg>
