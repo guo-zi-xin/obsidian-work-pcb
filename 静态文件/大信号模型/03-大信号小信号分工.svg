@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410">
+<rect x="0" y="0" width="760" height="410" fill="#fdfdfb"/>
+<defs><marker id="ar-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker><marker id="ar-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#15803d"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#b91c1c"/></marker></defs>
+<g font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+<text x="380.0" y="30.0" font-size="15.5" text-anchor="middle" fill="#1f2933" font-weight="700">③ 分析分工：大信号定 Q 点 → 小信号算性能 → 大信号查边界</text>
+<text x="380.0" y="52.0" font-size="11.5" text-anchor="middle" fill="#64748b" font-weight="400"><tspan dy="0.00">小信号只是中间一步；偏置、工作区、摆幅、失真、功耗都要回到大信号模型</tspan></text>
+<rect x="25.0" y="76.0" width="220.0" height="250.0" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="41.0" y="102.0" font-size="11.2" text-anchor="start" fill="#2563eb" font-weight="700">第 1 步 · 大信号</text>
+<text x="41.0" y="130.0" font-size="13.4" text-anchor="start" fill="#1f2933" font-weight="700">求 Q 点与工作区</text>
+<text x="41.0" y="160.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 直流通路：电容开路、源置零</tspan></text>
+<text x="41.0" y="184.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 假设工作区，列大信号方程</tspan></text>
+<text x="41.0" y="208.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• BJT：I</tspan><tspan font-size="7.4" dy="2.54">C</tspan><tspan dy="-2.54"> = β I</tspan><tspan font-size="7.4" dy="2.54">B</tspan></text>
+<text x="41.0" y="232.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• MOS：I</tspan><tspan font-size="7.4" dy="2.54">D</tspan><tspan dy="-2.54"> = K(V</tspan><tspan font-size="7.4" dy="2.54">GS</tspan><tspan dy="-2.54"> − V</tspan><tspan font-size="7.4" dy="2.54">th</tspan><tspan dy="-2.54">)²</tspan></text>
+<text x="41.0" y="256.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 检查 V</tspan><tspan font-size="7.4" dy="2.54">CE</tspan><tspan dy="-2.54">、V</tspan><tspan font-size="7.4" dy="2.54">DS</tspan><tspan dy="-2.54"> 余量</tspan></text>
+<text x="41.0" y="280.0" font-size="10.6" text-anchor="start" fill="#2563eb" font-weight="600"><tspan dy="0.00">→ 得到 Q 点与工作区</tspan></text>
+<line x1="41.0" y1="294.0" x2="229.0" y2="294.0" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round"/>
+<text x="41.0" y="314.0" font-size="9.8" text-anchor="start" fill="#64748b" font-weight="500">输出：Q 点、工作区、偏置点</text>
+<rect x="270.0" y="76.0" width="220.0" height="250.0" rx="14" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/>
+<text x="286.0" y="102.0" font-size="11.2" text-anchor="start" fill="#15803d" font-weight="700">第 2 步 · 小信号</text>
+<text x="286.0" y="130.0" font-size="13.4" text-anchor="start" fill="#1f2933" font-weight="700">在 Q 点算性能</text>
+<text x="286.0" y="160.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 固定 Q 点，画交流通路</tspan></text>
+<text x="286.0" y="184.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 算 r</tspan><tspan font-size="7.4" dy="2.54">be</tspan><tspan dy="-2.54">、β、g</tspan><tspan font-size="7.4" dy="2.54">m</tspan><tspan dy="-2.54"> 或 h 参数</tspan></text>
+<text x="286.0" y="208.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 直流源置零，电容按交流处理</tspan></text>
+<text x="286.0" y="232.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 求 A</tspan><tspan font-size="7.4" dy="2.54">u</tspan><tspan dy="-2.54">、R</tspan><tspan font-size="7.4" dy="2.54">i</tspan><tspan dy="-2.54">、R</tspan><tspan font-size="7.4" dy="2.54">o</tspan><tspan dy="-2.54">、带宽</tspan></text>
+<text x="286.0" y="256.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 只描述 Q 点附近微小变化</tspan></text>
+<text x="286.0" y="280.0" font-size="10.6" text-anchor="start" fill="#15803d" font-weight="600"><tspan dy="0.00">→ 得到线性模型参数</tspan></text>
+<line x1="286.0" y1="294.0" x2="474.0" y2="294.0" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round"/>
+<text x="286.0" y="314.0" font-size="9.8" text-anchor="start" fill="#64748b" font-weight="500">输出：增益、输入/输出阻抗</text>
+<rect x="515.0" y="76.0" width="220.0" height="250.0" rx="14" fill="#ffffff" stroke="#c2410c" stroke-width="1.6"/>
+<text x="531.0" y="102.0" font-size="11.2" text-anchor="start" fill="#c2410c" font-weight="700">第 3 步 · 大信号</text>
+<text x="531.0" y="130.0" font-size="13.4" text-anchor="start" fill="#1f2933" font-weight="700">查摆幅与边界</text>
+<text x="531.0" y="160.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 信号摆到截止或饱和？</tspan></text>
+<text x="531.0" y="184.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 是否削顶、踩电源轨？</tspan></text>
+<text x="531.0" y="208.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 算 I、P、效率与 SOA</tspan></text>
+<text x="531.0" y="232.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 失真大 → 重新偏置或降增益</tspan></text>
+<text x="531.0" y="256.0" font-size="10.6" text-anchor="start" fill="#334155" font-weight="400"><tspan dy="0.00">• 大摆幅 → 回到完整大信号</tspan></text>
+<text x="531.0" y="280.0" font-size="10.6" text-anchor="start" fill="#c2410c" font-weight="600"><tspan dy="0.00">→ 得到边界与失真结论</tspan></text>
+<line x1="531.0" y1="294.0" x2="719.0" y2="294.0" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round"/>
+<text x="531.0" y="314.0" font-size="9.8" text-anchor="start" fill="#64748b" font-weight="500">输出：最大摆幅、失真与功耗</text>
+<line x1="247.0" y1="194.0" x2="266.0" y2="194.0" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ar-muted)"/>
+<line x1="492.0" y1="194.0" x2="511.0" y2="194.0" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ar-muted)"/>
+<text x="30.0" y="358.0" font-size="11.4" text-anchor="start" fill="#1f2933" font-weight="400">大信号是起点也是终点：先用它定直流工作点，再让小信号算线性性能，最后用它检查摆幅、失真与功耗。</text>
+<text x="30.0" y="382.0" font-size="11.4" text-anchor="start" fill="#1f2933" font-weight="400">分工：偏置与工作区 → 大信号；Q 点附近的增益/阻抗 → 小信号；输出边界、开关状态、效率 → 大信号。</text>
+</g></svg>
